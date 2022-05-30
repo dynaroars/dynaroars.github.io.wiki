@@ -6,4 +6,5 @@
 *     Linhan Li (Ph.D. student)
 *     Guolong Zheng (Ph.D. student)
 *     [KimHao Nguyen](https://ndkimhao.github.io/) (Undergraduate)
-*     [hello](https://nguyenthanhvuh.github.io/index.html)
+
+* [hello](https://nguyenthanhvuh.github.io/index.html)
