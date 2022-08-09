@@ -8,13 +8,17 @@
 - Mutation (read Mutation Testing from Fuzzing Book)
 
 ## Verification
+- [An axiomatic basis for computer programming](https://dl.acm.org/doi/abs/10.1145/363235.363259)
+- [Model checking: algorithmic verification and debugging](https://dl.acm.org/doi/abs/10.1145/1592761.1592781)  : model checking, abstract interpretation, symbolic testing .. .
+- 
+
+## Synthesis/Repair
+- [Genprog: A generic method for automatic software repair](https://ieeexplore.ieee.org/abstract/document/6035728/?casa_token=zhAcVZ0soxEAAAAA:HDr5d3pjuUuKuexTSVmLpcHIUy-NAykFCLANFg2uflwwKKM9rilhL16irOUzfADMQfDy4H7pBQ)
+- [Syntax-guided synthesis](https://ieeexplore.ieee.org/abstract/document/6679385/)
 
 
-## Synthesis
-
-
-## Modern Applications
-
+## Modern Applications 
+- [A review of formal methods applied to machine learning](https://arxiv.org/abs/2104.02466)
 
 ## Book
 - [Fuzzing Book](https://www.fuzzingbook.org)
