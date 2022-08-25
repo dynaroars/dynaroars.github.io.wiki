@@ -2,6 +2,9 @@
 
 Our group has _two_ servers. They will _always_ run [Debian](https://www.debian.org/) _stable_.
 
+> **DO NOT** install any thing other than Debian stable packages to these computers (e.g., do not mix unstable or new repositories to `apt` sources list). Of course, you can download and install anything in your local/home directory. If in doubt, contact me.
+
+
 * **UNSAT** (LINUX-N02774)
   * Alienware Aurora, 16 cores, 32 threads, 5.20GHz (12th Gen Intel(R) Core(TM) i9-12900KF), 64GB of RAM.
 UNSAT
@@ -11,6 +14,9 @@ UNSAT
 In short, `UNSAT` is faster and has a better `GPU`,  but `DYNAROARS` has more cores. 
 
 # Getting an account
+
+
+
 * To get an account on the server, send me a request and your SSH public key
 * After your account is created, I will send you information to log in. This includes your username USERNAME and instructions to log in
 
