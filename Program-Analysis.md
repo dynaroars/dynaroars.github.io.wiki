@@ -1,4 +1,5 @@
 # Hoare logic
+Method to verify that an imperative program is correct with respect to a given specification.
 
 ## Summary
 
