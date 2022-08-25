@@ -1,3 +1,5 @@
+> This document contains various notes about program analysis techniques. They are mostly used to help students in my class to understand these topics better. 
+
 # Hoare logic
 Method to verify that an imperative program is correct with respect to a given specification.
 
@@ -273,15 +275,14 @@ Method to verify that an imperative program is correct with respect to a given s
 
 
 
-```{=org}
-#+filetags: blog teaching delta-debugging
-```
+# Delta Debugging
+
 Many students get confused when asked about the complexity of the Delta
 Debugging (DD) algorithm discussed in my Software Testing class.
 Hopefully this note, which focuses on illustrating the complexity of DD
 using examples, can help.
 
-# Best-case Complexity
+## Best-case Complexity
 
 DD has a $O(\lg N)$ (where `N`{.verbatim} is the input size) *best case*
 complexity when its binary search-like approach is effective, i.e., can
@@ -300,24 +301,24 @@ reduce the input by half each time.
                           `n=2`{.verbatim} 34/5
   3      5       **F**    we can remove 34 from 345, since 5 can nolonger be splitted, DD stops and return 5 as the minimal failure input
 
-# Worst-case Complexity
+## Worst-case Complexity
 
 DD has a **quadratic** *worst case* complexity, i.e., $O(N^2)$. That is,
 for some oracle (and sequence of splits), we can make DD perform
-$O(N^2)$ tests. The idea is that for an input of size `N`{.verbatim} we
+$O(N^2)$ tests. The idea is that for an input of size `N` we
 would have to run $O(N)$ tests to reduce to a smaller input of size
-`N1`{.verbatim} that is `N-1`{.verbatim}. Then from the new input of
-size `N1`{.verbatim}, we would have to run `O(N1)`{.verbatim} tests to
+`N1` that is `N-1`{.verbatim}. Then from the new input of
+size `N1`, we would have to run `O(N1)`{.verbatim} tests to
 reduce to a smaller input of size `N2`{.verbatim} that is
 `N1-1`{.verbatim}. This keeps going until we reach an input of size 1.
-In total, we perform `N + N-1 + N-2 + .... + 1`{.verbatim} =
-`1/2*(N+1)*N`{.verbatim} tests, causing the quadratic $O(N^2)$
+In total, we perform `N + N-1 + N-2 + .... + 1 =
+1/2*(N+1)*N` tests, causing the quadratic $O(N^2)$
 complexity.
 
 **Example**: We use an example to illustrate this worst-case complexity.
 In fact, we will construct the oracle causing this complexity directly
 from this process. Consider the input `1,2,3,4,5`{.verbatim}, which for
-simplicity we will just write as `12345`{.verbatim} below.
+simplicity we will just write as `12345` below.
 
   test   input   result   comment
   ------ ------- -------- ------------------------------------------------------------------------------------------
@@ -369,7 +370,7 @@ def test(s):
     return s in {'12345','1234','124','14'}
 ```
 
-[Note]{.underline}: pay attention to test 17 where we have 124 as F
+> pay attention to test 17 where we have 124 as F
 instead of P. The reason is because if we have 124 as P, then we would
 now test 123, which must be a P because 123 was a P in test 7 (i.e., we
 cannot have 123 as a P in one test and as an F in another). And if
