@@ -21,7 +21,7 @@ In short, `UNSAT` is faster and has a better `GPU`,  but `DYNAROARS` has more co
 * After your account is created, I will send you information to log in. This includes your username USERNAME and instructions to log in
 
 
-# Log in ORIGIN
+# Log in
 
 * Do the following on your machine that has the SSH public key you sent me:
   * You can simply type `ssh USERNAME@HOSTNAME -p PORTNUMBER` and you should automatically log in
