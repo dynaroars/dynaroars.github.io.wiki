@@ -6,7 +6,7 @@
 
 # Papers to read
 * `Rise of Concerns About AI: Reflections and Directions` by Thomas G. Dietterich, Eric J. Horvitz. Communications of the ACM, October 2015, Vol. 58 No. 10, Pages 38-40
-*`Trustworthy AI` by Jeannette M. Wing . Communications of the ACM, October 2021, Vol. 64 No. 10, Pages 64-71
+* `Trustworthy AI` by Jeannette M. Wing . Communications of the ACM, October 2021, Vol. 64 No. 10, Pages 64-71
 
 
 
