@@ -244,9 +244,6 @@ Method to verify that an imperative program is correct with respect to a given s
         //Thus using this loop invariant i<=N we can prove the validity of the Hoare tripple.
         // The loop invariant i <= N is *sufficiently strong* to let us prove the program satisfy the specifications.
 
-```{=html}
-<!-- -->
-```
 -   Example 2 (*insufficiently* strong): attempt to use `N >= 0` to
     prove program
 
@@ -284,21 +281,21 @@ using examples, can help.
 
 ## Best-case Complexity
 
-DD has a $O(\lg N)$ (where `N`{.verbatim} is the input size) *best case*
+DD has a $O(\lg N)$ (where `N` is the input size) *best case*
 complexity when its binary search-like approach is effective, i.e., can
 reduce the input by half each time.
 
 **Example**: Consider the oracle or test that returns **F** on either
-(i) inputs containing the string `5`{.verbatim} or (ii) the input
-`1,2,3,4,5`{.verbatim}, which for simplicity we will just write as
+(i) inputs containing the string `5` or (ii) the input
+`1,2,3,4,5`, which for simplicity we will just write as
 `12345`{.verbatim} below.
 
   test   input   result   comment
   ------ ------- -------- -----------------------------------------------------------------------------------------------------------------
   1      12345   **F**    starting DD with original input 12345, which is a fail (**F**)
-                          `n=2`{.verbatim} 12/345
+                          `n=2` 12/345
   2      345     **F**    we can remove 12 from 12345, restart DD on input 345
-                          `n=2`{.verbatim} 34/5
+                          `n=2` 34/5
   3      5       **F**    we can remove 34 from 345, since 5 can nolonger be splitted, DD stops and return 5 as the minimal failure input
 
 ## Worst-case Complexity
@@ -307,7 +304,7 @@ DD has a **quadratic** *worst case* complexity, i.e., $O(N^2)$. That is,
 for some oracle (and sequence of splits), we can make DD perform
 $O(N^2)$ tests. The idea is that for an input of size `N` we
 would have to run $O(N)$ tests to reduce to a smaller input of size
-`N1` that is `N-1`{.verbatim}. Then from the new input of
+`N1` that is `N-1`. Then from the new input of
 size `N1`, we would have to run `O(N1)`{.verbatim} tests to
 reduce to a smaller input of size `N2`{.verbatim} that is
 `N1-1`{.verbatim}. This keeps going until we reach an input of size 1.
@@ -317,47 +314,47 @@ complexity.
 
 **Example**: We use an example to illustrate this worst-case complexity.
 In fact, we will construct the oracle causing this complexity directly
-from this process. Consider the input `1,2,3,4,5`{.verbatim}, which for
+from this process. Consider the input `1,2,3,4,5`, which for
 simplicity we will just write as `12345` below.
 
   test   input   result   comment
   ------ ------- -------- ------------------------------------------------------------------------------------------
   1      12345   **F**    starting DD with original input 12345, which is a fail (**F**)
-                          `n=2`{.verbatim} 12/345
+                          `n=2` 12/345
   2      345     P        cannot remove 12
   3      12      P        cannot remove 345
-                          `n=4`{.verbatim} 1/2/3/45
+                          `n=4` 1/2/3/45
   4      2345    P        cannot remove 1
   5      1345    P        cannot remove 2
   6      1245    P        cannot remove 3
   7      123     P        cannot remove 45
-                          `n=5`{.verbatim} 1/2/3/4/5
+                          `n=5` 1/2/3/4/5
   8      2345    P        cannot remove 1 (same as test 4)
   9      1345    P        cannot remove 2 (same as test 5)
   10     1245    P        cannot remove 3 (same as test 6)
   11     1235    P        cannot remove 4
   12     1234    **F**    we can remove 5 from 12345, restart DD with input `1234`{.verbatim}
-                          `n=2`{.verbatim} 12 / 34
+                          `n=2` 12 / 34
   13     34      P        cannot remove 12
   14     12      P        cannot remove 34 (same as test 3)
-                          `n=4`{.verbatim} 1234
+                          `n=4` 1234
   15     234     P        cannot remove 1
   16     134     P        cannot remove 2
   17     124     **F**    we can remove 3 from 1234, restart DD with input `124`{.verbatim}
-                          `n=2`{.verbatim} 1/24
+                          `n=2` 1/24
   18     24      P        cannot remove 1
   19     1       P        cannot remove 24
-                          `n=3`{.verbatim} 1/2/4
+                          `n=3` 1/2/4
   20     24      P        cannot remove 1 (same as test 18)
   21     14      **F**    we can remove 2 from 124, restart DD with input `14`{.verbatim}
-                          `n=2`{.verbatim} 1/4
+                          `n=2` 1/4
   22     4       P        cannot remove 1
   23     1       P        cannot remove 4. (same as test 19). DD stops and returns 14 as the minimal failure input
 
 Thus in this example where we have an input of size `N=5`{.verbatim}, we
-perform DD on `23`{.verbatim} tests, i.e., $O(N^2)$. Note that we redo
+perform DD on `23` tests, i.e., $O(N^2)$. Note that we redo
 many tests (e.g., test 8 is the same as test 4), but in general we do
-`O(N^2)`{.verbatim} unique tests.
+`O(N^2)` unique tests.
 
 **Constructing the oracle**: From the above worst case execution, we can
 reconstruct the oracle or test that results in this execution. This is
