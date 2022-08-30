@@ -1,10 +1,11 @@
 # Meetings
 
-* **8/23/2022**: First day meeting of Fall'22. 
-  * Read: [`Measuring Empirical Computational Complexity`](https://cacm.acm.org/magazines/2022/7/262079-toward-verified-artificial-intelligence/fulltext) by Sanjit A. Seshia, Dorsa Sadigh, S. Shankar Sastry.  Communications of the ACM, July 2022, Vol. 65 No. 7, Pages 46-55
-
-**8/30/2022**: Computational Complexity Analysis. 
+* **8/30/2022**: Computational Complexity Analysis. 
   * Read: [`Measuring Empirical Computational Complexity`](https://doi.org/10.1145/1287624.1287681) by Goldsmith, Simon F. and Aiken, Alex S. and Wilkerson, Daniel S. In *Proceedings of the the 6th joint meeting of the European software engineering conference and the ACM SIGSOFT symposium on The foundations of software engineering*. 2007
+
+* **8/23/2022**: First day meeting of Fall'22. 
+  * Read: [`Toward Verified Artificial Intelligence`](https://cacm.acm.org/magazines/2022/7/262079-toward-verified-artificial-intelligence/fulltext) by Sanjit A. Seshia, Dorsa Sadigh, S. Shankar Sastry.  Communications of the ACM, July 2022, Vol. 65 No. 7, Pages 46-55
+
 
 # Papers to read
 * `Rise of Concerns About AI: Reflections and Directions` by Thomas G. Dietterich, Eric J. Horvitz. Communications of the ACM, October 2015, Vol. 58 No. 10, Pages 38-40
