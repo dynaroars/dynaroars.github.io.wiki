@@ -10,8 +10,8 @@
 # Papers to read
 * `Rise of Concerns About AI: Reflections and Directions` by Thomas G. Dietterich, Eric J. Horvitz. Communications of the ACM, October 2015, Vol. 58 No. 10, Pages 38-40
 * `Trustworthy AI` by Jeannette M. Wing . Communications of the ACM, October 2021, Vol. 64 No. 10, Pages 64-71
-* [`Introduction to Neural Network Verification`](https://arxiv.org/abs/2109.10317) by Aws Albarghouthi University. Foundations and Trends in Programming Languages, 7(1–2), pp.1-157.
-
+* [`Introduction to Neural Network Verification`](https://arxiv.org/abs/2109.10317) by Aws Albarghouthi University. Foundations and Trends in Programming Languages, 2021.
+* [`A review of formal methods applied to machine learning`](https://arxiv.org/abs/2104.02466) by Caterina Urban, and Antoine Miné. 2021.
 
 
 
