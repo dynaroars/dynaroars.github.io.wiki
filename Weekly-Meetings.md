@@ -12,7 +12,7 @@
 * `Trustworthy AI` by Jeannette M. Wing . Communications of the ACM, October 2021, Vol. 64 No. 10, Pages 64-71
 * [`Introduction to Neural Network Verification`](https://arxiv.org/abs/2109.10317) by Aws Albarghouthi University. Foundations and Trends in Programming Languages, 2021.
 * [`A review of formal methods applied to machine learning`](https://arxiv.org/abs/2104.02466) by Caterina Urban, and Antoine Miné. 2021.
-
+* [`Adversarial Robustness of Deep Neural Networks: A Survey from a Formal Verification Perspective`](http://arxiv.org/abs/2008.10715). 2022
 
 
 
