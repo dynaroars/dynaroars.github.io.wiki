@@ -1,5 +1,8 @@
 # Meetings
 
+* **9/6/2022**: DNN Verification with Interval Abstraction
+  * Read: none.  Presentation: **Hai** ([slides](https://github.com/dynaroars/dynaroars.github.io/files/9500450/intro.pdf), materials taken from ReluVal paper)
+
 * **8/30/2022**: Computational Complexity Analysis. 
   * Read: [`Measuring Empirical Computational Complexity`](https://doi.org/10.1145/1287624.1287681) by Goldsmith, Simon F. and Aiken, Alex S. and Wilkerson, Daniel S. In *Proceedings of the the 6th joint meeting of the European software engineering conference and the ACM SIGSOFT symposium on The foundations of software engineering*. 2007.  Reading lead: **Didier**
 
