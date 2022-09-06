@@ -16,7 +16,8 @@
 * [`Automatically Checking an Implementation against Its Formal Specification`]() by Sergio Antoy and Dick Hamlet. 2000
 * [`Generating test case for algebraic specification based on Tabu search and genetic algorithm`]() by Bo Yu and Yemei Qin. 2017
 
+# Slides
 
-[intro.pdf](https://github.com/dynaroars/dynaroars.github.io/files/9500450/intro.pdf)
+* [`Introdiuction to DNN verification`](https://github.com/dynaroars/dynaroars.github.io/files/9500450/intro.pdf)
 
 
