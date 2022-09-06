@@ -18,6 +18,6 @@
 
 # Slides
 
-* [`Introdiuction to DNN verification`](https://github.com/dynaroars/dynaroars.github.io/files/9500450/intro.pdf)
+* [`Introduction to DNN verification`](https://github.com/dynaroars/dynaroars.github.io/files/9500450/intro.pdf) - 09/06/22
 
 
