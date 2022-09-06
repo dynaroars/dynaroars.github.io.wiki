@@ -17,4 +17,6 @@
 * [`Generating test case for algebraic specification based on Tabu search and genetic algorithm`]() by Bo Yu and Yemei Qin. 2017
 
 
+[intro.pdf](https://github.com/dynaroars/dynaroars.github.io/files/9500450/intro.pdf)
+
 
