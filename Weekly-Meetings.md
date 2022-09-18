@@ -1,5 +1,7 @@
 # Meetings
 
+* **9/13/2022**: [`Generating test case for algebraic specification based on Tabu search and genetic algorithm`](https://ieeexplore.ieee.org/abstract/document/825766) by Bo Yu and Yemei Qin. 2017. Reading lead: Linhan
+
 * **9/6/2022**: DNN Verification with Interval Abstraction
   * Read: none.  Presentation: **Hai** ([slides](https://github.com/dynaroars/dynaroars.github.io/files/9500450/intro.pdf), materials taken from ReluVal paper)
 
@@ -17,7 +19,6 @@
 * [`A review of formal methods applied to machine learning`](https://arxiv.org/abs/2104.02466) by Caterina Urban, and Antoine Miné. 2021.
 * [`Adversarial Robustness of Deep Neural Networks: A Survey from a Formal Verification Perspective`](http://arxiv.org/abs/2008.10715). 2022
 * [`Automatically Checking an Implementation against Its Formal Specification`]() by Sergio Antoy and Dick Hamlet. 2000
-* [`Generating test case for algebraic specification based on Tabu search and genetic algorithm`]() by Bo Yu and Yemei Qin. 2017
 
 # Slides
 
