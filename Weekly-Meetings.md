@@ -1,6 +1,6 @@
 # Meetings
 
-* **9/13/2022**: [`Generating test case for algebraic specification based on Tabu search and genetic algorithm`](https://ieeexplore.ieee.org/abstract/document/825766) by Bo Yu and Yemei Qin. 2017. Reading lead: Linhan
+* **9/13/2022**: [`Generating test case for algebraic specification based on Tabu search and genetic algorithm`](https://ieeexplore.ieee.org/abstract/document/825766) by Bo Yu and Yemei Qin. 2017. Reading lead: **Linhan**
 
 * **9/6/2022**: DNN Verification with Interval Abstraction
   * Read: none.  Presentation: **Hai** ([slides](https://github.com/dynaroars/dynaroars.github.io/files/9500450/intro.pdf), materials taken from ReluVal paper)
