@@ -1,6 +1,7 @@
 # Meetings
 
-* **9/13/2022**: * [`Automatically Checking an Implementation against Its Formal Specification`](https://ieeexplore.ieee.org/abstract/document/825766) by Sergio Antoy and Dick Hamlet. TSE 2000. Reading lead: **Linhan**
+* **9/13/2022**: Algebraic Specifications and Rewriting Rules 
+  * [`Automatically Checking an Implementation against Its Formal Specification`](https://ieeexplore.ieee.org/abstract/document/825766) by Sergio Antoy and Dick Hamlet. TSE 2000. Reading lead: **Linhan**
 
 * **9/6/2022**: DNN Verification with Interval Abstraction
   * Read: none.  Presentation: **Hai** ([slides](https://github.com/dynaroars/dynaroars.github.io/files/9500450/intro.pdf), materials taken from ReluVal paper)
