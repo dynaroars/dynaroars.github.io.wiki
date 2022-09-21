@@ -1,5 +1,8 @@
 # Meetings
 
+* **9/20/2022**: Soundness in static analysis
+  * [`What is soundness (in static analysis)?`](http://www.pl-enthusiast.net/2017/10/23/what-is-soundness-in-static-analysis/) by Mike Hicks. PL Enthusiast Blog 2017. Reading lead: **Vu**
+
 * **9/13/2022**: Algebraic Specifications and Rewriting Rules 
   * [`Automatically Checking an Implementation against Its Formal Specification`](https://ieeexplore.ieee.org/abstract/document/825766) by Sergio Antoy and Dick Hamlet. TSE 2000. Reading lead: **Linhan**
 
