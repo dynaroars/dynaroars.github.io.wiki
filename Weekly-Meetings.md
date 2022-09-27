@@ -1,5 +1,8 @@
 # Meetings
 
+* **9/27/2022**: Numerical Invariant Generation
+  * [`Templates and Recurrences: Better Together`](https://doi.org/10.1145/3385412.3386035) by Breck, J., Cyphert, J., Kincaid, Z., and Reps, T. PLDI 2020. Reading lead: **Didier**
+
 * **9/20/2022**: Soundness in static analysis
   * [`What is soundness (in static analysis)?`](http://www.pl-enthusiast.net/2017/10/23/what-is-soundness-in-static-analysis/) by Mike Hicks. PL Enthusiast Blog 2017. Reading lead: **Vu**
 
