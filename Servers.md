@@ -7,7 +7,6 @@ Our group has _two_ servers. They will _always_ run [Debian](https://www.debian.
 
 * **UNSAT** (LINUX-N02774)
   * Alienware Aurora, 16 cores, 32 threads, 5.20GHz (12th Gen Intel(R) Core(TM) i9-12900KF), 64GB of RAM.
-UNSAT
 * **DYNAROARS**
   * Lenovo ThinkStation, 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX), 64GB of RAM.
 
