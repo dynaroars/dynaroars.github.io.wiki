@@ -8,6 +8,12 @@
 :PROPERTIES:
 :CUSTOM_ID: meetings
 :END:
+
+- *10/4/2022*: VNN-COM'22 results
+  - https://sites.google.com/view/vnn2022
+    by Bak et al., 2022.
+    Reading lead: *Ha*
+
 - *9/27/2022*: Numerical Invariant Generation
   - [[https://doi.org/10.1145/3385412.3386035][Templates and Recurrences: Better Together]]
     by Breck, J., Cyphert, J., Kincaid, Z., and Reps, T. PLDI 2020.
