@@ -9,7 +9,7 @@
 :CUSTOM_ID: meetings
 :END:
 
-- *10/4/2022*: VNN-COM'22 results
+- *10/4/2022*: VNN-COMP'22 results
   - [[https://sites.google.com/view/vnn2022][https://sites.google.com/view/vnn2022]]
     by Bak et al., 2022.
     Reading lead: *Hai*
