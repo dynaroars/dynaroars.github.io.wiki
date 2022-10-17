@@ -5,8 +5,7 @@ Students
 - Facebook Fellowship (deadline *September 2023*): https://research.facebook.com/fellowship/#application-dates
 - IBM
 - Amazon
-- Microsoft: https://www.microsoft.com/en-us/research/academic-program/faculty-fellowship/proposal/
-- Qualcomm
+- Microsoft
 
 Faculty
 - IBM
@@ -15,3 +14,5 @@ Faculty
 - Google
 - Amazon
 - NASA
+- Microsoft: https://www.microsoft.com/en-us/research/academic-program/faculty-fellowship/proposal/
+- Qualcomm
