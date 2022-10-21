@@ -5,13 +5,13 @@ Students
 - Facebook Fellowship (deadline *September 2023*): https://research.facebook.com/fellowship/#application-dates
 - IBM
 - Amazon
-- Microsoft
+- Microsoft: 
 
 Faculty
 - IBM
 - Sony
 - Facebook
-- Google
+- Google (deadline Nov-Dec): https://research.google/outreach/research-scholar-program/
 - Amazon
 - NASA
 - Microsoft: https://www.microsoft.com/en-us/research/academic-program/faculty-fellowship/proposal/
