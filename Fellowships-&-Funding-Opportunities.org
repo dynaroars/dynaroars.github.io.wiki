@@ -9,10 +9,11 @@ Students
 
 Faculty
 - IBM
-- Sony
+- Sony (deadline September)
 - Facebook
 - Google (deadline Nov-Dec): https://research.google/outreach/research-scholar-program/
-- Amazon
+- Amazon (deadline October)
 - NASA
 - Microsoft: https://www.microsoft.com/en-us/research/academic-program/faculty-fellowship/proposal/
 - Qualcomm
+- Nvidia: https://www.vmware.com/company/research/faculty-programs.html
