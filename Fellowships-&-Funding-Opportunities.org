@@ -1,4 +1,4 @@
-Students
+* Students
 
 - Google Fellowship (deadline *September 2023*):  https://research.google/outreach/phd-fellowship/
 - Nvidia Fellowship (deadline ??):  https://www.nvidia.com/en-us/research/graduate-fellowships/  
@@ -7,7 +7,7 @@ Students
 - Amazon
 - Microsoft: 
 
-Faculty
+* Faculty
 - IBM
 - Sony (deadline September)
 - Facebook
