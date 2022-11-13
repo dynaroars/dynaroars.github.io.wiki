@@ -16,4 +16,6 @@ Faculty
 - NASA
 - Microsoft: https://www.microsoft.com/en-us/research/academic-program/faculty-fellowship/proposal/
 - Qualcomm
-- Nvidia: https://www.vmware.com/company/research/faculty-programs.html
+- Nvidia: https://mynvidia.force.com/HardwareGrant/s/Application
+- VMWare: https://www.vmware.com/company/research/faculty-programs.html 
+
