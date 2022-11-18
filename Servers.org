@@ -16,12 +16,11 @@ sources list). Of course, you can download and install anything in your
 local/home directory. If in doubt, contact me.
 #+end_quote
 
-- *UNSAT* (LINUX-N02774) ::  Alienware Aurora, 16 cores, 32 threads, 5.20GHz (12th Gen Intel(R) Core(TM) i9-12900KF), 64GB of RAM.
-- *DYNAROARS* :: Lenovo ThinkStation, 64 cores, 128 threads, 4.3GHz (AMD Ryzen
-    Threadripper PRO 3995WX), 64GB of RAM.
+- *UNSAT* (LINUX-N02774 / lli-debu.me:7022) ::  Alienware Aurora, 16 cores, 24 threads, 5.20GHz (12th Gen Intel(R) Core(TM) i9-12900KF), 64GB of RAM.
+- *DYNAROARS* (lli-debu.me:5022) :: Lenovo ThinkStation, 64 cores, 128 threads, 4.3GHz (AMD Ryzen
+    Threadripper PRO 3995WX), 128GB of RAM， Nvidia RTX 3080 Ti.
 
-In short, =UNSAT= is faster and has a better =GPU=, but =DYNAROARS= has
-more cores.
+In short, =UNSAT='s CPU is faster but has less cores, and =DYNAROARS= has more cores and better GPU.
 
 ** Getting an account
 :PROPERTIES:
