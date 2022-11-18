@@ -20,7 +20,7 @@ local/home directory. If in doubt, contact me.
 - *DYNAROARS* (lli-debu.me:5022) :: Lenovo ThinkStation, 64 cores, 128 threads, 4.3GHz (AMD Ryzen
     Threadripper PRO 3995WX), 128GB of RAM， Nvidia RTX 3080 Ti.
 
-In short, =UNSAT='s CPU is faster but has less cores, and =DYNAROARS= has more cores and better GPU.
+In short, =UNSAT='s CPU is faster(but less cores), and =DYNAROARS= has more cores and better GPU.
 
 ** Getting an account
 :PROPERTIES:
