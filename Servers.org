@@ -12,7 +12,7 @@ GNU/Linux [[https://www.debian.org/][Debian]] /stable/.
 #+begin_quote
 *DO NOT* install any thing other than Debian stable packages to these
 computers (e.g., do not mix unstable or new repositories to =apt=
-sources list). Of course, you can download and install anything in your
+sources list). You can download and install anything in your
 local/home directory. If in doubt, contact me.
 #+end_quote
 
