@@ -6,6 +6,9 @@
 - IBM
 - Amazon
 - Microsoft: 
+- CRA Undergrad Award
+- CRA Grad Award
+- ACM Dissertation Award
 
 * Faculty
 - IBM
@@ -18,6 +21,7 @@
 - Qualcomm
 - Nvidia: https://mynvidia.force.com/HardwareGrant/s/Application
 - VMWare: https://www.vmware.com/company/research/faculty-programs.html 
-- Cisco
-
+- Cisco: [[https://research.cisco.com/open-rfps][https://research.cisco.com/open-rfps]] (no deadline?)
+- Intel: [[https://www.intel.com/content/www/us/en/research/overview.html][https://www.intel.com/content/www/us/en/research/overview.html]]
+- Mozzila: 
 
