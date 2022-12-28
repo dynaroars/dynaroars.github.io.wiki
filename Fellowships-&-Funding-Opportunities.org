@@ -3,6 +3,7 @@
 - Google Fellowship (deadline *September 2023*):  https://research.google/outreach/phd-fellowship/
 - Nvidia Fellowship (deadline ??):  [[https://www.nvidia.com/en-us/research/graduate-fellowships/  ][https://www.nvidia.com/en-us/research/graduate-fellowships/  ]]
 - Facebook Fellowship (deadline *September 2023*): [[https://research.facebook.com/fellowship/][https://research.facebook.com/fellowship/]]
+- Qualcomm Innovation Fellowship: [[https://www.qualcomm.com/research/university-relations/innovation-fellowship][https://www.qualcomm.com/research/university-relations/innovation-fellowship]]
 - IBM
 - Amazon
 - Microsoft: 
@@ -18,7 +19,7 @@
 - Amazon (deadline October)
 - NASA
 - Microsoft: https://www.microsoft.com/en-us/research/academic-program/faculty-fellowship/proposal/
-- Qualcomm
+- Qualcomm: [[https://www.qualcomm.com/research/university-relations][https://www.qualcomm.com/research/university-relations]]
 - Nvidia: https://mynvidia.force.com/HardwareGrant/s/Application
 - VMWare: https://www.vmware.com/company/research/faculty-programs.html 
 - Cisco: [[https://research.cisco.com/open-rfps][https://research.cisco.com/open-rfps]] (no deadline?)
