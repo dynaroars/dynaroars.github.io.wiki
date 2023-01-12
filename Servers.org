@@ -38,7 +38,7 @@ local/home directory. If in doubt, contact me.
   me:
   - You can simply type =ssh USERNAME@HOSTNAME -p PORTNUMBER= and you
     should automatically log in
-  - Or, you can add the following to your ~/.ssh/config file
+  - Or, you can add the following to your =~/.ssh/config= file
 
 #+begin_example
 Host SomeName
