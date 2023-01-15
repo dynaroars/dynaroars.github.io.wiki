@@ -131,8 +131,6 @@ you’ll have to write a grant with me / dept will cover the student / you have 
 
         Natural Language Processing.
 
-
-
 ** Co-advising
 1. How much overlap would they have in research?
 1. Have these advisors co-advised in the past? Or worked together in the past?
