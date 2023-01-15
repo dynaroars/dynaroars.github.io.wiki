@@ -19,7 +19,6 @@ My answers to https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor
 
 1. Does the advisor consider themselves a "hands-on" or "hands-off" advisor?
 A: Usually I am more hands-on for junior students and help iron out many low-level details to the best extent possible. As students become more senior/mature, I would gradually transition to a hands-off advisor.
-
 That's typical scenario. Though in many cases newly joined members are highly capable and indepent, in which cases I become a hands-off advisor.
 
 1. How does the advisor give feedback on papers/what is their feedback style?
