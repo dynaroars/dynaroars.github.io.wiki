@@ -1,5 +1,6 @@
 #+TITLE: Answers to Ph.D. Advisor Guide
 
+#+HTML_HEAD: <link rel="stylesheet" href="https://dynaroars.github.io/files/org.css">
 
 My answers to https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf, inspired by [[https://jbhuang0604.github.io/advisor_guide.html][Jia-Bin Huang's answers]]
 
@@ -11,7 +12,7 @@ My answers to https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor
    A: I did my Ph.D. in CS in the University of New Mexico-Albuquerque.  I started wanting to work on evolutionary computing, and then gradually changed to software engineering and programming languages.
    
 1. What have previous lab members done after getting their PhD? [Gone to industry?/Post-doc?/Professor?]
-   A: So far I have only graduated 1 Ph.D. student: Guolong Zheng (2022) joined A10Networks.
+   A: So far I have only graduated one Ph.D. student: Guolong Zheng (2022) joined A10Networks.
    
 1. What is the lab structure? [how collaborative/disjointed are lab members' projects?]
    A: Each Ph.D. student has projects that they is leading (i.e., where they will be the first author). Lab members are encouraged to collaborate if there is a match. On average, you will likely work on one primary project (that you lead) and collaborate support 1-2 other projects. In the group meeting each week, you will also hear about the progress of other projects.
@@ -20,7 +21,6 @@ My answers to https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor
 A: Usually I am more hands-on for junior students and help iron out many low-level details to the best extent possible. As students become more senior/mature, I would gradually transition to a hands-off advisor.
 
 That's typical scenario. Though in many cases newly joined members are highly capable and indepent, in which cases I become a hands-off advisor.
-
 
 1. How does the advisor give feedback on papers/what is their feedback style?
 A: for the students' first papers, I would ask for drafts and revise the draft iteratively with the students. Typically this means I would rewrite almost the entire paper for their first papers.  This helps the students see how papers are written.  Same thing with paper rebuttals, I will work with the students and revise the writing directly.
@@ -53,21 +53,17 @@ Before reading the paper, we talk about our progress, e.g., each person talks ab
    
 1. What other expectations does the advisor have for their students: time/vacation/paper/project/experiment wise etc.
 A:
-- I want you to *have FUN* with your research.  You can have a 4-5 weeks per year vacation (usually during the winter break). Just let me know when you plan to be away.
-
-- 
+- I want you to *have FUN* with your research. 
 - You will have *freedom to work on what you want* (of course it should be something related to software analysis, but I am very opened to cross-disciplinary research).
-  
--  You have the *freedom to work wherever you want*.  I usually on campus so it is easier to find me for in-person meetings if you're in the lab.
-  
--  For the project where you lead,  you will be in charge, i.e., stay on top of the projects you and communicate well with all the collaborators involved.
-  
+- You have the *freedom to work wherever you want*.  I usually on campus so it is easier to find me for in-person meetings if you're in the lab.  
+- For the project where you lead,  you will be in charge, i.e., stay on top of the projects you and communicate well with all the collaborators involved.
+- You can have a 4-5 weeks per year vacation (usually during the winter break). Just let me know when you plan to be away.
 
 “When have you given a letter of concern? Why?”
 ◻
 “What do you do when students are struggling”?
 
-Research Fit & Projects
+** Research Fit & Projects
 
     How directly applicable will your future technical skills be to the roles you want after graduating. (If set on industry)
 
