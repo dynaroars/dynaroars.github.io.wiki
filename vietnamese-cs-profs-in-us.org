@@ -1,0 +1,34 @@
+#+TITLE: Vietnamese CS Faculty in the US
+
+#+HTML_HEAD: <link rel="stylesheet" href="https://dynaroars.github.io/files/org.css">
+
+
+* Vietnamese CS Faculty in the US
+ - Goal: for students seeking for Vietnamese Profs. to do Ph.D. in CS in the US
+ - Inclusion Criteria:  Vietnamese, tenured/tenured-track, can advise CS *Ph.D* students.  Similar to the [[https://csrankings.org/faq.html][inclusion criteria]] at [[https://csrankings.org][CSRankings.org]]
+ - If these info are not accurate, please email me (tvnATgmuDOTedu) or create a [[https://github.com/dynaroars/dynaroars.github.io/issues][Github issue]].
+
+|------------------+-------+--------------------------------------+---------------------------------------------|
+| Name             | Dept. | Univ                                 | Research Areas                              |
+|------------------+-------+--------------------------------------+---------------------------------------------|
+| [[http://www.people.vcu.edu/~tndinh/][Thang N. Dinh]]    | CS    | Virginia Commonwealth University     | Data Mining; Security                       |
+| [[https://hunglvosu.github.io/][Hung Le]]          | CS    | University of Massachussets-Amsherst | Theory                                      |
+| [[https://thanghoang.github.io/][Thang Hoang]]      | CS    | Virgina Tech                         | Security                                    |
+| [[https://sites.google.com/view/v2a2/about][Dung H Tran]]      | CS    | University of Nebraska-Lincoln       | Logics; Formal Methods                      |
+| [[https://anhnguyen.me/research/][Anh Nguyen]]       | CS    | Auburn University                    | AI/ML                                       |
+| [[https://www.ccs.neu.edu/home/hlnguyen/][Huy L Nguyen]]     | CS    | Northeastern University              | Theory                                      |
+| [[https://luanvietnguyen.github.io/][Luan V. Nguyen]]   | CS    | University of Dayton                 | Logics; Formal Methods                      |
+| [[https://www3.cs.stonybrook.edu/~minhhoai/][Minh-Hoai Nguyen]] | CS    | Stonybrook                           | Computer Vision                             |
+| [[https://tigerweb.towson.edu/npnguyen/][Nam Nguyen]]       | CS    | Towson University                    | Data Mining, Security                       |
+| [[https://sites.google.com/site/vantam/][Tam Nguyen]]       | CS    | University of Dayton                 | Computer Vision; ML                         |
+| [[https://dynaroars.github.io/][ThanhVu Nguyen]]   | CS    | George Mason University              | Software Engineering; Programming Languages |
+| [[https://thu-d-nguyen.cs.rutgers.edu/][Thu D. Nguyen]]    | CS    | Rutgers University                   | Computer Architecture                       |
+| [[https://personal.utdallas.edu/~tien.n.nguyen/index.html][Tien Nguyen]]      | CS    | UT Dallas                            | Software Engineering                        |
+| [[https://ksuweb.kennesaw.edu/~tnguy360/][Tu Nguyen]]        | CS    | Kennesaw State University            | Networking, Cybersecurity                   |
+| [[https://scholar.google.com/citations?user=bpqJ-N0AAAAJ][Tung Nguyen]]      | CS    | Auburn                               | Software Engineering                        |
+| [[https://academic.udayton.edu/PhuPhung/][Phu Phung]]        | CS    | University of Dayton                 | Security                                    |
+| [[https://www.cise.ufl.edu/~mythai/][My Thai]]          | CS    | University of Florida                | Data Mining; ML                             |
+| [[https://nitrieu.github.io/][Ni Trieu]]         | CS    | Arizona State University             | Security                                    |
+|------------------+-------+--------------------------------------+---------------------------------------------|
+
+

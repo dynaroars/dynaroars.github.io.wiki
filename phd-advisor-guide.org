@@ -77,14 +77,21 @@ My answers to https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor
 
 ** Funding / Obligations
 1. Where does their funding primarily come from? [If military / industry-focused funding bothers you, figure this out]
-1. What are their constraints from their funding source? [Some restrict research topic and change final deliverables. Some add
-work — writing progress reports, traveling, preparing presentations for the funding source or engineering overhead for
-integration]
+   - Most of my funding sources are from NSF and some are from the industry (e.g., Facebook).  All of my funded projects are on basic/fundamental scientific research.
+     
+1. What are their constraints from their funding source? [Some restrict research topic and change final deliverables. Some add work — writing progress reports, traveling, preparing presentations for the funding source or engineering overhead for integration]
+  - Occasionally I may need your assistance on progress reports and presentations if you are funded through specific grants.  But in general very minimal (or no) constraints.
+
 1. If your advisor made you work on a project in their area that you are least interested in (e.g. for a grant) would you still be
 excited doing that work? [Useful for choosing between advisors]
-1. If you run out of your primary funding for a student how do you expect the student to handle that” [advisor’s responsibility /
-you’ll have to write a grant with me / dept will cover the student / you have to find their own funding]
+  - Depends on your interests but it is extremely unlikely that you have to work on something you're not interested in.
+
+1. If you run out of your primary funding for a student how do you expect the student to handle that" [advisor’s responsibility / you’ll have to write a grant with me / dept will cover the student / you have to find their own funding]
+  - One main responsibility of a professor is finding funding to support their students. However, as a fallback, the department can also cover the student with TAship.  CS@GMU is very good at providing Ph.D. students TA-ships.  
+
 1. What does the quals process look like?
+   - The department has a [[https://cs.gmu.edu/current-students/doctoral-students/comprehensive-exam-new/][very specific guideline]] that students need to follow for the comprehensive exam. In short, it's quite straightforward and the student needs to write a paper describing the research area and problem they want to work on and present that paper.
+     
 1. Is there a TA requirement? / How often would I be expected to TA?
   - I am not aware if there is a TA requirement from the university or the department. Nevertheless, I strongly recommend doing a TA in your first or second year. Teaching is a great way to learn the fundamentals.  More practically, in some cases not having to support your GRA during the Spring/Fall semesters would allow me to support you during the Summers.
 
