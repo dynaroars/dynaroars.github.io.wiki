@@ -26,6 +26,7 @@
 | [[https://personal.utdallas.edu/~tien.n.nguyen/index.html][Tien Nguyen]]      | CS    | UT Dallas                            | Software Engineering                        |
 | [[https://ksuweb.kennesaw.edu/~tnguy360/][Tu Nguyen]]        | CS    | Kennesaw State University            | Networking, Cybersecurity                   |
 | [[https://scholar.google.com/citations?user=bpqJ-N0AAAAJ][Tung Nguyen]]      | CS    | Auburn University                    | Software Engineering                        |
+| [[https://www.cis.upenn.edu/~linhphan/][Linh Phan]]        | CS    | University of Pennsylvania           | Embeded System                              |
 | [[https://academic.udayton.edu/PhuPhung/][Phu Phung]]        | CS    | University of Dayton                 | Security                                    |
 | [[https://www.cise.ufl.edu/~mythai/][My Thai]]          | CS    | University of Florida                | Data Mining; ML                             |
 | [[https://nitrieu.github.io/][Ni Trieu]]         | CS    | Arizona State University             | Security                                    |
