@@ -1,7 +1,4 @@
-#+TITLE: Vietnamese CS Faculty in the US
-
 #+HTML_HEAD: <link rel="stylesheet" href="https://dynaroars.github.io/files/org.css">
-
 
 * Vietnamese CS Faculty in the US
  - Goal: for students seeking for Vietnamese profs. to do Ph.D. in CS in the US
