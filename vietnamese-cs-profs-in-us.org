@@ -11,9 +11,9 @@
 | [[http://www.people.vcu.edu/~tndinh/][Thang N. Dinh]]    | CS    | Virginia Commonwealth University     | Data Mining; Security                       |
 | [[https://hunglvosu.github.io/][Hung Le]]          | CS    | University of Massachussets-Amsherst | Theory                                      |
 | [[https://thanghoang.github.io/][Thang Hoang]]      | CS    | Virgina Tech                         | Security                                    |
-| [[https://sites.google.com/view/v2a2/about][Dung H Tran]]      | CS    | University of Nebraska-Lincoln       | Logics; Formal Methods                      |
+| [[https://sites.google.com/view/v2a2/about][Dung H. Tran]]     | CS    | University of Nebraska-Lincoln       | Logics; Formal Methods                      |
 | [[https://anhnguyen.me/research/][Anh Nguyen]]       | CS    | Auburn University                    | AI/ML                                       |
-| [[https://www.ccs.neu.edu/home/hlnguyen/][Huy L Nguyen]]     | CS    | Northeastern University              | Theory                                      |
+| [[https://www.ccs.neu.edu/home/hlnguyen/][Huy L. Nguyen]]    | CS    | Northeastern University              | Theory                                      |
 | [[https://khanhtn.engr.tamu.edu/][Khanh Nguyen]]     | CS    | Texas A&M                            | Systems                                     |
 | [[https://luanvietnguyen.github.io/][Luan V. Nguyen]]   | CS    | University of Dayton                 | Logics; Formal Methods                      |
 | [[https://www3.cs.stonybrook.edu/~minhhoai/][Minh-Hoai Nguyen]] | CS    | Stonybrook                           | Computer Vision                             |
