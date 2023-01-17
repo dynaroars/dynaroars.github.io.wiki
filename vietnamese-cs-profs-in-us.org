@@ -32,6 +32,5 @@
 | [[https://academic.udayton.edu/PhuPhung/][Phu Phung]]        | CS    | University of Dayton                 | Security                                    |
 | [[https://www.cise.ufl.edu/~mythai/][My Thai]]          | CS    | University of Florida                | Data Mining; ML                             |
 | [[https://nitrieu.github.io/][Ni Trieu]]         | CS    | Arizona State University             | Security                                    |
-+------------------+-------+--------------------------------------+---------------------------------------------|
 
 
