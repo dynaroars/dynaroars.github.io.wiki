@@ -58,19 +58,26 @@ My answers to https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor
 ** Research Fit & Projects
 
 1. How directly applicable will your future technical skills be to the roles you want after graduating. (If set on industry)
-   - Most of the future technical skills in computer vision and machine learning will apply to many (either research or engineering) roles in the industry.
-1. What’ research methods’ does the lab use? (What ‘types’ of papers / contributions / conferences targeted)
-   - Our work is often empirically driven and focuses on developing robust algorithms that work under unconstrained environments (e.g., everyday photos/videos). Target conferences are Vision CVPR/ICCV/ECCV; Graphics: SIGGRAPH/SIGGRAPH Asia; Learning: ICLR/NeurIPS. For work we wish to extend, we also publish in journals such as IEEE T-PAMI / IJCV.
+   - Most of the future technical skills in software engineering and programming languages will apply to many (either research or engineering) roles in the industry.
+
+1. What’ research methods’ does the lab use? (What 'types' of papers / contributions / conferences targeted)
+   - Our work is often on developing new techniques/algorithms and building tools.  Target conferences are (Software Engineering) ICSE/FSE/ASE/ISSTA; (Programming Languages): PLDI/OOPSLA. For work we wish to extend, we also publish in journals such as IEEE TSE.
+
 1. What are some of the projects that you and your students are currently working on?
-   - We are working on various computational photography projects, including view synthesis, 3D photos/videos, and generative models for controllable image/video synthesis. We are also interested in tackling challenging problems with positive societal impacts.
+   - We are working on various software analysis projects, including neural network verification and inference, analysis on highly-configurable software, and program testing, analysis, and repair.
+
 1. In general, do you tend to give your students projects or have them select their own?
-  - It depends. I prefer students to develop and pursue their ideas. My research agenda is my students’ agenda. However, this could be challenging for junior students. For junior students, I constrain the project scope a bit so they can focus on developing their core research skills.
+  - It depends. I prefer students to develop and pursue their ideas.  However, this could be challenging for junior students. For junior students, I give them project with smaller scope or have them work with together with a more experienced student so they can focus on developing their core research skills.
+
 1. Do you have particular projects that you see me working on?
-  - It depends on your background and interests.
+  - I have quite a few, but it all depends on your background and interests.
+
 1. How much freedom do you think I'd have in selecting my own projects?
   - We need to brainstorm to find projects or research directions that we are both passionate about. For example, if you select a project that is entirely outside my expertise, I will need more support to provide the support you need. If that's the case, we can discuss several options, such as switching to a different advisor or finding another faculty with the relevant expertise to co-advise your projects.
-1. Are there other students you are interested in working with? If so, what would they be working on project-wise”?
+
+1. Are there other students you are interested in working with? If so, what would they be working on project-wise?
    - I will be able to answer this after reviewing the pool of applicants.
+
 1. Would they have their own line of work or contribute to a bigger project/someone else's project?
    - It's up to you. Leading a project yourself is the best way to get you started for learning how to do research. Usually a, student has their line of work and 1-2 projects where they collaborate with/support others.
 
