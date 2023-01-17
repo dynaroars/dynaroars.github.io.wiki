@@ -6,12 +6,12 @@
 
 Welcome to the [dynaroars.github.io](https://dynaroars.github.io) wiki!
 
-* Weekly Meetings
+** Weekly Meetings
 :PROPERTIES:
 :CUSTOM_ID: meetings
 :END:
 
-** Schedule
+*** Schedule
 - *10/4/2022*: VNN-COMP'22 results
   - [[https://sites.google.com/view/vnn2022][https://sites.google.com/view/vnn2022]]
     by Bak et al., 2022.
@@ -42,7 +42,7 @@ Welcome to the [dynaroars.github.io](https://dynaroars.github.io) wiki!
     by Sanjit A. Seshia, Dorsa Sadigh, S. Shankar Sastry. CACM'22.
     Reading lead: *Vu*
 
-** Papers to read
+*** Papers to read
 :PROPERTIES:
 :CUSTOM_ID: papers-to-read
 :END:
@@ -59,7 +59,7 @@ Welcome to the [dynaroars.github.io](https://dynaroars.github.io) wiki!
 - [[http://arxiv.org/abs/2008.10715][Adversarial Robustness of Deep Neural Networks: A Survey from a Formal Verification Perspective]].
   2022
 
-** Slides
+*** Slides
 :PROPERTIES:
 :CUSTOM_ID: slides
 :END:
@@ -67,7 +67,7 @@ Welcome to the [dynaroars.github.io](https://dynaroars.github.io) wiki!
   09/06/22
 
 
-* Servers
+** Servers
 :PROPERTIES:
 :CUSTOM_ID: servers
 :END:
@@ -86,7 +86,7 @@ local/home directory. If in doubt, contact me.
     Threadripper PRO 3995WX), 128GB of RAM， Nvidia RTX 3080 Ti.
 
 
-** Getting an account
+*** Getting an account
 :PROPERTIES:
 :CUSTOM_ID: getting-an-account
 :END:
@@ -95,7 +95,7 @@ local/home directory. If in doubt, contact me.
 - After your account is created, I will send you information to log in.
   This includes your username USERNAME and instructions to log in
 
-** Log in
+*** Log in
 :PROPERTIES:
 :CUSTOM_ID: log-in
 :END:
@@ -115,7 +115,7 @@ Host SomeName
 After this, you can type =ssh SomeName= from the command line to
 automatically log in
 
-** Miscs
+*** Miscs
 :PROPERTIES:
 :CUSTOM_ID: miscs
 :END:
