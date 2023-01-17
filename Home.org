@@ -1,0 +1,129 @@
+#+TITLE: Dynaroars Info
+
+#+HTML_HEAD: <link rel="stylesheet" href="../docs/files/org.css">
+#+HTML_HEAD: <link rel="alternate stylesheet" href="https://dynaroars.github.io/files/org.css">
+
+
+Welcome to the [dynaroars.github.io](https://dynaroars.github.io) wiki!
+
+* Weekly Meetings
+:PROPERTIES:
+:CUSTOM_ID: meetings
+:END:
+
+** Schedule
+- *10/4/2022*: VNN-COMP'22 results
+  - [[https://sites.google.com/view/vnn2022][https://sites.google.com/view/vnn2022]]
+    by Bak et al., 2022.
+    Reading lead: *Hai*
+
+- *9/27/2022*: Numerical Invariant Generation
+  - [[https://doi.org/10.1145/3385412.3386035][Templates and Recurrences: Better Together]]
+    by Breck, J., Cyphert, J., Kincaid, Z., and Reps, T. PLDI 2020.
+    Reading lead: *Didier*
+- *9/20/2022*: Soundness in static analysis
+  - [[http://www.pl-enthusiast.net/2017/10/23/what-is-soundness-in-static-analysis/][What is soundness (in static analysis)?]]
+    by Mike Hicks. PL Enthusiast Blog 2017. Reading lead: *Vu*
+- *9/13/2022*: Algebraic Specifications and Rewriting Rules
+  - [[https://ieeexplore.ieee.org/abstract/document/825766][Automatically Checking an Implementation against Its Formal Specification]]
+    by Sergio Antoy and Dick Hamlet. TSE 2000. Reading lead: *Linhan*
+- *9/6/2022*: DNN Verification with Interval Abstraction
+  - Read: none. Presentation: *Hai*
+    ([[https://github.com/dynaroars/dynaroars.github.io/files/9500450/intro.pdf][slides]],
+    materials taken from ReluVal paper)
+- *8/30/2022*: Computational Complexity Analysis.
+  - Read:
+    [[https://doi.org/10.1145/1287624.1287681][Measuring Empirical Computational Complexity]]
+    by Goldsmith, Simon F. and Aiken, Alex S. and Wilkerson, Daniel S.
+    FSE'07. Reading lead: *Didier*
+- *8/23/2022*: First day meeting of Fall'22.
+  - Read:
+    [[https://cacm.acm.org/magazines/2022/7/262079-toward-verified-artificial-intelligence/fulltext][Toward Verified Artificial Intelligence]]
+    by Sanjit A. Seshia, Dorsa Sadigh, S. Shankar Sastry. CACM'22.
+    Reading lead: *Vu*
+
+** Papers to read
+:PROPERTIES:
+:CUSTOM_ID: papers-to-read
+:END:
+- Rise of Concerns About AI: Reflections and Directions by Thomas G.
+  Dietterich, Eric J. Horvitz. Communications of the ACM, October 2015,
+  Vol. 58 No. 10, Pages 38-40
+- Trustworthy AI by Jeannette M. Wing . Communications of the ACM,
+  October 2021, Vol. 64 No. 10, Pages 64-71
+- [[https://arxiv.org/abs/2109.10317][Introduction to Neural Network Verification]]
+  by Aws Albarghouthi University. Foundations and Trends in Programming
+  Languages, 2021.
+- [[https://arxiv.org/abs/2104.02466][A review of formal methods applied to machine learning]]
+  by Caterina Urban, and Antoine Miné. 2021.
+- [[http://arxiv.org/abs/2008.10715][Adversarial Robustness of Deep Neural Networks: A Survey from a Formal Verification Perspective]].
+  2022
+
+** Slides
+:PROPERTIES:
+:CUSTOM_ID: slides
+:END:
+- [[https://github.com/dynaroars/dynaroars.github.io/files/9500450/intro.pdf][Introduction to DNN verification]] -
+  09/06/22
+
+
+* Servers
+:PROPERTIES:
+:CUSTOM_ID: servers
+:END:
+Our group has /two/ servers. They will /always/ run
+GNU/Linux [[https://www.debian.org/][Debian]] /stable/.
+
+#+begin_quote
+*DO NOT* install any thing other than Debian stable packages to these
+computers (e.g., do not mix unstable or new repositories to =apt=
+sources list). You can download and install anything in your
+local/home directory. If in doubt, contact me.
+#+end_quote
+
+- *ALIENWARE* (LINUX-N02774 / lli-debu.me port 7022) ::  Alienware Aurora, 16 cores, 24 threads, 5.20GHz (12th Gen Intel(R) Core(TM) i9-12900KF), 64GB of RAM.
+- *DYNAROARS* (lli-debu.me port 5022) :: Lenovo ThinkStation, 64 cores, 128 threads, 4.3GHz (AMD Ryzen
+    Threadripper PRO 3995WX), 128GB of RAM， Nvidia RTX 3080 Ti.
+
+
+** Getting an account
+:PROPERTIES:
+:CUSTOM_ID: getting-an-account
+:END:
+- To get an account on the server, send me a request and your SSH public
+  key
+- After your account is created, I will send you information to log in.
+  This includes your username USERNAME and instructions to log in
+
+** Log in
+:PROPERTIES:
+:CUSTOM_ID: log-in
+:END:
+- Do the following on your machine that has the SSH public key you sent
+  me:
+  - You can simply type =ssh USERNAME@HOSTNAME -p PORTNUMBER= and you
+    should automatically log in
+  - Or, you can add the following to your =~/.ssh/config= file
+
+#+begin_example
+Host SomeName
+    Hostname HOSTNAME
+    Port PORTNUMBER
+    User USERNAME
+#+end_example
+
+After this, you can type =ssh SomeName= from the command line to
+automatically log in
+
+** Miscs
+:PROPERTIES:
+:CUSTOM_ID: miscs
+:END:
+- You can use an IDE such as =VSCode= to do remote development on these
+  servers (just connect to the server via the builtin remote login
+  method in VSCode). You can also use other editors that support remote
+  development (e.g., =Emacs= + =TRAMP=).
+- Do take advantage of the multicores these machine have. Most
+  programming languages support multiprocessing (e.g., =Python=) and can
+  significantly reduce program runtime.
+
