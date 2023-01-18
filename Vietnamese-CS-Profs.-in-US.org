@@ -10,14 +10,14 @@
 | [[http://www.people.vcu.edu/~tndinh/][Thang N. Dinh]]    | CS    | Virginia Commonwealth University    | Data Mining; Security                       |
 | [[https://hunglvosu.github.io/][Hung Le]]          | CS    | University of Massachussets-Amherst | Theory                                      |
 | [[https://thanghoang.github.io/][Thang Hoang]]      | CS    | Virgina Tech                        | Security                                    |
-| [[https://sites.google.com/view/v2a2/about][Dung H. Tran]]     | CS    | University of Nebraska-Lincoln      | Logic; Formal Methods                      |
+| [[https://sites.google.com/view/v2a2/about][Dung H. Tran]]     | CS    | University of Nebraska-Lincoln      | Logic; Formal Methods                       |
 | [[https://anhnguyen.me/research/][Anh Nguyen]]       | CS    | Auburn University                   | AI/ML                                       |
 | [[https://scholar.google.com/citations?user=ELMp9FMAAAAJ][Truong Nghiem]]    | CS    | Northern Arizona State              | CPS                                         |
 | [[https://www.ccs.neu.edu/home/hlnguyen/][Huy L. Nguyen]]    | CS    | Northeastern University             | Theory                                      |
 | [[https://www.ccs.neu.edu/home/hlnguyen/][Hung La]]          | CS    | University of Nevada-Reno           | Robotics, Mobile                            |
 | [[https://sites.google.com/site/vmtuanle][Tuan Le]]          | CS    | New Mexico State                    | Data Mining, Mobile                         |
 | [[https://khanhtn.engr.tamu.edu/][Khanh Nguyen]]     | CS    | Texas A&M                           | Systems                                     |
-| [[https://luanvietnguyen.github.io/][Luan V. Nguyen]]   | CS    | University of Dayton                | Logic; Formal Methods                      |
+| [[https://luanvietnguyen.github.io/][Luan V. Nguyen]]   | CS    | University of Dayton                | Logic; Formal Methods                       |
 | [[https://www3.cs.stonybrook.edu/~minhhoai/][Minh-Hoai Nguyen]] | CS    | Stonybrook                          | Computer Vision                             |
 | [[https://tigerweb.towson.edu/npnguyen/][Nam Nguyen]]       | CS    | Towson University                   | Data Mining, Security                       |
 | [[https://sites.google.com/site/vantam/][Tam Nguyen]]       | CS    | University of Dayton                | Computer Vision; ML                         |
@@ -27,9 +27,11 @@
 | [[https://bioinformatics.cse.unr.edu//home/][Tin Nguyen]]       | CS    | University of Nevada-Reno           | Bioinformatics                              |
 | [[https://ksuweb.kennesaw.edu/~tnguy360/][Tu Nguyen]]        | CS    | Kennesaw State University           | Networking, Cybersecurity                   |
 | [[https://scholar.google.com/citations?user=bpqJ-N0AAAAJ][Tung Nguyen]]      | CS    | Auburn University                   | Software Engineering                        |
-| [[https://www.cis.upenn.edu/~linhphan/][Linh Phan]]        | CS    | University of Pennsylvania          | Embedded System                              |
+| [[https://wsslab.org/vpnguyen/][VP (Phuc) Nguyen]] | CS    | University of Texas-Dallas          | Wireless Network                            |
+| [[https://www.cis.upenn.edu/~linhphan/][Linh Phan]]        | CS    | University of Pennsylvania          | Embedded System                             |
 | [[https://academic.udayton.edu/PhuPhung/][Phu Phung]]        | CS    | University of Dayton                | Security                                    |
 | [[https://www.cise.ufl.edu/~mythai/][My Thai]]          | CS    | University of Florida               | Data Mining; ML                             |
 | [[https://nitrieu.github.io/][Ni Trieu]]         | CS    | Arizona State University            | Security                                    |
+
 
 
