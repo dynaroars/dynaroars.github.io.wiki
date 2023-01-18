@@ -1,9 +1,8 @@
 #+HTML_HEAD: <link rel="stylesheet" href="https://dynaroars.github.io/files/org.css">
 
-* Vietnamese CS Faculty in the US
- - Goal: for CS Ph.D. students in the US who want to work with Vietnamese profs.
- - Inclusion Criteria:  Vietnamese, full-time (tenured/tenure-track), and can *soley* advise CS *Ph.D* students.  Similar to the [[https://csrankings.org/faq.html][inclusion criteria]] at [[https://csrankings.org][CSRankings.org]]
- - To add/modify people or details, please create a [[https://github.com/dynaroars/dynaroars.github.io/issues][Github issue]].
+ - *Goal*: for CS Ph.D. students in the US who want to work with Vietnamese profs.
+ - *Inclusion Criteria*:  Vietnamese, full-time (tenured/tenure-track), and can *soley* advise CS *Ph.D* students.  Similar to the [[https://csrankings.org/faq.html][inclusion criteria]] at [[https://csrankings.org][CSRankings.org]]
+ - To *add/modify* people or details, please create a [[https://github.com/dynaroars/dynaroars.github.io/issues][Github issue]].
 
 
 | Name             | Dept. | Univ                                | Research Areas                              |
