@@ -7,8 +7,8 @@
 
 | Name             | Dept. | Univ                                | Research Areas                              |
 |------------------+-------+-------------------------------------+---------------------------------------------|
-| [[https://engineering.catholic.edu/research-and-faculty/faculty-profiles/eecs/hieu-bui/index.html][Hieu Bui]]         | CS    | Catholic University of America      | Molecular Computing                         |
-| [[http://www.people.vcu.edu/~tndinh/][Thang N. Dinh]]    | EECS    | Virginia Commonwealth University    | Data Mining; Security                       |
+| [[https://engineering.catholic.edu/research-and-faculty/faculty-profiles/eecs/hieu-bui/index.html][Hieu Bui]]         | EECS    | Catholic University of America      | Molecular Computing                         |
+| [[http://www.people.vcu.edu/~tndinh/][Thang N. Dinh]]    | CS    | Virginia Commonwealth University    | Data Mining; Security                       |
 | [[https://hunglvosu.github.io/][Hung Le]]          | CS    | University of Massachussets-Amherst | Theory                                      |
 | [[https://thanghoang.github.io/][Thang Hoang]]      | CS    | Virgina Tech                        | Security                                    |
 | [[https://sites.google.com/view/v2a2/about][Dung H. Tran]]     | CS    | University of Nebraska-Lincoln      | Logic; Formal Methods                       |
