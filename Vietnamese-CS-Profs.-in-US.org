@@ -15,7 +15,7 @@
 | [[https://anhnguyen.me/research/][Anh Nguyen]]       | CS    | Auburn University                   | AI/ML                                       |
 | [[https://scholar.google.com/citations?user=ELMp9FMAAAAJ][Truong Nghiem]]    | CS    | Northern Arizona State              | CPS                                         |
 | [[https://www.ccs.neu.edu/home/hlnguyen/][Huy L. Nguyen]]    | CS    | Northeastern University             | Theory                                      |
-| [[https://www.ccs.neu.edu/home/hlnguyen/][Hung La]]          | CS    | University of Nevada-Reno           | Robotics, Mobile                            |
+| [[https://ara.cse.unr.edu/][Hung La]]          | CS    | University of Nevada-Reno           | Robotics, Mobile                            |
 | [[https://sites.google.com/site/vmtuanle][Tuan Le]]          | CS    | New Mexico State                    | Data Mining, Mobile                         |
 | [[https://khanhtn.engr.tamu.edu/][Khanh Nguyen]]     | CS    | Texas A&M                           | Systems                                     |
 | [[https://luanvietnguyen.github.io/][Luan V. Nguyen]]   | CS    | University of Dayton                | Logic; Formal Methods                       |
