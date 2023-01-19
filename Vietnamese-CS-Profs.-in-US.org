@@ -7,6 +7,7 @@
 
 | Name             | Dept. | Univ                                | Research Areas                              |
 |------------------+-------+-------------------------------------+---------------------------------------------|
+| [[https://engineering.catholic.edu/research-and-faculty/faculty-profiles/eecs/hieu-bui/index.html][Hieu Bui]]         | CS    | Catholic University of America      | Molecular Computing                         |
 | [[http://www.people.vcu.edu/~tndinh/][Thang N. Dinh]]    | CS    | Virginia Commonwealth University    | Data Mining; Security                       |
 | [[https://hunglvosu.github.io/][Hung Le]]          | CS    | University of Massachussets-Amherst | Theory                                      |
 | [[https://thanghoang.github.io/][Thang Hoang]]      | CS    | Virgina Tech                        | Security                                    |
