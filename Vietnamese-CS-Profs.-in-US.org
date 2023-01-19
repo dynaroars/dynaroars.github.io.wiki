@@ -17,7 +17,7 @@
 | [[https://www.ccs.neu.edu/home/hlnguyen/][Huy L. Nguyen]]    | CS    | Northeastern University             | Theory                                      |
 | [[https://ara.cse.unr.edu/][Hung La]]          | CS    | University of Nevada-Reno           | Robotics, Mobile                            |
 | [[https://sites.google.com/site/vmtuanle][Tuan Le]]          | CS    | New Mexico State                    | Data Mining, Mobile                         |
-| [[https://khanhtn.engr.tamu.edu/][Khanh Nguyen]]     | CS    | Texas A&M                           | Systems                                     |
+| [[https://khanhtn.engr.tamu.edu/][Khanh Nguyen]]     | CSE    | Texas A&M                           | Systems                                     |
 | [[https://luanvietnguyen.github.io/][Luan V. Nguyen]]   | CS    | University of Dayton                | Logic; Formal Methods                       |
 | [[https://www3.cs.stonybrook.edu/~minhhoai/][Minh-Hoai Nguyen]] | CS    | Stonybrook                          | Computer Vision                             |
 | [[https://tigerweb.towson.edu/npnguyen/][Nam Nguyen]]       | CS    | Towson University                   | Data Mining, Security                       |
