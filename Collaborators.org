@@ -25,11 +25,12 @@ People that I have at least 2 published papers with or collaborated on grant pro
 | Prof. Claire Le Goues                 |       5 | CMU                                   |                   2017 |
 | Prof. Thang Bui (MS advisor)          |       3 | PSU                                   |                   2009 |
 | Dr. James F. Smith III                |      12 | Naval Research Laboratory             |                   2007 |
-|---------------------------------------+---------+---------------------------------------+------------------------|
-| My students                           |         |                                       |                        |
-|---------------------------------------+---------+---------------------------------------+------------------------|
-| Hai Duong (PhD)                       |       1 | GMU                                   |                   2022 |
-| KimHao Nguyen (undergrad)             |       8 | Jump Trading                          |                   2023 |
-| Dr. Guolong Zheng (PhD)               |       7 | A1Network                             |                   2022 |
-| Didier Ishimwe                        |       2 | GMU                                   |                   2021 |
-|                                       |         |                                       |                        |
+
+|---------------------------+---------+--------------+------------------------|
+| My students               | #Papers | Affiliations | Last Paper Together In |
+|---------------------------+---------+--------------+------------------------|
+| Hai Duong (PhD)           |       1 | GMU          |                   2022 |
+| KimHao Nguyen (undergrad) |       8 | Jump Trading |                   2023 |
+| Dr. Guolong Zheng (PhD)   |       7 | A1Network    |                   2022 |
+| Didier Ishimwe            |       2 | GMU          |                   2021 |
+|                           |         |              |                        |
