@@ -20,7 +20,7 @@
 | [[https://www.ccs.neu.edu/home/hlnguyen/][Huy L. Nguyen]]    | Northeastern University             | Theory                                      |
 | [[https://ara.cse.unr.edu/][Hung La]]          | University of Nevada-Reno           | Robotics, Mobile                            |
 | [[https://sites.google.com/site/vmtuanle][Tuan Le]]          | New Mexico State                    | Data Mining, Mobile                         |
-| [[https://github.com/dynaroars/phd-cs-us/wiki/Vietnamese-CS-Profs.-in-US][Hung Q. Ngo]]      | University of Buffalo               | Theory                                      |
+| [[http://hung-q-ngo.github.io/][Hung Q. Ngo]]      | University of Buffalo               | Theory                                      |
 | [[https://khanhtn.engr.tamu.edu/][Khanh Nguyen]]     | Texas A&M                           | Systems                                     |
 | [[https://luanvietnguyen.github.io/][Luan V. Nguyen]]   | University of Dayton                | Logic; Formal Methods                       |
 | [[https://www3.cs.stonybrook.edu/~minhhoai/][Minh-Hoai Nguyen]] | Stonybrook                          | Computer Vision                             |
