@@ -66,4 +66,3 @@ Welcome to the [[dynaroars.github.io][dynroars.github.io]] wiki!
 - [[https://github.com/dynaroars/dynaroars.github.io/files/9500450/intro.pdf][Introduction to DNN verification]] -
   09/06/22
 
-
