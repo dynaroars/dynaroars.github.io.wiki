@@ -9,19 +9,18 @@
 |------------------+-------------------------------------+---------------------------------------------|
 | [[https://engineering.catholic.edu/research-and-faculty/faculty-profiles/eecs/hieu-bui/index.html][Hieu Bui]]         | Catholic University of America      | Molecular Computing                         |
 | [[http://www.people.vcu.edu/~tndinh/][Thang N. Dinh]]    | Virginia Commonwealth University    | Data Mining; Security                       |
-| [[https://quoctd.web.unc.edu/][Quoc Tran-Dinh]]   | University of North Carolina        | ML                                          |
-| [[https://hunglvosu.github.io/][Hung Le]]          | University of Massachussets-Amherst | Theory                                      |
+| [[https://quoctd.web.unc.edu/][Quoc Tran Dinh]]   | University of North Carolina        | ML                                          |
 | [[https://thanghoang.github.io/][Thang Hoang]]      | Virgina Tech                        | Security                                    |
-| [[https://sites.google.com/view/v2a2/about][Dung H. Tran]]     | University of Nebraska-Lincoln      | Logic; Formal Methods                       |
-| [[https://anhnguyen.me/research/][Anh Nguyen]]       | Auburn University                   | AI/ML                                       |
-| [[http://mnslab.org/anhnguyen/][LanAnh Nguyen]]    | University of Montana               | Mobile                                      |
+| [[https://ara.cse.unr.edu/][Hung La]]          | University of Nevada-Reno           | Robotics, Mobile                            |
+| [[https://hunglvosu.github.io/][Hung Le]]          | University of Massachussets-Amherst | Theory                                      |
+| [[https://sites.google.com/site/vmtuanle][Tuan Le]]          | New Mexico State                    | Data Mining, Mobile                         |
 | [[https://scholar.google.com/citations?user=ELMp9FMAAAAJ][Truong Nghiem]]    | Northern Arizona State              | CPS                                         |
+| [[https://anhnguyen.me/research/][Anh Nguyen]]       | Auburn University                   | AI/ML                                       |
 | [[https://duongnn.github.io/][Duong Nguyen]]     | University of Wyoming               | Systems                                     |
 | [[https://www.ccs.neu.edu/home/hlnguyen/][Huy L. Nguyen]]    | Northeastern University             | Theory                                      |
-| [[https://ara.cse.unr.edu/][Hung La]]          | University of Nevada-Reno           | Robotics, Mobile                            |
-| [[https://sites.google.com/site/vmtuanle][Tuan Le]]          | New Mexico State                    | Data Mining, Mobile                         |
 | [[http://hung-q-ngo.github.io/][Hung Q. Ngo]]      | University of Buffalo               | Theory                                      |
 | [[https://khanhtn.engr.tamu.edu/][Khanh Nguyen]]     | Texas A&M                           | Systems                                     |
+| [[http://mnslab.org/anhnguyen/][LanAnh Nguyen]]    | University of Montana               | Mobile                                      |
 | [[https://luanvietnguyen.github.io/][Luan V. Nguyen]]   | University of Dayton                | Logic; Formal Methods                       |
 | [[https://www3.cs.stonybrook.edu/~minhhoai/][Minh-Hoai Nguyen]] | Stonybrook                          | Computer Vision                             |
 | [[https://tigerweb.towson.edu/npnguyen/][Nam Nguyen]]       | Towson University                   | Data Mining, Security                       |
@@ -36,6 +35,7 @@
 | [[https://www.cis.upenn.edu/~linhphan/][Linh Phan]]        | University of Pennsylvania          | Embedded System                             |
 | [[https://academic.udayton.edu/PhuPhung/][Phu Phung]]        | University of Dayton                | Security                                    |
 | [[https://www.cise.ufl.edu/~mythai/][My Thai]]          | University of Florida               | Data Mining; ML                             |
+| [[https://sites.google.com/view/v2a2/about][Dung H. Tran]]     | University of Nebraska-Lincoln      | Logic; Formal Methods                       |
 | [[https://nitrieu.github.io/][Ni Trieu]]         | Arizona State University            | Security                                    |
 
 
