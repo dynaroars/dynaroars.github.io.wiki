@@ -8,6 +8,7 @@
 | Name             | Univ                                | Research Areas                              |
 |------------------+-------------------------------------+---------------------------------------------|
 | [[https://engineering.catholic.edu/research-and-faculty/faculty-profiles/eecs/hieu-bui/index.html][Hieu Bui]]         | Catholic University of America      | Molecular Computing                         |
+| [[https://pages.cs.wisc.edu/~anhai/][AnHai Doan]]       | University of Wisconsin-Madison     | Data Management                             |
 | [[http://www.people.vcu.edu/~tndinh/][Thang N. Dinh]]    | Virginia Commonwealth University    | Data Mining; Security                       |
 | [[https://quoctd.web.unc.edu/][Quoc Tran Dinh]]   | University of North Carolina        | ML                                          |
 | [[https://thanghoang.github.io/][Thang Hoang]]      | Virgina Tech                        | Security                                    |
