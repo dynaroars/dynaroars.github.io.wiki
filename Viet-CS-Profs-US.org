@@ -1,6 +1,6 @@
 #+HTML_HEAD: <link rel="stylesheet" href="https://dynaroars.github.io/files/org.css">
 
- - *Goal*: for students who are interested working with Vietnamese profs on a Ph.D. in Computer Science in the US.
+ - *Goal*: for students interested in pursuing a Ph.D. in Computer Science in the US under the guidance of a Vietnamese prof.
  - *Inclusion Criteria*:  Vietnamese, full-time (tenured/tenure-track), and can *soley advise* CS Ph.D students.  Similar to the [[https://csrankings.org/faq.html][inclusion criteria]] at [[https://csrankings.org][CSRankings.org]]
  - To *add/modify* people or details, please create a [[https://github.com/dynaroars/dynaroars.github.io/issues][Github issue]].
 
