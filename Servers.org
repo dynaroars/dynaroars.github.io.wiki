@@ -17,17 +17,14 @@ local/home directory. If in doubt, contact me.
 #+end_quote
 
 - *ALIENWARE* (LINUX-N02774 / lli-debu.me port 7022) ::  Alienware Aurora, 16 cores, 24 threads, 5.20GHz (12th Gen Intel(R) Core(TM) i9-12900KF), 64GB of RAM.
-- *DYNAROARS* (lli-debu.me port 5022) :: Lenovo ThinkStation, 64 cores, 128 threads, 4.3GHz (AMD Ryzen
-    Threadripper PRO 3995WX), 128GB of RAM， Nvidia RTX 3080 Ti.
-
+- *DYNAROARS* (lli-debu.me port 5022) :: Lenovo ThinkStation, 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX), 128GB of RAM，Nvidia RTX 3080 Ti.
 
 ** Getting an account
 :PROPERTIES:
 :CUSTOM_ID: getting-an-account
 :END:
-- To get an account on the server, send me a request and your SSH public
-  key
-- After your account is created, I will send you information to log in.
+- To get an account on the server, send us a request and your SSH public key (allows for password-less log in)
+- After your account is created, we will send you information to log in.
   This includes your username USERNAME and instructions to log in
 
 ** Log in
@@ -47,13 +44,9 @@ Host SomeName
     User USERNAME
 #+end_example
 
-After this, you can type =ssh SomeName= from the command line to
-automatically log in
+After this, you can type =ssh SomeName= from the command line to automatically log in (you should get asked to enter password).
 
 ** Miscs
-:PROPERTIES:
-:CUSTOM_ID: miscs
-:END:
 - You can use an IDE such as =VSCode= to do remote development on these
   servers (just connect to the server via the builtin remote login
   method in VSCode). You can also use other editors that support remote
@@ -61,3 +54,4 @@ automatically log in
 - Do take advantage of the multicores these machine have. Most
   programming languages support multiprocessing (e.g., =Python=) and can
   significantly reduce program runtime.
+
