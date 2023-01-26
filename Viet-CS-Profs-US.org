@@ -15,10 +15,10 @@
 | [[https://hunglvosu.github.io/][Hung Le]]          | University of Massachussets-Amherst | Theory                                      |
 | [[https://sites.google.com/site/vmtuanle][Tuan Le]]          | New Mexico State                    | Data Mining, Mobile                         |
 | [[https://scholar.google.com/citations?user=ELMp9FMAAAAJ][Truong Nghiem]]    | Northern Arizona State              | CPS                                         |
+| [[http://hung-q-ngo.github.io/][Hung Q. Ngo]]      | University of Buffalo               | Theory                                      |
 | [[https://anhnguyen.me/research/][Anh Nguyen]]       | Auburn University                   | AI/ML                                       |
 | [[https://duongnn.github.io/][Duong Nguyen]]     | University of Wyoming               | Systems                                     |
 | [[https://www.ccs.neu.edu/home/hlnguyen/][Huy L. Nguyen]]    | Northeastern University             | Theory                                      |
-| [[http://hung-q-ngo.github.io/][Hung Q. Ngo]]      | University of Buffalo               | Theory                                      |
 | [[https://khanhtn.engr.tamu.edu/][Khanh Nguyen]]     | Texas A&M                           | Systems                                     |
 | [[http://mnslab.org/anhnguyen/][LanAnh Nguyen]]    | University of Montana               | Mobile                                      |
 | [[https://luanvietnguyen.github.io/][Luan V. Nguyen]]   | University of Dayton                | Logic; Formal Methods                       |
