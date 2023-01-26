@@ -14,7 +14,9 @@
 | [[https://thanghoang.github.io/][Thang Hoang]]      | Virgina Tech                        | Security                                    |
 | [[https://ara.cse.unr.edu/][Hung La]]          | University of Nevada-Reno           | Robotics, Mobile                            |
 | [[https://hunglvosu.github.io/][Hung Le]]          | University of Massachussets-Amherst | Theory                                      |
+| [[https://www.nganle.net][Ngan Le]]          | University of Arkansas              | Computer Vision                             |
 | [[https://sites.google.com/site/vmtuanle][Tuan Le]]          | New Mexico State                    | Data Mining, Mobile                         |
+| [[http://csce.uark.edu/~khoaluu/][Khoa Luu]]         | University of Arkansas              | Computer Vision                             |
 | [[https://scholar.google.com/citations?user=ELMp9FMAAAAJ][Truong Nghiem]]    | Northern Arizona State              | CPS                                         |
 | [[http://hung-q-ngo.github.io/][Hung Q. Ngo]]      | University of Buffalo               | Theory                                      |
 | [[https://anhnguyen.me/research/][Anh Nguyen]]       | Auburn University                   | AI/ML                                       |
