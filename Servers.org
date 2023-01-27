@@ -4,7 +4,7 @@ Servers for our Dynaroars group
 
 * Servers
 :PROPERTIES:
-:CUSTOM_ID: servers
+:CUSTOM_ID: servers Specs
 :END:
 Our group has /two/ servers. They will /always/ run
 GNU/Linux [[https://www.debian.org/][Debian]] /stable/.
