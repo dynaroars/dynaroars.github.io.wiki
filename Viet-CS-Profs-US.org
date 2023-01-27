@@ -12,10 +12,10 @@
 | [[http://www.people.vcu.edu/~tndinh/][Thang N. Dinh]]     | Virginia Commonwealth University    | Data Mining; Security                       |
 | [[https://quoctd.web.unc.edu/][Quoc Tran Dinh]]    | University of North Carolina        | ML                                          |
 | [[http://www.cs.fsu.edu/~tvhoang][Viet Tung Hoang]]   | Florida State University            | Cryptography                                |
-| [[https://thanghoang.github.io/][Thang Hoang]]       | Virgina Tech                        | Security                                    |
+| [[https://thanghoang.github.io/][Thang Hoang]]       | Virginia Tech                        | Security                                    |
 | [[http://www.utdallas.edu/~huynh][D. T. Huynh]]       | University of Texas-Dallas          | Wireless Networks                           |
 | [[https://ara.cse.unr.edu/][Hung Manh La]]      | University of Nevada-Reno           | Robotics; Mobile                            |
-| [[https://hunglvosu.github.io/][Hung Le]]           | University of Massachussets-Amherst | Theory                                      |
+| [[https://hunglvosu.github.io/][Hung Le]]           | University of Massachusetts-Amherst | Theory                                      |
 | [[https://www.nganle.net][Ngan Le]]           | University of Arkansas              | Computer Vision                             |
 | [[https://sites.google.com/site/vmtuanle][Tuan Le]]           | New Mexico State                    | Data Mining; Mobile                         |
 | [[http://csce.uark.edu/~khoaluu/][Khoa Luu]]          | University of Arkansas              | Computer Vision                             |
