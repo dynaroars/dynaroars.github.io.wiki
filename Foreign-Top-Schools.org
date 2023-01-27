@@ -17,3 +17,18 @@ Top universities
 Top research institutions
 1. VinGroup: VinAI, VinBigData, Vin University
 2. FPT Group: FPTAI
+
+-----
+(mostly based on CSRankings)
+** China 
+
+1. Tsinghua University
+2. Peking University  
+3. Shanghai Jiao Tong University  
+4. Zhejiang University  
+5. Chinese Academy of Sciences 
+6. Nanjing University 
+7. Fudan University
+8. Renmin University of China
+9. Harbin Institute of Technology 
+9. USTC
