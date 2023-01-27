@@ -1,5 +1,7 @@
 Top Non-US Universities.
 
+The rankings for the below countries are mostly based on my personal opinion
+
 ** Vietnam
 
 Top universities
@@ -19,7 +21,8 @@ Top research institutions
 2. FPT Group: FPTAI
 
 -----
-(mostly based on CSRankings)
+The rankings for the below countries are based on CSRankings
+
 ** China 
 
 1. Tsinghua University
