@@ -27,6 +27,7 @@
 | [[https://luanvietnguyen.github.io/][Luan V. Nguyen]]   | University of Dayton                | Logic; Formal Methods                       |
 | [[https://www3.cs.stonybrook.edu/~minhhoai/][Minh-Hoai Nguyen]] | Stonybrook                          | Computer Vision                             |
 | [[https://tigerweb.towson.edu/npnguyen/][Nam Nguyen]]       | Towson University                   | Data Mining, Security                       |
+| [[https://viterbi.usc.edu/directory/faculty/Nguyen/Quan][Quan Nguyen]]      | University of Southern California   | Robotics                                    |
 | [[https://sites.google.com/site/vantam/][Tam Nguyen]]       | University of Dayton                | Computer Vision; ML                         |
 | [[https://ix.cs.uoregon.edu/~thien/][Thien Huu Nguyen]] | University of Oregon                | ML; NLP                                     |
 | [[https://dynaroars.github.io/][ThanhVu Nguyen]]   | George Mason University             | Software Engineering; Programming Languages |
