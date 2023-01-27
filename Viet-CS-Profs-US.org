@@ -32,9 +32,9 @@
 | [[https://viterbi.usc.edu/directory/faculty/Nguyen/Quan][Quan Nguyen]]       | University of Southern California   | Robotics                                    |
 | [[https://sites.google.com/site/vantam/][Tam Nguyen]]        | University of Dayton                | Computer Vision; ML                         |
 | [[https://ix.cs.uoregon.edu/~thanhhng/][Thanh Hong Nguyen]] | University of Oregon                | AI                                          |
+| [[https://nguyenthanhvuh.github.io/][ThanhVu Nguyen]]    | George Mason University             | Software Engineering; Programming Languages |
 | [[https://ix.cs.uoregon.edu/~thien/][Thien Huu Nguyen]]  | University of Oregon                | ML; NLP                                     |
 | [[https://web.engr.oregonstate.edu/~thinhq][Thinh Nguyen]]      | Oregon State University             | Systems                                     |
-| [[https://nguyenthanhvuh.github.io/][ThanhVu Nguyen]]    | George Mason University             | Software Engineering; Programming Languages |
 | [[https://thu-d-nguyen.cs.rutgers.edu/][Thu Duc Nguyen]]    | Rutgers University                  | Computer Architecture                       |
 | [[https://personal.utdallas.edu/~tien.n.nguyen/index.html][Tien Nguyen]]       | University of Texas-Dallas          | Software Engineering                        |
 | [[https://bioinformatics.cse.unr.edu//home/][Tin Nguyen]]        | University of Nevada-Reno           | Bioinformatics                              |
