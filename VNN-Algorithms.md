@@ -5,7 +5,7 @@
 ## Algorithm
 ## Example
 ### Problem 
-- [picture of NN and property to (dis)prove](https://github.com/dynaroars/dynaroars.github.io/wiki/VNN-Algorithms)
+- ![dnn1](https://raw.githubusercontent.com/wiki/dynaroars/dynaroars.github.io/files/dnn1.pdf)
 
 ### Step-by-step illustration
 
