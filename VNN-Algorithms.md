@@ -5,7 +5,7 @@
 ## Algorithm
 ## Example
 ### Problem 
-- picture of NN and property to (dis)prove
+- ![dnn1](https://dynaroars.github.io/files/dnn1.pdf)
 
 ### Step-by-step illustration
 

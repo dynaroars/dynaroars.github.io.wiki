@@ -7,11 +7,12 @@
 Welcome to the [[dynaroars.github.io][dynroars.github.io]] wiki!
 
 * Weekly Meetings
-:PROPERTIES:
-:CUSTOM_ID: meetings
-:END:
+Tuesday afternoon from 2-4
 
 ** Schedule
+
+- *1/24/2023*: First day meeting of S'23. No Reading. 
+------
 - *10/4/2022*: VNN-COMP'22 results
   - [[https://sites.google.com/view/vnn2022][https://sites.google.com/view/vnn2022]]
     by Bak et al., 2022.
