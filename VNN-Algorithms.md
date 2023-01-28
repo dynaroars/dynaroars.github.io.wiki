@@ -5,7 +5,7 @@
 ## Algorithm
 ## Example
 ### Problem 
-- ![dnn1](https://raw.githubusercontent.com/wiki/dynaroars/dynaroars.github.io/files/dnn1.pdf)
+- ![dnn1](https://dynaroars.github.io/files/dnn1.pdf)
 
 ### Step-by-step illustration
 
