@@ -18,7 +18,7 @@ People that I have at least 2 published papers with or collaborated on grant pro
 | Prof. Matt Dwyer                      |       2 | UVA                                   |                   2021 |
 | Prof. Xiaokang Qiu                    |       1 | Purdue                                |                   2019 |
 | Prof. Jeff Foster (Postdoc mentor)    |       2 | Tuft                                  |                   2019 |
-| Prof. West Weimer                     |       9 | University of Michigan                |                   2017 |
+| Prof. Wes Weimer                     |       9 | University of Michigan                |                   2017 |
 | Prof. Stephanie Forrest (PhD advisor) |       9 | Arizona State                         |                   2017 |
 | Prof. Mike Hicks                      |       1 | UMD                                   |                   2017 |
 | Prof. Deepak Kapur (PhD advisor)      |       5 | University of New Mexico              |                   2017 |
