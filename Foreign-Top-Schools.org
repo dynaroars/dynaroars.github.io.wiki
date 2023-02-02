@@ -28,7 +28,7 @@ Miscs
 - Bangladesh University of Engineering and Technology (BUET)
 - International Islamic University Chittagong (IIUC)
 - Jahangirnagar University
-- University of Dhaka
+- [[https://www.du.ac.bd/][University of Dhaka]] (same as Dhanka University?)
 - Khulna University of Engineering and Technology
 
 
