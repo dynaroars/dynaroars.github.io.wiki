@@ -26,4 +26,4 @@
 - Cisco: [[https://research.cisco.com/open-rfps][https://research.cisco.com/open-rfps]] (no deadline?)
 - Intel: [[https://www.intel.com/content/www/us/en/research/overview.html][https://www.intel.com/content/www/us/en/research/overview.html]]
 - Mozilla: 
-
+- NetApp fellowship: [[https://www.netapp.com/atg/research-grants/][https://www.netapp.com/atg/research-grants/]]
