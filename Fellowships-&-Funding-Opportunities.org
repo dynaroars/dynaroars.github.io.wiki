@@ -27,3 +27,4 @@
 - Intel: [[https://www.intel.com/content/www/us/en/research/overview.html][https://www.intel.com/content/www/us/en/research/overview.html]]
 - Mozilla: 
 - NetApp fellowship: [[https://www.netapp.com/atg/research-grants/][https://www.netapp.com/atg/research-grants/]]
+- JPMorgan: [[https://www.jpmorgan.com/technology/artificial-intelligence/research-awards][https://www.jpmorgan.com/technology/artificial-intelligence/research-awards]]
