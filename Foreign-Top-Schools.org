@@ -45,3 +45,16 @@ The rankings for the below countries are based on CSRankings
 8. Renmin University of China
 9. Harbin Institute of Technology 
 9. USTC
+
+** India (essentially IIT)
+
+1. IIT Bangalore
+2. IIT Bombay
+3. IIT Delhi
+4. IIT Kanpur
+5. IIT Madras
+6. IIIT Hyderabad
+6. IIT Kharagpur
+8. IIIT Delhi
+9. IIT Hyderabad
+10. IIT Gandhinagar
