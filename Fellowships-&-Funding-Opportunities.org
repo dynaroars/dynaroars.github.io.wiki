@@ -15,7 +15,7 @@
 * Faculty
 - IBM
 - Sony (deadline September)
-- Facebook
+- Facebook: [[https://research.facebook.com/research-awards/][https://research.facebook.com/research-awards/]]
 - Google (deadline Nov-Dec): https://research.google/outreach/research-scholar-program/
 - Amazon (deadline October)
 - NASA
