@@ -25,11 +25,19 @@ Miscs
 
 -----
 ** Bangladesh
-- Bangladesh University of Engineering and Technology (BUET)
+Engineering only top schools:
+- Bangladesh University of Engineering & Technology - BUET (public)
+- Shahjalal University of Science & Technology - SUST (public)
+- Military Institute of Science & Technology- MIST (public)
+- Islamic University of Technology- IUT (private)
+- Ahsanullah University of Science & Technology- AUST (private)
+
+General top scools
+- [[https://www.du.ac.bd/][Dhaka University]] - DU  (public) It has got two different departments dedicated for CS studies. One is CSE and other one is IIT
+- Jahangirnagar University- JU (public)
+- Khulna University - KU (public)
+- BRAC University (private)
 - International Islamic University Chittagong (IIUC)
-- Jahangirnagar University
-- [[https://www.du.ac.bd/][University of Dhaka]] (same as Dhanka University?)
-- Khulna University of Engineering and Technology
 
 
 -----
