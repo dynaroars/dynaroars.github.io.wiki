@@ -33,7 +33,8 @@ Engineering only top schools:
 - Ahsanullah University of Science & Technology- AUST (private)
 
 General top scools
-- [[https://www.du.ac.bd/][Dhaka University]] - DU  (public) It has got two different departments dedicated for CS studies. One is CSE and other one is IIT
+- [[https://www.du.ac.bd/][Dhaka University]] - DU  (public)
+  - two different departments dedicated for CS studies: CSE and IIT
 - Jahangirnagar University- JU (public)
 - Khulna University - KU (public)
 - BRAC University (private)
