@@ -25,10 +25,18 @@ Miscs
 
 -----
 ** Bangladesh
-1. University of Chittagong
-2. Bangladesh University of Engineering and Technology (BUET) Jahangirnagar University
-3. University of Dhaka
-4. Khulna University of Engineering and Technology
+- Bangladesh University of Engineering and Technology (BUET)
+- International Islamic University Chittagong (IIUC)
+- Jahangirnagar University
+- University of Dhaka
+- Khulna University of Engineering and Technology
+
+
+-----
+** IRAN
+- Iran University of Science and Technology
+- Sharif University of Technology
+- Tehran University
 
 -----
 The rankings for the below countries are based on CSRankings
