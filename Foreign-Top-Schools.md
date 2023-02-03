@@ -6,8 +6,7 @@ Vietnam
 
 ## Top universities
 
-1. [Hanoi University of Science and Technology (HUST)](https://en.hust.edu.vn/) 
-- [CS Department](https://soict.hust.edu.vn/en/departments/computer-science) 
+1. [Hanoi University of Science and Technology (HUST)](https://en.hust.edu.vn/) [CS Department](https://soict.hust.edu.vn/en/departments/computer-science) 
 2. [Ho Chi Minh City University of Technology (HCMUT)](https://hcmut.edu.vn/en/)
 3. [Hanoi University of Science, Vietnam National University (VNU-HUS)](http://english.hus.vnu.edu.vn/)
 4. [Hanoi University of Industry (HUI)](https://www.haui.edu.vn/en)
