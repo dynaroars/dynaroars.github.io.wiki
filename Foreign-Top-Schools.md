@@ -22,8 +22,12 @@ Vietnam
 
 ## Top research institutions 
 
-1. VinGroup: VinAI, VinBigData, Vin University
-2. FPT Group: FPTAI
+1. VinGroup: 
+- [VinAI](https://www.vinai.io/)
+- [VinBigData](https://vinbigdata.com/en/)
+
+2. FPT Group: 
+- [FPTAI](https://fpt.ai/)
 
 ## Miscs
 
