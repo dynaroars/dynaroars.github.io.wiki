@@ -11,7 +11,7 @@ Vietnam
 2. [Ho Chi Minh City University of Technology (HCMUT)](https://hcmut.edu.vn/en/)
 3. [Hanoi University of Science, Vietnam National University (VNU-HUS)](http://english.hus.vnu.edu.vn/)
 4. [Hanoi University of Industry (HUI)](https://www.haui.edu.vn/en)
-5. [Ho Chi Minh City University of Science (HCMUS)](#)
+5. [Ho Chi Minh City University of Science (HCMUS)](https://www.hcmus.edu.vn/)
 6. [University of Engineering and Technology, VNU (VNU-UET)](https://uet.vnu.edu.vn/en/)
 7. [Vin University](https://vinuni.edu.vn/) 
 - [CS Department](https://vinuni.edu.vn/college-of-engineering-computer-science/) 
