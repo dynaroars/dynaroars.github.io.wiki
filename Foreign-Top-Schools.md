@@ -1,7 +1,5 @@
-# Top Non-US Universities.
+Top Non-US Universities. The rankings for the below countries are mostly based on my personal opinion
 
-
-The rankings for the below countries are mostly based on my personal opinion
 
 Vietnam
 ===
