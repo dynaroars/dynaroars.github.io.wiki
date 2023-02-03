@@ -1,4 +1,4 @@
-Top Non-US Universities. The rankings for the below countries are mostly based on my personal opinion
+Top Non-US Universities for Computer Science. The rankings for the below countries are mostly based on my personal opinion.
 
 
 Vietnam
