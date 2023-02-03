@@ -56,9 +56,10 @@ Bangladesh
 IRAN
 ===
 
-1. Iran University of Science and Technology
-2. Sharif University of Technology
-3. Tehran University
+1. Sharif University of Technology
+2. University of Tehran
+3. University of Science and Technology (the one in Tehran)
+4. Shahid Beheshti University (aka, National University)
 
 -----
 The rankings for the below countries are based on CSRankings
