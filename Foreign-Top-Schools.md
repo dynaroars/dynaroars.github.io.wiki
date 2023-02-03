@@ -58,7 +58,7 @@ IRAN
 
 1. Sharif University of Technology
 2. University of Tehran
-3. University of Science and Technology (the one in Tehran)
+3. University of Science and Technology (in Tehran)
 4. Shahid Beheshti University (aka, National University)
 
 -----
