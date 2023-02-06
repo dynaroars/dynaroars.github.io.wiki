@@ -1,7 +1,7 @@
 # General guideline
 
 1. read all the comments and identify main concerns/questions
-2. In the rebuttal document,  have 2 main sections
+2. In the rebuttal document, have 2 main sections (it is easiest to first copy and paste the entire review to your rebuttal document and then create two sections)
    1. common/main questions (usually 2-4)
       - Here you list those main concerns and address them
    2. the rest
