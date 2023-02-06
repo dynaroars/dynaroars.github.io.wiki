@@ -2,9 +2,9 @@
 
 1. read all the comments and identify main concerns/questions
 2. In the rebuttal document,  have 2 main sections
-  1. common/main questions (usually 2-4)
+   1. common/main questions (usually 2-4)
       - Here you list those main concerns and address them
-  2. the rest
+   2. the rest
       - Here you do a point by point reply. For example, 
       ```
       R1
