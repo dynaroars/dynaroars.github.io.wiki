@@ -5,7 +5,7 @@
 - *CS Rankings*: [36](https://www.csrankings.org) overall (top 30 in the last 5 years from 2017-2022)
    - 10 in SE,  26 in security, 26 in robotics
 - *Facuty*: 78 total (36 tenured, 21 tenure-track, 21 term)
-  - 38 *new* faculty (27 tenture/tenure track, 11 term)  during the /last 3 years/ (during the pandemic)
+  - 38 *new* faculty (27 tenture/tenure track, 11 term)  during the *last 3 years* (i.e., during the pandemic)
 - *Students*:  ~200 Ph.D., ~1000 M.S.,  ~2200 undergraduate
 - *Degrees*: Ph.D. in CS; MS in CS, Information Systems, Information Security Assurance, and Software Engineering; BS in CS and Applied CS
 
