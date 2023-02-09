@@ -11,8 +11,8 @@
 
 ## GMU PhD Students' Stipend
 - *GTA*: $28K 9-month stipend for TA (guaranteed for 4 years) + $9K summer for the first year
-  - Full Tution / Health Insurance (typical for most R1 universities)
-- *GRA*: depending on advisers but typically at least as good as GTA.
+  - Full Tution / Health Insurance / other benefits typical for R1 universities
+- *GRA*: depending on advisers but at least as good as GTA.
 
 - Presidential Scholarship: awards to 2 incoming PhD students
   - at least as good as GTA
