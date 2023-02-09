@@ -16,7 +16,7 @@
 
 ### PhD Application Info
 - GRE not required; 
-- English tests through TOEFL/IELTS or Duolingo (only required for international students NOT on [this list](#Standard Tests Waiver-Eligible Countries))
+- English tests through TOEFL/IELTS or Duolingo (only required for international students NOT on [this list](#Standard-Tests-Waiver-Eligible-Countries))
 - 2 LoRs 
 - Eligible for Presidential Scholarship
   - awards to 2 incoming PhD students
