@@ -24,6 +24,6 @@
 
 
 * Other GMU recruiting ads
-- [2022 recruit](https://mainarke.github.io/ad/Fall22English.html)
+  - [2022 recruit](https://mainarke.github.io/ad/Fall22English.html)
   
 
