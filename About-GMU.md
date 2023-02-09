@@ -16,9 +16,10 @@
 
 ### PhD Application Info
 - GRE not required; 2 LoRs 
-
-- Presidential Scholarship: awards to 2 incoming PhD students
+- Eligible for Presidential Scholarship
+  - awards to 2 incoming PhD students
   - at least as good as GTA
+
 
 ## GMU Stats
 - *Age*: 50 years old ([in 2022](https://50th.gmu.edu))
