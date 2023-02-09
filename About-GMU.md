@@ -14,6 +14,9 @@
   - Full Tution / Health Insurance / other benefits typical for R1 universities
 - *GRA*: depending on advisers but at least as good as GTA.
 
+### PhD Application Info
+- GRE not required; 2 LoRs 
+
 - Presidential Scholarship: awards to 2 incoming PhD students
   - at least as good as GTA
 
