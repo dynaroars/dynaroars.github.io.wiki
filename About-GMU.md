@@ -27,7 +27,7 @@
   - 39,000 students (largest in Virginia) from 130 countries and all 50 states
 
 
-* Other GMU recruiting ads
+# Other GMU recruiting ads
   - [2022 recruit](https://mainarke.github.io/ad/Fall22English.html)
   
 
