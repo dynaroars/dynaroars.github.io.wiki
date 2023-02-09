@@ -18,12 +18,12 @@
   - at least as good as GTA
 
 ## GMU Stats
-- *Age*: 50 years old ([[https://50th.gmu.edu][in 2022]])
+- *Age*: 50 years old ([in 2022](https://50th.gmu.edu))
 - *Population*: 
   - 39,000 students (largest in Virginia) from 130 countries and all 50 states
 
 
 * Other GMU recruiting ads
-- [[ttps://mainarke.github.io/ad/Fall22English.html][2022 recruit]]
+- [2022 recruit](https://mainarke.github.io/ad/Fall22English.html)
   
-/last update: <2023-02-09 Thu>/
+
