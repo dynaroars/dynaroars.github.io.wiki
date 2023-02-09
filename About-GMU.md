@@ -15,7 +15,9 @@
 - *GRA*: depending on advisers but at least as good as GTA.
 
 ### PhD Application Info
-- GRE not required; 2 LoRs 
+- GRE not required; 
+- English tests through TOEFL/IELTS or Duolingo (only required for international students NOT on [this list](#Standard Tests Waiver-Eligible Countries))
+- 2 LoRs 
 - Eligible for Presidential Scholarship
   - awards to 2 incoming PhD students
   - at least as good as GTA
@@ -31,3 +33,42 @@
   - [2022 recruit](https://mainarke.github.io/ad/Fall22English.html)
   
 
+# Other stuff
+## Standard Tests Waiver-Eligible Countries
+1. Anguilla
+1. Antigua and Barbuda
+1. Australia
+1. Bahamas
+1. Barbados
+1. Belize
+1. Bermuda
+1. British Virgin Islands
+1. Canada (excluding Quebec)
+1. Cayman Islands
+1. Dominica
+1. Fiji
+1. The Gambia
+1. Ghana
+1. Gibraltar
+1. Grenada
+1. Guyana
+1. Ireland
+1. Jamaica
+1. Kenya
+1. Lesotho
+1. Malawi
+1. Malta
+1. Namibia
+1. New Zealand
+1. Nigeria
+1. Seychelles
+1. South Africa
+1. St. Kitts and Nevis
+1. St. Lucia
+1. St. Helena
+1. St. Vincent and the Grenadines
+1. Trinidad and Tobago
+1. Turks and Caicos Islands
+1. United Kingdom
+1. Zambia
+1. Zimbabwe
