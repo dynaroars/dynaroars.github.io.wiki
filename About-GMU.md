@@ -9,7 +9,7 @@
 - *Students*:  ~200 Ph.D., ~1000 M.S.,  ~2200 undergraduate
 - *Degrees*: Ph.D. in CS; MS in CS, Information Systems, Information Security Assurance, and Software Engineering; BS in CS and Applied CS
 
-## GMU PhD Students' Stipend
+## CS PhD Students' Stipend
 - *GTA*: $28K 9-month stipend for TA (guaranteed for 4 years) + $9K summer for the first year
   - Full Tution / Health Insurance / other benefits typical for R1 universities
 - *GRA*: depending on advisers but at least as good as GTA.
