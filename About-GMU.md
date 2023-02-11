@@ -33,11 +33,11 @@
 
 
 ### PhD Application Info
-- GRE not required; 
+- 2 LoRs
+- GRE *not* required 
 - English tests through TOEFL/IELTS or Duolingo
   - international students from countries on [this list](#Standard-Tests-Waiver-Eligible-Countries) are *NOT* required to take any standard tests
-- 2 LoRs 
-- Eligible for Presidential Scholarship
+- Eligible for _Presidential Scholarship_
   - awards to 2 incoming PhD students
   - at least as good as GTA
 
@@ -47,10 +47,23 @@
 > 1 mile ~ 1 minute of highway driving (at 60Mph)
 
 - Distance from GMU to
-  - Airports: Dulles DIA (~20 miles); Reagan DCA (~20 miles); Baltimore BWI (~50 miles)
-  - Other places: NSF (e.g., panel meetings, ~15 miles); Whitehouse (~15 miles); Pentagon (~18 miles); NASA Goddard (~20 miles); Naval Research Lab (~20 miles)
+  - Airports: 
+    - Dulles DIA (~20 miles)
+    - Reagan DCA (~20 miles)
+    - Baltimore BWI (~50 miles)
+  - Others: 
+    - NSF (e.g., panel meetings, ~15 miles)
+    - Whitehouse (~15 miles)
+    - Pentagon (~18 miles)
+    - NASA Goddard (~20 miles)
+    - Naval Research Lab (~20 miles)
   - Amazon (~20 miles)
-  - Cities: Washington DC (30mins); Baltimore (1 hr); Philadelphia (2:45 hrs); Pitssburg (4 hrs); New York (4 hrs); 
+  - Cities: 
+    - Washington DC (30mins)
+    - Baltimore (1 hr)
+    - Philadelphia (2:45 hrs)
+    - Pitssburg (4 hrs)
+    - New York (4 hrs); 
   - Schools/Universities: Thomas Jefferson High school (#1 HS in the US, ~20 mins); Univ of Maryland-College Park (~1 hr; John Hopkins (1:45 hrs); Univ of Virginia (~2 hrs); UPenn (2:45 hrs); Penn State (3.5 hrs); Rutgers (3.5 hrs);  Virginia Tech (~4 hrs); CMU (4 hrs)
 
 
