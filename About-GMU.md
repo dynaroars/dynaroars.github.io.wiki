@@ -1,5 +1,6 @@
-
 # Stats
+
+> Disclaimer: The views expressed in this website are those of the author and do not necessarily reflect the official views or opinions of GMU or GMU CS.
 
 ## GMU Computer Science stats
 - *CS Rankings*: [36](https://www.csrankings.org) overall (top 30 in the last 5 years from 2017-2022)
