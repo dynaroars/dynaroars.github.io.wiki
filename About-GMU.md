@@ -32,11 +32,13 @@
   - 39,000 students (largest in Virginia) from 130 countries and all 50 states
 
 
-# Other GMU recruiting ads
-  - [2022 recruit](https://mainarke.github.io/ad/Fall22English.html)
-  
+
 
 # Other stuff
+  - [GMU CS Fast Facts](https://cs.gmu.edu/about/fast-facts/)
+  - [GMU CS Faculty Awards](https://cs.gmu.edu/about/faculty-awards/)
+  - [2022 recruit](https://mainarke.github.io/ad/Fall22English.html)
+
 ## Standard Tests Waiver-Eligible Countries
 1. Anguilla
 1. Antigua and Barbuda
