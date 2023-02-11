@@ -44,7 +44,7 @@
 # Other stuff
   - [GMU CS Fast Facts](https://cs.gmu.edu/about/fast-facts/)
   - [GMU CS Faculty Awards](https://cs.gmu.edu/about/faculty-awards/)
-  - [2022 recruit](https://mainarke.github.io/ad/Fall22English.html)
+  - [2022 recruit from Xiaokuan](https://mainarke.github.io/ad/Fall22English.html)
 
 ## Standard Tests Waiver-Eligible Countries
 1. Anguilla
