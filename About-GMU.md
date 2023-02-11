@@ -57,7 +57,10 @@
     - Pentagon (~18 miles)
     - NASA Goddard (~20 miles)
     - Naval Research Lab (~20 miles)
-  - Amazon (~20 miles)
+  - Industry
+    - Upcoming [Amazon HQ in Arlington](https://www.aboutamazon.com/news/job-creation-and-investment/building-on-progress-at-amazons-hq2-in-arlington-virginia) (~10 miles)
+    - Amazon (~20 miles)
+  
   - Cities: 
     - Washington DC (30mins)
     - Baltimore (1 hr)
