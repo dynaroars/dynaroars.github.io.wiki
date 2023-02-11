@@ -11,8 +11,8 @@
 - *Faculty*: 78 total (36 tenured, 21 tenure-track, 21 term)
   - 38 *new* faculty (27 tenured/tenure-track, 11 term)  during the *last 3 years* (i.e., during the pandemic)
   - And also [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from various non-CS departments
-  - a [wide range](https://cs.gmu.edu/research/research-areas/) of research fields
-  - and always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
+  - Conduct research in a [wide range of areas](https://cs.gmu.edu/research/research-areas/)
+  - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
 - *CS Students*:  ~200 Ph.D., ~1000 M.S.,  ~2200 undergraduate
   - More generally, GMU has 39,000 students (largest in Virginia) from 130 countries and all 50 states
 - *Degrees*: 
