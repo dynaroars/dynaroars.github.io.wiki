@@ -42,6 +42,7 @@
 
 
 # Other stuff
+  - [GMU Stats and Figures](https://oiep.gmu.edu/resources/fast-facts/mason-facts-and-figures-2021-2022/): a bit outdated.
   - [GMU CS Fast Facts](https://cs.gmu.edu/about/fast-facts/)
   - [GMU CS Faculty Awards](https://cs.gmu.edu/about/faculty-awards/)
   - [2022 recruit from Xiaokuan](https://mainarke.github.io/ad/Fall22English.html)
