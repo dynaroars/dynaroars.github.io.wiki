@@ -11,6 +11,7 @@
 - *Faculty*: 78 total (36 tenured, 21 tenure-track, 21 term) 
   - 38 *new* faculty (27 tenured/tenure-track, 11 term)  during the *last 3 years* (i.e., during the pandemic)
   - And also [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from various non-CS departments
+  - and always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
 - *Students*:  ~200 Ph.D., ~1000 M.S.,  ~2200 undergraduate
 - *Degrees*: 
   - Ph.D. in CS
