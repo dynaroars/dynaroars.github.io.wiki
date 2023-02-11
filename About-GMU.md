@@ -22,7 +22,7 @@
   - $28K 9-month stipend for TA (guaranteed for 4 years) 
   - $28K/3 = ~9K summer for the *first year* (thus ~38K first year)
   - Full Tution / Health Insurance / other benefits typical for R1 universities
-- *GRA*: depending on adviser but usually as good as GTA.
+- *GRA*: depending on advisor but at a minimum as good as GTA (usually better)
 
 ### PhD Application Info
 - GRE not required; 
