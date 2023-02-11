@@ -43,10 +43,15 @@
   - 39,000 students (largest in Virginia) from 130 countries and all 50 states
 
 ## DC Area
+> 1 mile ~ 1 minute of driving (at 60Mph)
+
 - Distance from GMU to
   - Airports: Dulles DIA (~20 miles); Reagan DCA (~20 miles); Baltimore BWI (~50 miles)
   - Other places: NSF (e.g., panel meetings, ~15 miles); Whitehouse (~15 miles); Pentagon (~18 miles); NASA Goddard (~20 miles); Naval Research Lab (~20 miles)
   - Amazon (~20 miles)
+  - Cities: Washington DC (30mins); Baltimore (1 hr); Philadelphia (2:45 hr); New York (4 hrs); 
+  - Universities: Univ of Maryland-College Park (~1 hr; Univ of Virginia (~2 hrs); Virginia Tech (~4 hrs)
+
 
 # Other stuff
   - [GMU Stats and Figures](https://oiep.gmu.edu/resources/fast-facts/mason-facts-and-figures-2021-2022/): a bit outdated.
