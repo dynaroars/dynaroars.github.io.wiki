@@ -1,10 +1,8 @@
-# Stats
-
-
-![Nguyen Engr building](https://dynaroars.github.io/files/nguyen-engr.jpg)
+# GMU Computer Science Stats
 
 > Disclaimer: The views expressed in this website are those of the author and do not necessarily reflect the official views or opinions of GMU or GMU CS.
 
+![Nguyen Engr building](https://dynaroars.github.io/files/nguyen-engr.jpg)
 
 
 ## GMU Computer Science stats
