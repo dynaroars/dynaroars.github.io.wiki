@@ -42,8 +42,11 @@
 - *Population*: 
   - 39,000 students (largest in Virginia) from 130 countries and all 50 states
 
-
-
+## DC Area
+- Distance from GMU to
+  - Airports: Dulles DIA (~20 miles); Reagan DCA (~20 miles); Baltimore BWI (~50 miles)
+  - Other places: NSF (e.g., panel meetings, ~15 miles); Whitehouse (~15 miles); Pentagon (~18 miles); NASA Goddard (~20 miles); Naval Research Lab (~20 miles)
+  - Amazon (~20 miles)
 
 # Other stuff
   - [GMU Stats and Figures](https://oiep.gmu.edu/resources/fast-facts/mason-facts-and-figures-2021-2022/): a bit outdated.
