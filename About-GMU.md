@@ -12,11 +12,15 @@
   - 38 *new* faculty (27 tenured/tenure-track, 11 term)  during the *last 3 years* (i.e., during the pandemic)
   - And also [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from various non-CS departments
   - and always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
-- *Students*:  ~200 Ph.D., ~1000 M.S.,  ~2200 undergraduate
+- *CS Students*:  ~200 Ph.D., ~1000 M.S.,  ~2200 undergraduate
+  - More generally, GMU has 39,000 students (largest in Virginia) from 130 countries and all 50 states
 - *Degrees*: 
   - Ph.D. in CS
   - MS in CS, Information Systems, Information Security Assurance, and Software Engineering
   - BS in CS and Applied CS
+- Age: 
+  - GMU is 50 years old [in 2022](https://50th.gmu.edu)
+
 
 ## CS PhD Students' Stipend
 - *GTA*: 
@@ -37,10 +41,6 @@
   - at least as good as GTA
 
 
-## GMU Stats
-- *Age*: 50 years old ([in 2022](https://50th.gmu.edu))
-- *Population*: 
-  - 39,000 students (largest in Virginia) from 130 countries and all 50 states
 
 ## Near-by Areas
 > 1 mile ~ 1 minute of driving (at 60Mph)
