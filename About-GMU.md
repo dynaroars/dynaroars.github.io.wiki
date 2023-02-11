@@ -5,7 +5,7 @@
 ![Nguyen Engr building](https://dynaroars.github.io/files/nguyen-engr.jpg)
 
 
-## GMU Computer Science stats
+## GMU Computer Science
 - *CS Rankings*: [36](https://www.csrankings.org) overall (top [30](https://csrankings.org/#/fromyear/2017/toyear/2022/index?all&us) in the last 5 years from 2017-2022)
    - 10 in SE,  26 in security, 26 in robotics
 - *Faculty*: 78 total (36 tenured, 21 tenure-track, 21 term) 
@@ -43,7 +43,7 @@
 
 
 ## Near-by Areas
-> 1 mile ~ 1 minute of driving (at 60Mph)
+> 1 mile ~ 1 minute of highway driving (at 60Mph)
 
 - Distance from GMU to
   - Airports: Dulles DIA (~20 miles); Reagan DCA (~20 miles); Baltimore BWI (~50 miles)
