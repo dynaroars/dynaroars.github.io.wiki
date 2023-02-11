@@ -27,8 +27,7 @@
 - *GTA*: 
   - $28K 9-month stipend for TA (guaranteed for 4 years) 
   - $28K/3 = ~9K summer for the *first year* (thus ~38K first year)
-  - Full Tution / Health Insurance / other benefits typical for R1 universities
-  - Top Candidates are nominated for the GMU Presidential Scholarship
+  - Full Tuition / Health Insurance / other benefits typical for R1 universities
 - *GRA*: depending on advisor but at a minimum as good as GTA (usually better)
 
 
@@ -66,7 +65,7 @@
     - Baltimore (1 hr)
     - Philadelphia (2:45 hrs)
     - Pitssburg (4 hrs)
-    - New York (4 hrs); 
+    - New York (4 hrs)
   - Schools/Universities: Thomas Jefferson High school (#1 HS in the US, ~20 mins); Univ of Maryland-College Park (~1 hr; John Hopkins (1:45 hrs); Univ of Virginia (~2 hrs); UPenn (2:45 hrs); Penn State (3.5 hrs); Rutgers (3.5 hrs);  Virginia Tech (~4 hrs); CMU (4 hrs)
 
 
