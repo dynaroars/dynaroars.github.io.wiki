@@ -8,9 +8,10 @@
 ## GMU Computer Science
 - *CS Rankings*: [36](https://www.csrankings.org) overall (top [30](https://csrankings.org/#/fromyear/2017/toyear/2022/index?all&us) in the last 5 years from 2017-2022)
    - 10 in SE,  26 in security, 26 in robotics
-- *Faculty*: 78 total (36 tenured, 21 tenure-track, 21 term) 
+- *Faculty*: 78 total (36 tenured, 21 tenure-track, 21 term)
   - 38 *new* faculty (27 tenured/tenure-track, 11 term)  during the *last 3 years* (i.e., during the pandemic)
   - And also [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from various non-CS departments
+  - a [wide range](https://cs.gmu.edu/research/research-areas/) of research fields
   - and always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
 - *CS Students*:  ~200 Ph.D., ~1000 M.S.,  ~2200 undergraduate
   - More generally, GMU has 39,000 students (largest in Virginia) from 130 countries and all 50 states
