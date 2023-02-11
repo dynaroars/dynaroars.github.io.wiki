@@ -1,5 +1,8 @@
 # Stats
 
+
+![Nguyen Engr building](https://dynaroars.github.io/files/nguyen-engr.jpg)
+
 > Disclaimer: The views expressed in this website are those of the author and do not necessarily reflect the official views or opinions of GMU or GMU CS.
 
 
@@ -85,6 +88,5 @@
 1. Zimbabwe
 
 
-![Nguyen Engr building](https://dynaroars.github.io/files/nguyen-engr.jpg)
 
 ![GMU](https://dynaroars.github.io/files/gmu.jpg)
