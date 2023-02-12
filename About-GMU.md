@@ -87,9 +87,6 @@
     - Science Applications International Corporation (SAIC)
     - Leidos
     - and [a lot more](https://en.wikipedia.org/wiki/List_of_companies_headquartered_in_Northern_Virginia)
-
-  - Additional places that might be interesting
-    - Whitehouse (~30 mins)
       
   - Cities: 
     - Washington DC (30 mins)
@@ -108,6 +105,8 @@
     - Virginia Tech (~4 hrs)
     - CMU (~4 hrs)
 
+  - Miscs
+    - Whitehouse (~30 mins)
 
 # Other stuff
   - [GMU Stats and Figures](https://oiep.gmu.edu/resources/fast-facts/mason-facts-and-figures-2021-2022/): a bit outdated.
