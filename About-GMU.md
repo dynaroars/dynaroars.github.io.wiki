@@ -43,7 +43,7 @@
 
 
 ## Near-by Areas
-
+>  time estimates already taken into consideration DC heavy traffic
 - from GMU to
   - Airports: 
     - Dulles DIA (~30 miles)
@@ -51,6 +51,7 @@
     - Baltimore BWI (~1 hr)
   - Others: 
     - NSF (e.g., panel meetings, ~30 mins)
+    - NIH (~30 mins)
     - Whitehouse (~30 mins)
     - Pentagon (~30 mins)
     - NASA Goddard (~30 mins)
