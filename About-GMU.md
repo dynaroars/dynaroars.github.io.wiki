@@ -10,7 +10,7 @@
    - 10 in SE,  22 in graphics, 23 in mobile computing, 26 in security, 26 in robotics
 - *Faculty*: 78 total (36 tenured, 21 tenure-track, 21 term)
   - 38 *new* faculty (27 tenured/tenure-track, 11 term)  during the *last 3 years* (i.e., during the pandemic)
-  - Also many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from various non-CS departments
+  - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Research in a [wide range of areas](https://cs.gmu.edu/research/research-areas/)
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
 - *CS Students*:  ~200 Ph.D., ~1000 M.S.,  ~2200 undergraduate
