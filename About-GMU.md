@@ -49,18 +49,31 @@
     - Dulles DIA (~30 miles)
     - Reagan DCA (~30 miles)
     - Baltimore BWI (~1 hr)
-  - Others: 
-    - NSF (e.g., panel meetings, ~30 mins)
-    - NIH (~30 mins)
-    - Whitehouse (~30 mins)
-    - Pentagon (~30 mins)
+  - Funding Agencies: 
+    - DoD Pentagon (Arlington VA, ~30 mins)
+    - NSF (e.g., panel meetings, Alexandria VA, ~30 mins)
+    - NASA (DC, 30 mins)
+    - NIH (Bethesda MD, ~40 mins)
+    - Homeland Security DHS (DC, ~30 mins)
+    - Department of Agriculture (USDA) (DC, ~30 mins)
+  - Research Labs
     - NASA Goddard (~30 mins)
     - Naval Research Lab (~30 mins)
+    - National Institute of Standards and Technology (NIST) - Gaithersburg, MD
+    - National Institute of Aerospace (NIA) - Hampton, VA
+    - Institute for Defense Analyses (IDA) (Alexandria, VA, 40 mins)
+    - Johns Hopkins University Applied Physics Laboratory (APL) - Laurel, MD
+    - Army Research Laboratory (ARL) - Adelphi, MD
+    - National Oceanic and Atmospheric Administration (NOAA) (Silver Spring, MD, 40 mins)
+
   - Industry
     - [Amazon HQ in Arlington](https://www.amazon.jobs/en/locations/arlington) (~30 mins)
     - [Upcoming Boeing HQ](https://www.washingtonpost.com/dc-md-va/2022/05/14/boeing-headquarters-move-arlington-chicago/)
     - and [a lot more](https://en.wikipedia.org/wiki/List_of_companies_headquartered_in_Northern_Virginia)
-  
+
+  - Others
+    - Whitehouse (~30 mins)
+      
   - Cities: 
     - Washington DC (30 mins)
     - Baltimore (1 hr)
