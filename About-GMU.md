@@ -43,7 +43,7 @@
 
 
 ## Near-by Areas
->  time estimates already taken into consideration DC heavy traffic
+>  estimated time already taken into consideration heavy DC traffic
 - from GMU to
   - Airports: 
     - Dulles DIA (~30 miles)
