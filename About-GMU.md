@@ -65,7 +65,7 @@
     - Washington DC (30 mins)
     - Baltimore (1 hr)
     - Philadelphia (2:45 hrs)
-    - Pitssburg (4 hrs)
+    - Pittsburg (4 hrs)
     - New York (4 hrs)
 
   - Schools/Universities: 
