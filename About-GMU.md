@@ -57,6 +57,7 @@
     - NASA (DC, ~30 mins)
     - NIH (Bethesda MD, ~40 mins)
     - Homeland Security DHS (DC, ~30 mins)
+    - National Security Agency NSA (Fort Meade MD ~1 hr)
     - Department of Agriculture (USDA) (DC, ~30 mins)
     - National Institute of Standards and Technology (NIST) (Gaithersburg MD, 40 mins)
 
@@ -69,11 +70,23 @@
     - National Oceanic and Atmospheric Administration (NOAA) (Silver Spring MD, 40 mins)
 
   - Industry
-    - [Amazon HQ in Arlington](https://www.amazon.jobs/en/locations/arlington) (~30 mins)
+    - Amazon
+      - AWS (Herdon VA 30 mins)
+      - [Amazon HQ in Arlington](https://www.amazon.jobs/en/locations/arlington) (~30 mins)
     - [Upcoming Boeing HQ](https://www.washingtonpost.com/dc-md-va/2022/05/14/boeing-headquarters-move-arlington-chicago/)
+    - Capital One
+    - Northrop Grumman
+    - Micron
+    - Raytheon Technologies
+    - Booz Allen Hamilton
+    - Accenture Federal Services
+    - SAIC
+    - General Dynamics Information Technology
+    - Science Applications International Corporation (SAIC)
+    - Leidos
     - and [a lot more](https://en.wikipedia.org/wiki/List_of_companies_headquartered_in_Northern_Virginia)
 
-  - Others
+  - Additional places that might be interesting
     - Whitehouse (~30 mins)
       
   - Cities: 
