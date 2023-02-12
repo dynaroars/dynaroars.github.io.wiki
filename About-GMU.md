@@ -71,9 +71,9 @@
 
   - Industry
     - Amazon
-      - AWS (Herdon VA 30 mins)
-      - [Amazon HQ in Arlington](https://www.amazon.jobs/en/locations/arlington) (~30 mins)
-    - [Upcoming Boeing HQ](https://www.washingtonpost.com/dc-md-va/2022/05/14/boeing-headquarters-move-arlington-chicago/)
+      - AWS (Herdon VA, 30 mins)
+      - [Amazon HQ](https://www.amazon.jobs/en/locations/arlington) (Arlington VA, ~30 mins)
+    - [Upcoming Boeing HQ](https://www.washingtonpost.com/dc-md-va/2022/05/14/boeing-headquarters-move-arlington-chicago/) (Arlington VA, ~30 mins)
     - Capital One
     - Northrop Grumman
     - Micron
@@ -97,7 +97,7 @@
     - New York (4 hrs)
 
   - Schools/Universities: 
-    - Thomas Jefferson High school (#1 HS in the US, ~20 mins)
+    - Thomas Jefferson High school (#1 HS in the US, Alexandria VA ~20 mins)
     - Georgetown University (30 mins)
     - Univ of Maryland-College Park (~1 hr)
     - John Hopkins (1:45 hrs)
