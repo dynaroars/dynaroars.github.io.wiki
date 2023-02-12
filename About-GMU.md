@@ -40,7 +40,7 @@
 - 2 LoRs
 - GRE *not* required 
 - English tests through TOEFL/IELTS or Duolingo
-  - international students from countries on [this list](#Standard-Tests-Waiver-Eligible-Countries) are *NOT* required to take any standard tests
+  - international students from [these countries](#Standard-Tests-Waiver-Eligible-Countries) are *NOT* required to take standard tests
 - Eligible for _Presidential Scholarship_
   - awards to 2 incoming PhD students
   - at minimum as good as GTA
