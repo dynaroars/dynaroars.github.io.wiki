@@ -50,8 +50,9 @@
     - Reagan DCA (~30 mins)
     - Baltimore BWI (~1 hr)
   - Funding Agencies: 
-    - DoD Pentagon (Arlington VA, ~30 mins)
     - NSF (Alexandria VA, ~30 mins): local for NSF Panel meetings
+    - DARPA (Arlington VA, ~30 mins)
+    - DoD Pentagon (Arlington VA, ~30 mins)
     - NASA (DC, 30 mins)
     - NIH (Bethesda MD, ~40 mins)
     - Homeland Security DHS (DC, ~30 mins)
