@@ -53,7 +53,8 @@
     - NSF (Alexandria VA, ~30 mins): local for NSF Panel meetings
     - DARPA (Arlington VA, ~30 mins)
     - DoD Pentagon (Arlington VA, ~30 mins)
-    - NASA (DC, 30 mins)
+    - DoE (DC, ~30 mins)
+    - NASA (DC, ~30 mins)
     - NIH (Bethesda MD, ~40 mins)
     - Homeland Security DHS (DC, ~30 mins)
     - Department of Agriculture (USDA) (DC, ~30 mins)
