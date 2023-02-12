@@ -95,13 +95,14 @@
     - New York (4 hrs)
 
   - Schools/Universities: 
-    - Thomas Jefferson High school (#1 HS in the US, Alexandria VA ~20 mins)
+    - Thomas Jefferson High school (#1 HS in the US, Alexandria VA, ~20 mins)
     - Georgetown University (30 mins)
     - Univ of Maryland-College Park (~1 hr)
     - John Hopkins (1:45 hrs)
     - Univ of Virginia (~2 hrs)
     - Virginia Commonwealth University (~1.5 hrs)
-    - Virginia Tech (~4 hrs); CMU (4 hrs)
+    - Virginia Tech (~4 hrs)
+    - CMU (~4 hrs)
 
 
 # Other stuff
