@@ -111,6 +111,8 @@
   - [2022 recruit from Xiaokuan](https://mainarke.github.io/ad/Fall22English.html)
 
 ## Standard Tests Waiver-Eligible Countries
+<details>
+<summary>Non-US Countries that do not have to take standard tests</summary>
 
 1. Anguilla
 1. Antigua and Barbuda
@@ -150,6 +152,7 @@
 1. Zambia
 1. Zimbabwe
 
+</details>
 
 
 ![GMU](https://dynaroars.github.io/files/gmu.jpg)
