@@ -43,28 +43,28 @@
 
 
 ## Near-by Areas
-> 1 mile ~ 1 minute of highway driving (at 60Mph)
 
-- Distance from GMU to
+- from GMU to
   - Airports: 
-    - Dulles DIA (~20 miles)
-    - Reagan DCA (~20 miles)
-    - Baltimore BWI (~50 miles)
+    - Dulles DIA (~30 miles)
+    - Reagan DCA (~30 miles)
+    - Baltimore BWI (~1 hr)
   - Others: 
-    - NSF (e.g., panel meetings, ~15 miles)
-    - Whitehouse (~15 miles)
-    - Pentagon (~18 miles)
-    - NASA Goddard (~20 miles)
-    - Naval Research Lab (~20 miles)
+    - NSF (e.g., panel meetings, ~30 mins)
+    - Whitehouse (~30 mins)
+    - Pentagon (~30 mins)
+    - NASA Goddard (~30 mins)
+    - Naval Research Lab (~30 mins)
   - Industry
-    - [Amazon HQ in Arlington](https://www.amazon.jobs/en/locations/arlington) (~20 miles)
+    - [Amazon HQ in Arlington](https://www.amazon.jobs/en/locations/arlington) (~30 mins)
   
   - Cities: 
-    - Washington DC (30mins)
+    - Washington DC (30 mins)
     - Baltimore (1 hr)
     - Philadelphia (2:45 hrs)
     - Pitssburg (4 hrs)
     - New York (4 hrs)
+
   - Schools/Universities: 
     - Thomas Jefferson High school (#1 HS in the US, ~20 mins)
     - Georgetown University (30 mins)
