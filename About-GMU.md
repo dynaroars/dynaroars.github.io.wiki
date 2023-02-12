@@ -58,9 +58,9 @@
     - DoE (DC, ~30 mins)
     - NASA (DC, ~30 mins)
     - NIH (Bethesda MD, ~40 mins)
-    - Homeland Security DHS (DC, ~30 mins)
-    - National Security Agency NSA (Fort Meade MD ~1 hr)
-    - Department of Agriculture (USDA) (DC, ~30 mins)
+    - Dept. Of Homeland Security (DHS) (DC, ~30 mins)
+    - National Security Agency (NSA) (Fort Meade MD ~1 hr)
+    - Dept. of Agriculture (USDA) (DC, ~30 mins)
     - National Institute of Standards and Technology (NIST) (Gaithersburg MD, 40 mins)
 
   - Research Labs
