@@ -57,6 +57,7 @@
     - Naval Research Lab (~30 mins)
   - Industry
     - [Amazon HQ in Arlington](https://www.amazon.jobs/en/locations/arlington) (~30 mins)
+    - and [a lot more](https://en.wikipedia.org/wiki/List_of_companies_headquartered_in_Northern_Virginia)
   
   - Cities: 
     - Washington DC (30 mins)
