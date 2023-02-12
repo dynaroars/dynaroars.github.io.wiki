@@ -89,14 +89,14 @@
     - Leidos
     - and [a lot more](https://en.wikipedia.org/wiki/List_of_companies_headquartered_in_Northern_Virginia)
       
-  - Cities: 
+  - Cities 
     - Washington DC (30 mins)
     - Baltimore (1 hr)
     - Philadelphia (2:45 hrs)
     - Pittsburgh (4 hrs)
     - New York (4 hrs)
 
-  - Schools/Universities: 
+  - Schools/Universities 
     - Thomas Jefferson High school (#1 HS in the US, Alexandria VA, ~20 mins)
     - Georgetown University (30 mins)
     - Univ of Maryland-College Park (~1 hr)
