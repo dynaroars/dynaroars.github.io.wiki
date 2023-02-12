@@ -19,13 +19,14 @@
   - ~200 Ph.D.
   - ~1000 M.S.
   - ~2200 undergraduate
-  - More generally, GMU has 39,000 students (largest in Virginia) from 130 countries and all 50 states
 - *Degrees*: 
   - Ph.D. in CS
   - MS in CS, Information Systems, Information Security Assurance, and Software Engineering
   - BS in CS and Applied CS
-- Others: 
-  - GMU is 50 years old [in 2022](https://50th.gmu.edu)
+- GMU in general: 
+  - 39,000 students from 130 countries and all 50 states
+  - largest in Virginia
+  - 50 years old [in 2022](https://50th.gmu.edu)
 
 
 ## CS PhD Students' Stipend
