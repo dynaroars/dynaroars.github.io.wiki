@@ -39,7 +39,7 @@
   - international students from countries on [this list](#Standard-Tests-Waiver-Eligible-Countries) are *NOT* required to take any standard tests
 - Eligible for _Presidential Scholarship_
   - awards to 2 incoming PhD students
-  - at least as good as GTA
+  - at minimum as good as GTA
 
 ## Places
 > estimated time from GMU (already taken heavy DC traffic into consideration)
