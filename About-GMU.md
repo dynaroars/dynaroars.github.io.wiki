@@ -46,25 +46,24 @@
 >  estimated time already taken into consideration heavy DC traffic
 - from GMU to
   - Airports: 
-    - Dulles DIA (~30 miles)
-    - Reagan DCA (~30 miles)
+    - Dulles DIA (~30 mins)
+    - Reagan DCA (~30 mins)
     - Baltimore BWI (~1 hr)
   - Funding Agencies: 
     - DoD Pentagon (Arlington VA, ~30 mins)
-    - NSF (e.g., panel meetings, Alexandria VA, ~30 mins)
+    - NSF (Alexandria VA, ~30 mins): local for NSF Panel meetings
     - NASA (DC, 30 mins)
     - NIH (Bethesda MD, ~40 mins)
     - Homeland Security DHS (DC, ~30 mins)
     - Department of Agriculture (USDA) (DC, ~30 mins)
   - Research Labs
-    - NASA Goddard (~30 mins)
-    - Naval Research Lab (~30 mins)
-    - National Institute of Standards and Technology (NIST) - Gaithersburg, MD
-    - National Institute of Aerospace (NIA) - Hampton, VA
-    - Institute for Defense Analyses (IDA) (Alexandria, VA, 40 mins)
-    - Johns Hopkins University Applied Physics Laboratory (APL) - Laurel, MD
-    - Army Research Laboratory (ARL) - Adelphi, MD
-    - National Oceanic and Atmospheric Administration (NOAA) (Silver Spring, MD, 40 mins)
+    - NASA Goddard (Greenbelt MD, ~1 hr)
+    - Naval Research Lab (DC, ~30 mins)
+    - National Institute of Standards and Technology (NIST) (Gaithersburg MD, 40 mins)
+    - Institute for Defense Analyses (IDA) (Alexandria VA, 30 mins)
+    - Johns Hopkins University Applied Physics Laboratory (APL)  (Laurel MD, 1 hr)
+    - Army Research Laboratory (ARL) (Adelphi MD, 40 mins)
+    - National Oceanic and Atmospheric Administration (NOAA) (Silver Spring MD, 40 mins)
 
   - Industry
     - [Amazon HQ in Arlington](https://www.amazon.jobs/en/locations/arlington) (~30 mins)
