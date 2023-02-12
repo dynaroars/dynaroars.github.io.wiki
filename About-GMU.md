@@ -8,8 +8,9 @@
 ## GMU Computer Science
 - *CS Rankings*: [36](https://www.csrankings.org) overall (top [30](https://csrankings.org/#/fromyear/2017/toyear/2022/index?all&us) in the last 5 years from 2017-2022)
    - 10 in SE,  22 in graphics, 23 in mobile computing, 26 in security, 26 in robotics
+   - [news](https://cs.gmu.edu/blog/csmason-now-ranked-36-in-influential-rankings-of-computer-science-departments/) about our growth
 - *Faculty*: 78 total (36 tenured, 21 tenure-track, 21 term)
-  - 38 *new* faculty (27 tenured/tenure-track, 11 term)  during the *last 3 years* (i.e., during the pandemic)
+  - 38 *new* faculty (27 tenured/tenure-track, 11 term)  during the *last 3 years* (i.e., during [the pandemic](https://cs.gmu.edu/blog/fall22-faculty-retreat/))
   - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Research in a [wide range of areas](https://cs.gmu.edu/research/research-areas/)
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
