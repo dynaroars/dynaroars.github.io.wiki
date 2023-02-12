@@ -10,8 +10,8 @@
    - 10 in SE,  26 in security, 26 in robotics
 - *Faculty*: 78 total (36 tenured, 21 tenure-track, 21 term)
   - 38 *new* faculty (27 tenured/tenure-track, 11 term)  during the *last 3 years* (i.e., during the pandemic)
-  - And also [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from various non-CS departments
-  - Conduct research in a [wide range of areas](https://cs.gmu.edu/research/research-areas/)
+  - Also many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from various non-CS departments
+  - Research in a [wide range of areas](https://cs.gmu.edu/research/research-areas/)
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
 - *CS Students*:  ~200 Ph.D., ~1000 M.S.,  ~2200 undergraduate
   - More generally, GMU has 39,000 students (largest in Virginia) from 130 countries and all 50 states
@@ -57,8 +57,7 @@
     - NASA Goddard (~20 miles)
     - Naval Research Lab (~20 miles)
   - Industry
-    - Upcoming [Amazon HQ in Arlington](https://www.aboutamazon.com/news/job-creation-and-investment/building-on-progress-at-amazons-hq2-in-arlington-virginia) (~10 miles)
-    - Amazon (~20 miles)
+    - [Amazon HQ in Arlington](https://www.amazon.jobs/en/locations/arlington) (~20 miles)
   
   - Cities: 
     - Washington DC (30mins)
@@ -66,7 +65,14 @@
     - Philadelphia (2:45 hrs)
     - Pitssburg (4 hrs)
     - New York (4 hrs)
-  - Schools/Universities: Thomas Jefferson High school (#1 HS in the US, ~20 mins); Univ of Maryland-College Park (~1 hr; John Hopkins (1:45 hrs); Univ of Virginia (~2 hrs); UPenn (2:45 hrs); Penn State (3.5 hrs); Rutgers (3.5 hrs);  Virginia Tech (~4 hrs); CMU (4 hrs)
+  - Schools/Universities: 
+    - Thomas Jefferson High school (#1 HS in the US, ~20 mins)
+    - Georgetown University (30 mins)
+    - Univ of Maryland-College Park (~1 hr)
+    - John Hopkins (1:45 hrs)
+    - Univ of Virginia (~2 hrs)
+    - Virginia Commonwealth University (~1.5 hrs)
+    - Virginia Tech (~4 hrs); CMU (4 hrs)
 
 
 # Other stuff
