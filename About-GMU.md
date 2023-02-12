@@ -42,8 +42,7 @@
   - at least as good as GTA
 
 ## Places
->  estimated time already taken into consideration heavy DC traffic
-- from GMU to
+> estimated time from GMU (already taken heavy DC traffic into consideration)
   - Airports: 
     - Dulles DIA (~30 mins)
     - Reagan DCA (~30 mins)
