@@ -19,7 +19,7 @@
   - Ph.D. in CS
   - MS in CS, Information Systems, Information Security Assurance, and Software Engineering
   - BS in CS and Applied CS
-- Age: 
+- Others: 
   - GMU is 50 years old [in 2022](https://50th.gmu.edu)
 
 
