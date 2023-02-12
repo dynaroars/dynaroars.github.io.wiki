@@ -40,9 +40,7 @@
   - awards to 2 incoming PhD students
   - at least as good as GTA
 
-
-
-## Near-by Areas
+## Places
 >  estimated time already taken into consideration heavy DC traffic
 - from GMU to
   - Airports: 
