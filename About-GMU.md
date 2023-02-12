@@ -58,10 +58,11 @@
     - NIH (Bethesda MD, ~40 mins)
     - Homeland Security DHS (DC, ~30 mins)
     - Department of Agriculture (USDA) (DC, ~30 mins)
+    - National Institute of Standards and Technology (NIST) (Gaithersburg MD, 40 mins)
+
   - Research Labs
     - NASA Goddard (Greenbelt MD, ~1 hr)
     - Naval Research Lab (DC, ~30 mins)
-    - National Institute of Standards and Technology (NIST) (Gaithersburg MD, 40 mins)
     - Institute for Defense Analyses (IDA) (Alexandria VA, 30 mins)
     - Johns Hopkins University Applied Physics Laboratory (APL)  (Laurel MD, 1 hr)
     - Army Research Laboratory (ARL) (Adelphi MD, 40 mins)
