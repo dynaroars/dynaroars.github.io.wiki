@@ -57,6 +57,7 @@
     - Naval Research Lab (~30 mins)
   - Industry
     - [Amazon HQ in Arlington](https://www.amazon.jobs/en/locations/arlington) (~30 mins)
+    - [Upcoming Boeing HQ](https://www.washingtonpost.com/dc-md-va/2022/05/14/boeing-headquarters-move-arlington-chicago/)
     - and [a lot more](https://en.wikipedia.org/wiki/List_of_companies_headquartered_in_Northern_Virginia)
   
   - Cities: 
