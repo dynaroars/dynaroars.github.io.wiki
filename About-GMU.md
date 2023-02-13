@@ -33,8 +33,14 @@
 
 - GMU in general 
   - 39,000 students from 130 countries and all 50 states
-  - largest in Virginia
-  - 50 years old [in 2022](https://50th.gmu.edu)
+  - **largest** in Virginia
+  - Multiple campuses
+    - Fairfax (main campus, where CS dept is)
+    - Mason Square (Arlington)
+    - Science and Technology (Manassas)
+    - Mason Korea (Incheon Korea)
+    - and [others](https://info.gmu.edu/campus-information/campuses-sites/)
+  - Age: 50 [in 2022](https://50th.gmu.edu)
 
 
 ## CS PhD Students' Stipend
@@ -106,7 +112,7 @@
 
   - Schools/Universities 
     - Thomas Jefferson High School (Alexandria VA, 20 mins)
-      - #1 HS in the US
+      - [#1](https://www.usnews.com/education/best-high-schools/national-rankings) HS in the US
       - Many faculty mentor TJHS students
     - Georgetown University (30 mins)
     - Univ of Maryland-College Park (1 hr)
