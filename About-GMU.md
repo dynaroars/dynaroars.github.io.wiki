@@ -8,7 +8,7 @@
 ## GMU Computer Science
 - General
   - [R1 ](https://en.wikipedia.org/wiki/List_of_research_universities_in_the_United_States): Doctoral Universities – Very high research activity 
-  - under the [College of Engineering and Computing](https://cec.gmu.edu)
+  - largest dept in the [College of Engineering and Computing](https://cec.gmu.edu)
 
 
 - *CS Rankings*: [36](https://www.csrankings.org) overall (highest in Virginia)
