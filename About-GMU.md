@@ -16,9 +16,10 @@
    - 10 in SE,  22 in graphics, 23 in mobile computing, 26 in security, 26 in robotics, 31 in AI
    - [news](https://cs.gmu.edu/blog/csmason-now-ranked-36-in-influential-rankings-of-computer-science-departments/) about our growth
 - *Faculty*: 78 total (36 tenured, 21 tenure-track, 21 term)
-  - 38 *new* faculty (27 tenured/tenure-track, 11 term)  during the *last 3 years* (i.e., during [the pandemic](https://cs.gmu.edu/blog/fall22-faculty-retreat/))
+  - 38 *new* faculty (27 tenured/tenure-track, 11 term) during the *last 3 years* (i.e., during [the pandemic](https://cs.gmu.edu/blog/fall22-faculty-retreat/))
   - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
-  - Research in a [wide range of areas](https://cs.gmu.edu/research/research-areas/): cybersecurity, cryptography, systems and networks, machine learning and data mining, artificial intelligence, robotics, mobile computing, natural language processing, theory, databases, bioinformatics, computer graphics, computer vision, HCI, and software engineering
+  - Research in a [wide range of areas](https://cs.gmu.edu/research/research-areas/)
+    - cybersecurity, cryptography, systems and networks, machine learning and data mining, artificial intelligence, robotics, mobile computing, natural language processing, theory, databases, bioinformatics, computer graphics, computer vision, HCI, and software engineering
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
 - *Students*
   - ~200 Ph.D.
@@ -104,7 +105,9 @@
     - New York (4 hrs)
 
   - Schools/Universities 
-    - Thomas Jefferson High school (#1 HS in the US, Alexandria VA, 20 mins)
+    - Thomas Jefferson High School (Alexandria VA, 20 mins)
+      - #1 HS in the US
+      - Many faculty mentor TJHS students
     - Georgetown University (30 mins)
     - Univ of Maryland-College Park (1 hr)
     - John Hopkins (1:45 hrs)
@@ -114,7 +117,7 @@
     - CMU (4 hrs)
 
   - Miscs
-    - Whitehouse (30 mins)
+    - White House (30 mins)
 
 # Other stuff
   - [GMU Stats and Figures](https://oiep.gmu.edu/resources/fast-facts/mason-facts-and-figures-2021-2022/)
