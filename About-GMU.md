@@ -36,7 +36,8 @@
     - $214M research spending in [2021](https://www.gmu.edu/news/2023-02/mason-research-shows-its-strength-nsf-report) (#19 among all universities and #11 among public universities)
 
   - 39,000 students from 130 countries and all 50 states
-  - **Largest** in Virginia
+    - **Largest** in Virginia
+    
   - Multiple campuses
     - Fairfax (main campus, where CS dept is)
     - Mason Square (Arlington)
