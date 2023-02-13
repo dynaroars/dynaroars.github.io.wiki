@@ -40,9 +40,8 @@
 ### PhD Application Info
 - 2 LoRs
 - GRE **NOT** required 
-- International students
-  - English tests through TOEFL/IELTS or Duolingo
-  - Students from [these countries](#Standard-Tests-Waiver-Eligible-Countries) are **NOT** required to take standard tests
+- English tests through TOEFL/IELTS or Duolingo
+  - **NOT** required for students from the US or from [these countries](#Standard-Tests-Waiver-Eligible-Countries)
 - Eligible for _Presidential Scholarship_
   - awards to 2 incoming PhD students
   - at minimum as good as GTA
@@ -111,7 +110,7 @@
     - Whitehouse (30 mins)
 
 # Other stuff
-  - [GMU Stats and Figures](https://oiep.gmu.edu/resources/fast-facts/mason-facts-and-figures-2021-2022/): a bit outdated.
+  - [GMU Stats and Figures](https://oiep.gmu.edu/resources/fast-facts/mason-facts-and-figures-2021-2022/)
   - [GMU CS Fast Facts](https://cs.gmu.edu/about/fast-facts/)
   - [GMU CS Faculty Awards](https://cs.gmu.edu/about/faculty-awards/)
   - [2022 recruit from Xiaokuan](https://mainarke.github.io/ad/Fall22English.html)
