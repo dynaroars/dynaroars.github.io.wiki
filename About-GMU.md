@@ -15,7 +15,7 @@
   - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Research in a [wide range of areas](https://cs.gmu.edu/research/research-areas/): cybersecurity, cryptography, systems and networks, machine learning and data mining, artificial intelligence, robotics, mobile computing, natural language processing, theory, databases, bioinformatics, computer graphics, computer vision, HCI, and software engineering
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
-- *CS Students*:  
+- *Students*:  
   - ~200 Ph.D.
   - ~1000 M.S.
   - ~2200 undergraduate
