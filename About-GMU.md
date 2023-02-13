@@ -6,6 +6,11 @@
 
 
 ## GMU Computer Science
+- General
+  - [R1 ](https://en.wikipedia.org/wiki/List_of_research_universities_in_the_United_States): Doctoral Universities – Very high research activity 
+  - under the [College of Engineering and Computing](https://cec.gmu.edu)
+
+
 - *CS Rankings*: [36](https://www.csrankings.org) overall (highest in Virginia)
    - top [30](https://csrankings.org/#/fromyear/2017/toyear/2022/index?all&us) in the last 5 years from 2017-2022
    - 10 in SE,  22 in graphics, 23 in mobile computing, 26 in security, 26 in robotics, 31 in AI
@@ -24,9 +29,6 @@
   - MS in CS, Information Systems, Information Security Assurance, and Software Engineering
   - BS in CS and Applied CS
 
-- Miscs
-  - [R1](https://en.wikipedia.org/wiki/List_of_research_universities_in_the_United_States) 
-  - under the [College of Engineering and Computing](https://cec.gmu.edu)
 
 - GMU in general 
   - 39,000 students from 130 countries and all 50 states
