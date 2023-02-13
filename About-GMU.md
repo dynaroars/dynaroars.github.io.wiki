@@ -17,10 +17,12 @@
    - [news](https://cs.gmu.edu/blog/csmason-now-ranked-36-in-influential-rankings-of-computer-science-departments/) about our growth
 - *Faculty*: 78 total (36 tenured, 21 tenure-track, 21 term)
   - 38 *new* faculty (27 tenured/tenure-track, 11 term) during the *last 3 years* (i.e., during [the pandemic](https://cs.gmu.edu/blog/fall22-faculty-retreat/))
-  - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Research in a [wide range of areas](https://cs.gmu.edu/research/research-areas/)
-    - cybersecurity, cryptography, systems and networks, machine learning and data mining, artificial intelligence, robotics, mobile computing, natural language processing, theory, databases, bioinformatics, computer graphics, computer vision, HCI, and software engineering
+    - cybersecurity, cryptography, systems and networks, machine learning and data mining, artificial intelligence, robotics, mobile computing, natural language processing, theory, databases, bioinformatics, computer graphics, computer vision, HCI, and software engineering    
+  - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
+  - Others
+    - [GMU CS Faculty Awards](https://cs.gmu.edu/about/faculty-awards/)
 - *Students*
   - ~200 Ph.D.
   - ~1000 M.S.
@@ -128,7 +130,6 @@
 # Other stuff
   - [GMU Stats and Figures](https://oiep.gmu.edu/resources/fast-facts/mason-facts-and-figures-2021-2022/)
   - [GMU CS Fast Facts](https://cs.gmu.edu/about/fast-facts/)
-  - [GMU CS Faculty Awards](https://cs.gmu.edu/about/faculty-awards/)
   - [2022 recruit from Xiaokuan](https://mainarke.github.io/ad/Fall22English.html)
 
 ## Standard Tests Waiver-Eligible Countries
