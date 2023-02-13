@@ -15,22 +15,22 @@
   - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Research in a [wide range of areas](https://cs.gmu.edu/research/research-areas/): cybersecurity, cryptography, systems and networks, machine learning and data mining, artificial intelligence, robotics, mobile computing, natural language processing, theory, databases, bioinformatics, computer graphics, computer vision, HCI, and software engineering
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
-- *Students*:
+- *Students*
   - ~200 Ph.D.
   - ~1000 M.S.
   - ~2200 undergraduate
-- *Degrees*: 
+- *Degrees* 
   - Ph.D. in CS
   - MS in CS, Information Systems, Information Security Assurance, and Software Engineering
   - BS in CS and Applied CS
-- GMU in general: 
+- GMU in general 
   - 39,000 students from 130 countries and all 50 states
   - largest in Virginia
   - 50 years old [in 2022](https://50th.gmu.edu)
 
 
 ## CS PhD Students' Stipend
-- *GTA*: 
+- *GTA* 
   - $28K 9-month stipend for TA (guaranteed for 4 years) 
   - $28K/3 = ~9K summer for the *first year* (~38K first year)
   - Full Tuition / Health Insurance / other benefits typical for R1 universities
@@ -48,11 +48,11 @@
 
 ## Places
 > estimated time from GMU
-  - Airports: 
+  - Airports 
     - Dulles IAD (30 mins)
     - Reagan DCA (30 mins)
     - Baltimore BWI (1 hr)
-  - Funding Agencies: 
+  - Funding Agencies 
     - NSF (Alexandria VA, 30 mins): local for NSF Panel meetings
     - DARPA (Arlington VA, 30 mins)
     - DoD Pentagon (Arlington VA, 30 mins)
