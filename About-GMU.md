@@ -15,7 +15,7 @@
   - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Research in a [wide range of areas](https://cs.gmu.edu/research/research-areas/): cybersecurity, cryptography, systems and networks, machine learning and data mining, artificial intelligence, robotics, mobile computing, natural language processing, theory, databases, bioinformatics, computer graphics, computer vision, HCI, and software engineering
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
-- *Students*:  
+- *Students*:
   - ~200 Ph.D.
   - ~1000 M.S.
   - ~2200 undergraduate
@@ -32,16 +32,17 @@
 ## CS PhD Students' Stipend
 - *GTA*: 
   - $28K 9-month stipend for TA (guaranteed for 4 years) 
-  - $28K/3 = ~9K summer for the *first year* (thus ~38K first year)
+  - $28K/3 = ~9K summer for the *first year* (~38K first year)
   - Full Tuition / Health Insurance / other benefits typical for R1 universities
 - *GRA*: depending on advisor but at a minimum as good as GTA (usually better)
 
 
 ### PhD Application Info
 - 2 LoRs
-- GRE *not* required 
-- International students: English tests through TOEFL/IELTS or Duolingo
-  - international students from [these countries](#Standard-Tests-Waiver-Eligible-Countries) are *NOT* required to take standard tests
+- GRE **NOT** required 
+- International students
+  - English tests through TOEFL/IELTS or Duolingo
+  - Students from [these countries](#Standard-Tests-Waiver-Eligible-Countries) are **NOT** required to take standard tests
 - Eligible for _Presidential Scholarship_
   - awards to 2 incoming PhD students
   - at minimum as good as GTA
