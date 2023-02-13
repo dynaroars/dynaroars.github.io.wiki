@@ -25,8 +25,8 @@
   - BS in CS and Applied CS
 
 - Miscs
-- [R1](https://en.wikipedia.org/wiki/List_of_research_universities_in_the_United_States) 
-- under the [College of Engineering and Computing](https://cec.gmu.edu)
+  - [R1](https://en.wikipedia.org/wiki/List_of_research_universities_in_the_United_States) 
+  - under the [College of Engineering and Computing](https://cec.gmu.edu)
 
 - GMU in general 
   - 39,000 students from 130 countries and all 50 states
