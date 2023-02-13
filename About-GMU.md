@@ -49,24 +49,24 @@
 ## Places
 > estimated time from GMU
   - Airports: 
-    - Dulles IAD (~30 mins)
-    - Reagan DCA (~30 mins)
-    - Baltimore BWI (~1 hr)
+    - Dulles IAD (30 mins)
+    - Reagan DCA (30 mins)
+    - Baltimore BWI (1 hr)
   - Funding Agencies: 
-    - NSF (Alexandria VA, ~30 mins): local for NSF Panel meetings
-    - DARPA (Arlington VA, ~30 mins)
-    - DoD Pentagon (Arlington VA, ~30 mins)
-    - DoE (DC, ~30 mins)
-    - NASA (DC, ~30 mins)
-    - NIH (Bethesda MD, ~40 mins)
-    - Dept. Of Homeland Security (DHS) (DC, ~30 mins)
-    - National Security Agency (NSA) (Fort Meade MD ~1 hr)
-    - Dept. of Agriculture (USDA) (DC, ~30 mins)
+    - NSF (Alexandria VA, 30 mins): local for NSF Panel meetings
+    - DARPA (Arlington VA, 30 mins)
+    - DoD Pentagon (Arlington VA, 30 mins)
+    - DoE (DC, 30 mins)
+    - NASA (DC, 30 mins)
+    - NIH (Bethesda MD, 40 mins)
+    - Dept. Of Homeland Security (DHS) (DC, 30 mins)
+    - National Security Agency (NSA) (Fort Meade MD 1 hr)
+    - Dept. of Agriculture (USDA) (DC, 30 mins)
     - National Institute of Standards and Technology (NIST) (Gaithersburg MD, 40 mins)
 
   - Research Labs
-    - NASA Goddard (Greenbelt MD, ~1 hr)
-    - Naval Research Lab (DC, ~30 mins)
+    - NASA Goddard (Greenbelt MD, 1 hr)
+    - Naval Research Lab (DC, 30 mins)
     - Institute for Defense Analyses (IDA) (Alexandria VA, 30 mins)
     - Johns Hopkins University Applied Physics Laboratory (APL)  (Laurel MD, 1 hr)
     - Army Research Laboratory (ARL) (Adelphi MD, 40 mins)
@@ -75,8 +75,8 @@
   - Industry
     - Amazon
       - AWS (Herdon VA, 30 mins)
-      - [Amazon HQ](https://www.amazon.jobs/en/locations/arlington) (Arlington VA, ~30 mins)
-    - [Upcoming Boeing HQ](https://www.washingtonpost.com/dc-md-va/2022/05/14/boeing-headquarters-move-arlington-chicago/) (Arlington VA, ~30 mins)
+      - [Amazon HQ](https://www.amazon.jobs/en/locations/arlington) (Arlington VA, 30 mins)
+    - [Upcoming Boeing HQ](https://www.washingtonpost.com/dc-md-va/2022/05/14/boeing-headquarters-move-arlington-chicago/) (Arlington VA, 30 mins)
     - Capital One
     - Northrop Grumman
     - Micron
@@ -97,17 +97,17 @@
     - New York (4 hrs)
 
   - Schools/Universities 
-    - Thomas Jefferson High school (#1 HS in the US, Alexandria VA, ~20 mins)
+    - Thomas Jefferson High school (#1 HS in the US, Alexandria VA, 20 mins)
     - Georgetown University (30 mins)
-    - Univ of Maryland-College Park (~1 hr)
+    - Univ of Maryland-College Park (1 hr)
     - John Hopkins (1:45 hrs)
-    - Univ of Virginia (~2 hrs)
-    - Virginia Commonwealth University (~1.5 hrs)
-    - Virginia Tech (~4 hrs)
-    - CMU (~4 hrs)
+    - Univ of Virginia (2 hrs)
+    - Virginia Commonwealth University (1.5 hrs)
+    - Virginia Tech (4 hrs)
+    - CMU (4 hrs)
 
   - Miscs
-    - Whitehouse (~30 mins)
+    - Whitehouse (30 mins)
 
 # Other stuff
   - [GMU Stats and Figures](https://oiep.gmu.edu/resources/fast-facts/mason-facts-and-figures-2021-2022/): a bit outdated.
