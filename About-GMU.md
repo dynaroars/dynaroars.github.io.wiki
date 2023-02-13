@@ -35,7 +35,7 @@
 
 - GMU in general 
   - 39,000 students from 130 countries and all 50 states
-  - **largest** in Virginia
+  - **Largest** in Virginia
   - Multiple campuses
     - Fairfax (main campus, where CS dept is)
     - Mason Square (Arlington)
