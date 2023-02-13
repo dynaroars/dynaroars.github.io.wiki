@@ -49,7 +49,7 @@
 ## Places
 > estimated time from GMU
   - Airports: 
-    - Dulles DIA (~30 mins)
+    - Dulles IAD (~30 mins)
     - Reagan DCA (~30 mins)
     - Baltimore BWI (~1 hr)
   - Funding Agencies: 
