@@ -31,7 +31,7 @@
 - Others
   - largest dept in the [College of Engineering and Computing](https://cec.gmu.edu)
 
-- GMU in general 
+### GMU in general
   - [R1 ](https://en.wikipedia.org/wiki/List_of_research_universities_in_the_United_States): Doctoral Universities – Very high research activity 
     - $214M research spending in [2021](https://www.gmu.edu/news/2023-02/mason-research-shows-its-strength-nsf-report) (#19 among all universities and #11 among public universities)
 
