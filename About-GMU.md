@@ -6,10 +6,6 @@
 
 
 ## GMU Computer Science
-- General
-  - [R1 ](https://en.wikipedia.org/wiki/List_of_research_universities_in_the_United_States): Doctoral Universities – Very high research activity 
-  - largest dept in the [College of Engineering and Computing](https://cec.gmu.edu)
-
 
 - *CS Rankings*: [36](https://www.csrankings.org) overall (highest in Virginia)
    - top [30](https://csrankings.org/#/fromyear/2017/toyear/2022/index?all&us) in the last 5 years from 2017-2022
@@ -31,9 +27,14 @@
   - Ph.D. in CS
   - MS in CS, Information Systems, Information Security Assurance, and Software Engineering
   - BS in CS and Applied CS
-
+  
+- Others
+  - largest dept in the [College of Engineering and Computing](https://cec.gmu.edu)
 
 - GMU in general 
+  - [R1 ](https://en.wikipedia.org/wiki/List_of_research_universities_in_the_United_States): Doctoral Universities – Very high research activity 
+    - $214M research spending in [2021](https://www.gmu.edu/news/2023-02/mason-research-shows-its-strength-nsf-report) (#19 among all universities and #11 among public universities)
+
   - 39,000 students from 130 countries and all 50 states
   - **Largest** in Virginia
   - Multiple campuses
