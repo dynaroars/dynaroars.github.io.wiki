@@ -41,6 +41,14 @@ Host SomeName
 
 After this, you can type =ssh SomeName= from the command line to automatically log in (you should get asked to enter password).
 
+#+begin_example
+Host ALIENWARE
+     HostName lli-debu.me
+     Port 7022
+     User guestz
+#+end_example
+
+Now you can type =ssh ALIENWARE=
 * Miscs
 - You can use an IDE such as =VSCode= to do remote development on these
   servers (just connect to the server via the builtin remote login
