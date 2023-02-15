@@ -42,9 +42,9 @@ Host SomeName
 After this, you can type =ssh SomeName= from the command line to automatically log in (you should get asked to enter password).
 
 #+begin_example
-Host ALIENWARE
+Host DYNAROARS
      HostName lli-debu.me
-     Port 7022
+     Port 5022
      User guestz
 #+end_example
 
