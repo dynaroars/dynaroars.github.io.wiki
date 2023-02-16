@@ -39,7 +39,9 @@ Host SomeName
     User USERNAME
 #+end_example
 
-After this, you can type =ssh SomeName= from the command line to automatically log in (you should get asked to enter password).
+After this, you can type =ssh SomeName= from the command line to automatically log in (you should not get asked to enter password).
+
+Here's a concrete example
 
 #+begin_example
 Host DYNAROARS
@@ -48,7 +50,8 @@ Host DYNAROARS
      User guestz
 #+end_example
 
-Now you can type =ssh ALIENWARE=
+Now you can type =ssh ALIENWARE= to log in
+
 * Miscs
 - You can use an IDE such as =VSCode= to do remote development on these
   servers (just connect to the server via the builtin remote login
