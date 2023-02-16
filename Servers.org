@@ -48,9 +48,10 @@ Host DYNAROARS
      HostName lli-debu.me
      Port 5022
      User guestz
+     IdentityFile ~/.ssh/NAMEKEY
 #+end_example
 
-Now you can type =ssh ALIENWARE= to log in
+Now you can type =ssh ALIENWARE= to log in. Note in this example we use `IdentifyFile` to specify a specific ssh public key.  This is useful if you have lots of public keys.
 
 * Miscs
 - You can use an IDE such as =VSCode= to do remote development on these
