@@ -1,15 +1,29 @@
-* Students
+> Scholarships/Fellowships/Awards/Funding Opportunities for Students and Faculty
 
+*** Students
+- CRA
+  - CRA Undergrad Award
+  - CRA Grad Award
+
+*** Government
+> typically require US permanent residency or citizenship
+  - NSDEG
+  - NSF
+  - DOE
+  - DOD
+
+*** Industrial
+- Amazon
+- Microsoft
 - Google Fellowship (deadline *September 2023*):  https://research.google/outreach/phd-fellowship/
 - Nvidia Fellowship (deadline ??):  [[https://www.nvidia.com/en-us/research/graduate-fellowships/  ][https://www.nvidia.com/en-us/research/graduate-fellowships/  ]]
 - Facebook Fellowship (deadline *September 2023*): [[https://research.facebook.com/fellowship/][https://research.facebook.com/fellowship/]]
 - Qualcomm Innovation Fellowship: [[https://www.qualcomm.com/research/university-relations/innovation-fellowship][https://www.qualcomm.com/research/university-relations/innovation-fellowship]]
 - Drapper Scholar: [[https://www.draper.com/careers/scholar-program][https://www.draper.com/careers/scholar-program]]
 - IBM
-- Amazon
-- Microsoft: 
-- CRA Undergrad Award
-- CRA Grad Award
+
+
+
 - ACM Dissertation Award
 
 * Faculty
