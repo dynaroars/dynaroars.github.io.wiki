@@ -37,7 +37,7 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
    > Before reading the paper, we talk about our progress, e.g., each person talks about their work for about 2-4 mins. This is inspired by the [SCRUM](https://mwhicks1.github.io/papers/score.pdf) method used in the PLUM Lab at UMD.
 
 1. How many students are in the group? [Number of undergrad/masters/phd/post doc]
-   > Check out the [[Dynaroars People section](https://dynaroars.github.io/#people). We are expanding and recruiting highly motivated students at all levels (PhD/MS/undergrad)! We have yet to have a postdoc (yet), but I would be interested in hosting one if there is a good match.
+   > Check out the [Dynaroars People section](https://dynaroars.github.io/#people). We are expanding and recruiting highly motivated students at all levels (PhD/MS/undergrad)! We have yet to have a postdoc (yet), but I would be interested in hosting one if there is a good match.
 
 1. What progress does the advisor generally expect from a student in the course of a semester? [Submission/Publication pace]
    > I expect the student complete and submit a paper to one of the top conferences each year. It does not have to be accepted because the reviewing could be noisy, but it is curicial to complete a paper and submit it.
