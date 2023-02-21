@@ -2,7 +2,7 @@
 
 #+HTML_HEAD: <link rel="stylesheet" href="https://dynaroars.github.io/files/org.css">
 
-My answers to https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf, inspired by [[https://jbhuang0604.github.io/advisor_guide.html][Jia-Bin Huang's answers]]
+My answers to [[https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf][https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf]], inspired by [[https://jbhuang0604.github.io/advisor_guide.html][Jia-Bin Huang's answers]]
 
 ** Advisor Style & Expectations
 1. Does the professor have tenure yet? [engagement level, PhD might get interrupted]
