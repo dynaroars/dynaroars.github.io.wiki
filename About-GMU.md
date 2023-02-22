@@ -130,8 +130,12 @@
     - White House (30 mins)
 
 # Health & Life Quality
-- Fairfax, VA (home of GMU) [#2 healthiest college town](https://brokescholar.com/americas-healthiest-college-towns) in US (#1 is College Park, MD (UMD), #3 is Berkeley, CA (UC-Berkeley)
-- 
+- Healthiest College town
+   - Fairfax, VA (home of GMU) [#2 healthiest college town](https://brokescholar.com/americas-healthiest-college-towns) in US 
+   - #1 is College Park, MD (UMD), #3 is Berkeley, CA (UC-Berkeley
+- Public schools: 
+  - Most of the best public school systems in VA are in the Northern VA are according to Niche'22's Best School Districts in Virgnia
+  - E.g., Arlington (1), Fairfax (2), Loudon (3), Falls Church (4)
 
 # Other stuff
 ## Useful Links
