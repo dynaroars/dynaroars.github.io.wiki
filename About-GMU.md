@@ -158,10 +158,10 @@
 # Miscs stuff that do not fit anywhere 
    - VA is known as the **Mother of Presidents** 
      - 8 total: George Washington, Thomas Jefferson, James Madison, James Monroe, William Henry Harrison, John Tyler, Zachary Taylor, and Woodrow Wilson
-   - Naval Station Norfolk, Norfolk, VA is the *largest naval base in the world* 
+   - Naval Station Norfolk, Norfolk, VA is the **largest naval base in the world** 
      -  3,400 acres and including over 100 piers and wharves.
      -  Home to over 75 ships and submarines, and over 130 aircraft, and serves as the headquarters for the Atlantic Fleet of the U.S. Navy
-   - Home to Pentagon, world largest building in the world (over 6 million square feet of space)
+   - Home to the Pentagon, **largest building in the world** (over 6 million square feet of space)
    - In the event of nuclear war, we're close to ground zero (ouch).
    - GMU started life as a UVA satellite and grew its reputation by being a basketball underdog; some people can't seem to look past the fact (that's OK, being an underdog appears to helps us flourish, e.g., largest university in VA).
 
