@@ -131,13 +131,22 @@
   - Miscs
     - White House (30 mins)
 
-# Health & Life Quality 
+# Health & Life Quality & Travel
 - Healthiest College town
    - Fairfax, VA (home of GMU) [#2 healthiest college town](https://brokescholar.com/americas-healthiest-college-towns) in US 
    - #1 is College Park, MD (UMD), #3 is Berkeley, CA (UC-Berkeley)
 - Public schools: 
   - The top public school systems in VA are in the Northern VA, according to Niche'22's Best School Districts in Virginia
   - E.g., Arlington (1), Fairfax (2), Loudon (3), Falls Church (4)
+
+- Naturally Beautiful
+  - stunning natural display of autumn leaf colors (Oct - mid Nov):  [picture](https://dynaroars.github.io/files/autumn.jpeg) taken at GMU Fairfax
+  - Cherry Blossom (DC, Northern VA in the Spring around March)
+  - Shenandoah National Park and [many more](https://www.onlyinyourstate.com/dc/natural-attractions-washington-dc/)
+
+- Also, DC has highest concentration of museums **in the world**
+  - 70 museums in the city
+
 
 # Things to keep in mind
 > No place is perfect, here are some of the complaints you may hear about the area
