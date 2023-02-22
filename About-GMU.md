@@ -156,7 +156,7 @@
 - But all of these are nowhere compared to other big cities including the Bay Area, New York, Boston, Seattle
 
 
-# Interesting Facts about VA
+# Interesting Things about VA
    - VA is known as the **Mother of Presidents** 
      - 8 total: George Washington, Thomas Jefferson, James Madison, James Monroe, William Henry Harrison, John Tyler, Zachary Taylor, and Woodrow Wilson
      - also known as the "Birthplace of a Nation"
@@ -164,6 +164,8 @@
      -  3,400 acres and including over 100 piers and wharves.
      -  Home to over 75 ships and submarines, and over 130 aircraft, and serves as the headquarters for the Atlantic Fleet of the U.S. Navy
    - Home to the Pentagon, **largest building in the world** (over 6 million square feet of space)
+   - #5th in the US for the **wine industry**
+     - 300 wineries and an industry worth over $1.37 billion; known for production of Viognier, Cabernet Franc, and Petit Verdot.
    - Pocahontas, the famous Native American woman who played a key role in early English settlement in Virginia, was born in what is now modern-day Virginia.
    - Has the longest continuous roadway in the world:  
      - 469-mile-long Blue Ridge Parkway, which winds through Virginia and North Carolina, is the longest continuous roadway in the world that was designed specifically for scenic driving
