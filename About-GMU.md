@@ -70,7 +70,7 @@
     - Dulles IAD (30 mins)
     - Reagan DCA (30 mins)
     - Baltimore BWI (1 hr)
-  - Funding Agencies 
+  - Funding/Gov't Agencies 
     - NSF (Alexandria VA, 30 mins): local for NSF Panel meetings
     - DARPA (Arlington VA, 30 mins)
     - DoD Pentagon (Arlington VA, 30 mins)
@@ -81,6 +81,7 @@
     - National Security Agency (NSA) (Fort Meade MD 1 hr)
     - Dept. of Agriculture (USDA) (DC, 30 mins)
     - National Institute of Standards and Technology (NIST) (Gaithersburg MD, 40 mins)
+    - CIA (Langley VA, 20 mins ... but you likely can't go inside anyway)
 
   - Research Labs
     - NASA Goddard (Greenbelt MD, 1 hr)
@@ -96,7 +97,9 @@
       - [Amazon HQ](https://www.amazon.jobs/en/locations/arlington) (Arlington VA, 30 mins)
     - [Upcoming Boeing HQ](https://www.washingtonpost.com/dc-md-va/2022/05/14/boeing-headquarters-move-arlington-chicago/) (Arlington VA, 30 mins)
     - Capital One
+    - MITRE
     - Northrop Grumman
+    - Lockheed Martin
     - Micron
     - Raytheon Technologies
     - Booz Allen Hamilton
