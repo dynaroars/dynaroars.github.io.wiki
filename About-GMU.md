@@ -146,7 +146,7 @@
     - likely many of your neighbors will make more than you!
 - Housing
   - From Zillow'22, median home value in Fairfax is $646K (comparing to the national median of $310K)
-- Traffic:  DC area (which includes NOVA) consistently ranked among the most congest city in the US 
+- Traffic:  DC area (which includes NOVA) consistently ranked among the most congest cities in the US 
 
 
 # Other stuff
