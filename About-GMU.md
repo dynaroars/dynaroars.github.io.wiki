@@ -178,7 +178,7 @@
    - Pocahontas, the famous Native American woman who played a key role in early English settlement in Virginia, was born in what is now modern-day Virginia.
    - Has the longest continuous roadway in the world:  
      - 469-mile-long Blue Ridge Parkway, which winds through Virginia and North Carolina, is the longest continuous roadway in the world that was designed specifically for scenic driving
-   - Appomattox, VA is where General Robert Lee surrender to General Ulysses Grant, and effectively ending the American Civil War
+   - Appomattox, VA is where General Robert Lee surrendered to General Ulysses Grant, and effectively ending the American Civil War
    - In the event of nuclear war, we're close to ground zero (ouch).
    - GMU started life as a UVA satellite and grew its reputation by being a basketball underdog; some people can't seem to look past the fact (that's OK, being an underdog appears to helps us flourish, e.g., largest university in VA).
 
