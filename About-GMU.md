@@ -104,7 +104,6 @@
     - Raytheon Technologies
     - Booz Allen Hamilton
     - Accenture Federal Services
-    - SAIC
     - General Dynamics Information Technology
     - Science Applications International Corporation (SAIC)
     - Leidos
@@ -140,8 +139,8 @@
   - The top public school systems in VA are in the Northern VA, according to Niche'22's Best School Districts in Virginia
   - E.g., Arlington (1), Fairfax (2), Loudon (3), Falls Church (4)
 
-# Not so good stuff
-> here are some things that are not very favorable about the area 
+# Things to keep in mind
+> No place is perfect, here are some of the complaints you may hear from people about the area
 
 - Living cost of NOVA: 43.33% higher than the national average! 
   - Median household is ~105K (US Census'22)
