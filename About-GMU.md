@@ -138,7 +138,7 @@
   - E.g., Arlington (1), Fairfax (2), Loudon (3), Falls Church (4)
 
 # Not so good stuff
-> here are some thing that are not very favorable about the area 
+> here are some things that are not very favorable about the area 
 - Living cost: the cost of living in NOVA is 43.33% higher than the national average! 
   - Median household in NOVA is ~105K (US Census'22)
     - significantly higher than national median of ~69K
