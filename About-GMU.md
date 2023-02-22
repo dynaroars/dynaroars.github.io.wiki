@@ -154,7 +154,7 @@
 
 ## Others
    - In the event of nuclear war, we're close to ground zero (ouch).
-   - GMU started life as a UVA satellite and grew its reputation by being a basketball underdog; some people can't seem to look past the fact (that's OK, it seems being an underdog helps us flourish !).
+   - GMU started life as a UVA satellite and grew its reputation by being a basketball underdog; some people can't seem to look past the fact (that's OK, being an underdog appears to helps us flourish, e.g., largest university in VA).
 
 # Other stuff
 ## Useful Links
