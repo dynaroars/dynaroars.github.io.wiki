@@ -144,8 +144,8 @@
   - Cherry Blossom (DC, Northern VA in the Spring around March)
   - Shenandoah National Park and [many more](https://www.onlyinyourstate.com/dc/natural-attractions-washington-dc/)
 
-- Also, DC has highest concentration of museums **in the world**
-  - 70 museums in the city
+- Also, DC has **highest concentration of museums** in the world
+  - 70+ museums in the city
 
 
 # Things to keep in mind
