@@ -140,21 +140,21 @@
   - E.g., Arlington (1), Fairfax (2), Loudon (3), Falls Church (4)
 
 # Things to keep in mind
-> No place is perfect, here are some of the complaints you may hear from people about the area
+> No place is perfect, here are some of the complaints you may hear about the area
 
 - Living cost of NOVA: 43.33% higher than the national average! 
   - Median household is ~105K (US Census'22)
     - National median is ~69K
   - Fairfax's median household is $125K, making it ~55% higher than national average !!!
     - likely many of your neighbors will make more than you!
-  - But nowhere near as high Bay Area, New York, Boston, Seattle, etc
 
 - Housing
   - Median home value in Fairfax is $646K (comparing to the national median of $310K, Zillow'22)
-  - But nowhere near as high as the Bay Area, New York, Boston, Seattle, etc
 
 - Traffic:  DC area (which includes NOVA) consistently ranked among the most congest cities in the US
-  - But nowhere compared to other big cities such as LA, NY, San Francisco, Chicago
+
+- But all of these are nowhere compared to other big cities including the Bay Area, New York, Boston, Seattle
+
 
 # Interesting Facts about VA
    - VA is known as the **Mother of Presidents** 
