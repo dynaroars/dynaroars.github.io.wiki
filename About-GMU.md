@@ -129,13 +129,25 @@
   - Miscs
     - White House (30 mins)
 
-# Health & Life Quality
+# Health & Life Quality 
 - Healthiest College town
    - Fairfax, VA (home of GMU) [#2 healthiest college town](https://brokescholar.com/americas-healthiest-college-towns) in US 
    - #1 is College Park, MD (UMD), #3 is Berkeley, CA (UC-Berkeley
 - Public schools: 
   - Most of the best public school systems in VA are in the Northern VA are according to Niche'22's Best School Districts in Virgnia
   - E.g., Arlington (1), Fairfax (2), Loudon (3), Falls Church (4)
+
+# Not so good stuff
+> here are some thing that are not very favorable about the area 
+- Living cost: the cost of living in NOVA is 43.33% higher than the national average! 
+  - Median household in NOVA is ~105K (US Census'22)
+    - significantly higher than national median of ~69K
+  - Fairfax's median household is $125K, making it ~55% higher than national average !!!
+    - likely many of your neighbors will make more than you!
+- Housing
+  - From Zillow'22, median home value in Fairfax is $646K (comparing to the national median of $310K)
+- Traffic:  DC area (which includes NOVA) consistently ranked among the most congest city in the US 
+
 
 # Other stuff
 ## Useful Links
