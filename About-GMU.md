@@ -129,6 +129,10 @@
   - Miscs
     - White House (30 mins)
 
+# Health & Life Quality
+- Fairfax, VA (home of GMU) [#2 healthiest college town](https://brokescholar.com/americas-healthiest-college-towns) in US (#1 is College Park, MD (UMD), #3 is Berkeley, CA (UC-Berkeley)
+- 
+
 # Other stuff
 ## Useful Links
   - [GMU outstanding achievement awards](https://hr.gmu.edu/reward-and-recognition/formal-recognition/outstanding-achievement-awards/)
