@@ -157,13 +157,18 @@
 - Traffic:  DC area (which includes NOVA) consistently ranked among the most congest cities in the US
   - But nowhere compared to other big cities such as LA, NY, San Francisco, Chicago
 
-# Miscs stuff that do not fit anywhere 
+# Interesting Facts about VA
    - VA is known as the **Mother of Presidents** 
      - 8 total: George Washington, Thomas Jefferson, James Madison, James Monroe, William Henry Harrison, John Tyler, Zachary Taylor, and Woodrow Wilson
+     - also known as the "Birthplace of a Nation"
    - Naval Station Norfolk, Norfolk, VA is the **largest naval base in the world** 
      -  3,400 acres and including over 100 piers and wharves.
      -  Home to over 75 ships and submarines, and over 130 aircraft, and serves as the headquarters for the Atlantic Fleet of the U.S. Navy
    - Home to the Pentagon, **largest building in the world** (over 6 million square feet of space)
+   - Pocahontas, the famous Native American woman who played a key role in early English settlement in Virginia, was born in what is now modern-day Virginia.
+   - Has the longest continuous roadway in the world:  
+     - 469-mile-long Blue Ridge Parkway, which winds through Virginia and North Carolina, is the longest continuous roadway in the world that was designed specifically for scenic driving
+   - Appomattox, VA is where General Robert Lee surrender to General Ulysses Grant, and effectively ending the American Civil War
    - In the event of nuclear war, we're close to ground zero (ouch).
    - GMU started life as a UVA satellite and grew its reputation by being a basketball underdog; some people can't seem to look past the fact (that's OK, being an underdog appears to helps us flourish, e.g., largest university in VA).
 
