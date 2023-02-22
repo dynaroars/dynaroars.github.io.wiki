@@ -139,15 +139,22 @@
 
 # Not so good stuff
 > here are some things that are not very favorable about the area 
+
 - Living cost: the cost of living in NOVA is 43.33% higher than the national average! 
   - Median household in NOVA is ~105K (US Census'22)
     - significantly higher than national median of ~69K
   - Fairfax's median household is $125K, making it ~55% higher than national average !!!
     - likely many of your neighbors will make more than you!
+  - But nowhere near as high Bay Area, New York, Boston, Seattle, etc
 - Housing
   - From Zillow'22, median home value in Fairfax is $646K (comparing to the national median of $310K)
-- Traffic:  DC area (which includes NOVA) consistently ranked among the most congest cities in the US 
+  - But nowhere near as high as the Bay Area, New York, Boston, Seattle, etc
+- Traffic:  DC area (which includes NOVA) consistently ranked among the most congest cities in the US
+  - But of course no where compared to other big cities such as LA, NY, San Francisco, Chicago
 
+## Others
+   - In the event of nuclear war, we're close to ground zero (ouch).
+   - GMU started life as a UVA satellite and grew its reputation by being a basketball underdog; some people can't seem to look past the fact (that's OK, it seems being an underdog helps us flourishing !).
 
 # Other stuff
 ## Useful Links
