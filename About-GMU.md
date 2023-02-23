@@ -166,7 +166,7 @@
 
 
 # Interesting Things 
-   - GMU Fairfax is the first campus that adopts the [Starship Robots](https://starship.co/).  Even have our own [Starship Twitter](https://twitter.com/starshipgmu)
+   - GMU Fairfax is the first campus in the country that adopts the [Starship Robots](https://starship.co/) for deliveries. We even have our own [Starship Twitter](https://twitter.com/starshipgmu)
    - VA is known as the **Mother of Presidents** 
      - 8 total: George Washington, Thomas Jefferson, James Madison, James Monroe, William Henry Harrison, John Tyler, Zachary Taylor, and Woodrow Wilson
      - also known as the "Birthplace of a Nation"
