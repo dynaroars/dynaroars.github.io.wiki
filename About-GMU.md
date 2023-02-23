@@ -166,8 +166,11 @@
 
 
 # Interesting Things 
-   - GMU Fairfax is the first campus in the country that adopts the [Starship Robots](https://starship.co/) for deliveries (in 2019, now ~60 robots on the Fairfax campus)
-     - [GMU Starship Twitter](https://twitter.com/starshipgmu)
+   - GMU Fairfax is the first campus in the country that adopts the [Starship Robots](https://starship.co/) for deliveries (in 2019)
+     - ~60 robots
+     - completed 335,489+ orders
+       - 39,828 coffees delivered.
+       - most popular item is Steak ‘N Shake’s The Original Double ‘N Fries (ordered 13,637 times!)
    - VA is known as the **Mother of Presidents** 
      - 8 total: George Washington, Thomas Jefferson, James Madison, James Monroe, William Henry Harrison, John Tyler, Zachary Taylor, and Woodrow Wilson
      - also known as the "Birthplace of a Nation"
