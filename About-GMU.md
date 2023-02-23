@@ -154,7 +154,7 @@
 - Living cost of NOVA: 43.33% higher than the national average! 
   - Median household is ~105K (US Census'22)
     - National median is ~69K
-  - Fairfax's median household is $125K, making it ~55% higher than national average !!!
+  - Fairfax median household is $125K, making it ~55% higher than national average !!!
     - likely many of your neighbors will make more than you!
 
 - Housing
@@ -165,14 +165,15 @@
 - But all of these are nowhere compared to other big cities including the Bay Area, New York, Boston, Seattle
 
 
-# Interesting Things about VA
+# Interesting Things 
+   - GMU Fairfax is the first campus that adopts the [Starship Robots](https://starship.co/).  Even have our own [Starship Twitter](https://twitter.com/starshipgmu)
    - VA is known as the **Mother of Presidents** 
      - 8 total: George Washington, Thomas Jefferson, James Madison, James Monroe, William Henry Harrison, John Tyler, Zachary Taylor, and Woodrow Wilson
      - also known as the "Birthplace of a Nation"
    - Naval Station Norfolk, Norfolk, VA is the **largest naval base in the world** 
      -  3,400 acres and including over 100 piers and wharves.
      -  Home to over 75 ships and submarines, and over 130 aircraft, and serves as the headquarters for the Atlantic Fleet of the U.S. Navy
-   - Home to the Pentagon, **largest building in the world** (over 6 million square feet of space)
+   - Home to the Pentagon, **[largest office building in the world](https://en.wikipedia.org/wiki/List_of_largest_office_buildings)** (over 6 million square feet of space)
    - #5th in the US for the **wine industry**
      - 300 wineries and an industry worth over $1.37 billion; known for production of Viognier, Cabernet Franc, and Petit Verdot.
    - Pocahontas, the famous Native American woman who played a key role in early English settlement in Virginia, was born in what is now modern-day Virginia.
