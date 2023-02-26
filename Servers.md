@@ -9,10 +9,10 @@ sources list). You can download and install anything in your local/home director
 
 
 - *ALIENWARE* (LINUX-N02774)
-   - **lli-debu.me port 7022**
+   - **lli-debu.me, port 7022**
    - Alienware Aurora, 16 cores, 24 threads, 5.20GHz (12th Gen Intel(R) Core(TM) i9-12900KF), 64GB of RAM.
 - *DYNAROARS*
-   - **lli-debu.me port 5022**
+   - **lli-debu.me, port 5022**
    - Lenovo ThinkStation, 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX), 128GB of RAM, Nvidia RTX 3080 Ti.
 
 #  Getting an account
