@@ -19,8 +19,10 @@
     - 24 NSF CAREER and Young Investigator Awards
   - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
-  - Others
-    - 
+
+  - Location: Fairfax, VA
+    - Nguyen Engineering Building and Research Hall
+
 - *Students*
   - ~200 Ph.D.
   - ~1000 M.S.
