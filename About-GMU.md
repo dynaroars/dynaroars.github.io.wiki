@@ -13,11 +13,14 @@
 - *Faculty*: 78 total (36 tenured, 21 tenure-track, 21 term)
   - 38 *new* faculty (27 tenured/tenure-track, 11 term) during the *last 3 years* (i.e., during [the pandemic](https://cs.gmu.edu/blog/fall22-faculty-retreat/))
   - Research in a [wide range of areas](https://cs.gmu.edu/research/research-areas/)
-    - cybersecurity, cryptography, systems and networks, machine learning and data mining, artificial intelligence, robotics, mobile computing, natural language processing, theory, databases, bioinformatics, computer graphics, computer vision, HCI, and software engineering    
+    - cybersecurity, cryptography, systems and networks, machine learning and data mining, artificial intelligence, robotics, mobile computing, natural language processing, theory, databases, bioinformatics, computer graphics, computer vision, HCI, and software engineering 
+  - [Awards](https://cs.gmu.edu/about/faculty-awards/)
+    - 7 Fellows (ACM, IEEE, etc)
+    - 24 NSF CAREER and Young Investigator Awards
   - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
   - Others
-    - [GMU CS Faculty Awards](https://cs.gmu.edu/about/faculty-awards/)
+    - 
 - *Students*
   - ~200 Ph.D.
   - ~1000 M.S.
