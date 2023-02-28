@@ -4,7 +4,6 @@
 
 ![Nguyen Engr building](https://dynaroars.github.io/files/nguyen-engr.jpg)
 
-
 ## GMU Computer Science
 
 - *CS Rankings*: [36](https://www.csrankings.org) overall (highest in Virginia)
