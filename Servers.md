@@ -1,4 +1,4 @@
-Servers for our Dynaroars group
+Servers for Dynaroars' members
 
 # Servers
 Our group has _two_ servers. They will _always_ run
