@@ -52,7 +52,7 @@ Host DYNAROARS
      IdentityFile ~/.ssh/NAMEKEY
 ```
 
-Now you can type `ssh ALIENWARE` to log in. Note in this example we use `IdentifyFile` to specify a specific ssh public key.  This is useful if you have lots of public keys.
+Now you can type `ssh DYNAROARS` to log in. Note in this example we use `IdentifyFile` to specify a specific ssh public key.  This is useful if you have lots of public keys.
 
 # Miscs
 - You can use an IDE such as `VSCode` to do remote development on these
