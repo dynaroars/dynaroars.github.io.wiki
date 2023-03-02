@@ -11,7 +11,7 @@ sources list). You can download and install anything in your local/home director
 - *ALIENWARE* 👽 
    - **lli-debu.me, port 7022**
    - Alienware Aurora
-     - 16 cores, 24 threads, 5.20GHz (12th Gen Intel(R) Core(TM) i9-12900KF)
+     - 16 cores, 24 threads, 5.20GHz (Intel 12th Gen Core i9-12900KF)
      - 64GB of RAM.
    - This system is ideal for experiments that need very fast CPU but do not require special GPU usage or lots of core. 
 - *DYNAROARS* 🦖
