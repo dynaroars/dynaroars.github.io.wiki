@@ -5,7 +5,7 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
 
 ## Advisor Style & Expectations
 1. Does the professor have tenure yet? [engagement level, PhD might get interrupted]
-   > No, not yet. I am an Assistant Prof., but applying for tenure this semester in Spring'23.
+   > No, not yet. I am an Assistant Prof., but applying for tenure this Spring'23 semester.
 
 1. What is the professor’s formal training / background / PhD? [helps contextualize problems/approaches]
    > I did my Ph.D. in CS in the University of New Mexico-Albuquerque.  I started wanting to work on evolutionary computing, and then gradually changed to software engineering and programming languages.
