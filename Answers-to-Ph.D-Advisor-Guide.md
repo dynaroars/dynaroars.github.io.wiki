@@ -6,27 +6,29 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
 ## Advisor Style & Expectations
 1. Does the professor have tenure yet? [engagement level, PhD might get interrupted]
    > No, not yet. I am an Assistant Prof., but applying for tenure this Spring'23 semester.
+   > Note that when I moved to GMU in 2021, 2 of my Ph.D. students moved with me and the last one stayed at UNL and graduate the next semester. So no interruptions occured during the move.
 
 1. What is the professor’s formal training / background / PhD? [helps contextualize problems/approaches]
-   > I did my Ph.D. in CS in the University of New Mexico-Albuquerque.  I started wanting to work on evolutionary computing, and then gradually changed to software engineering and programming languages.
+   > I did my Ph.D. in CS in the University of New Mexico-Albuquerque.  I started wanting to work on evolutionary computing, and then gradually changed to software engineering and programming languages.  You can see my bio and CV on my [homepae](https://dynaroars.github.io/files/bio-nguyen.txt).
    
 1. What have previous lab members done after getting their PhD? [Gone to industry?/Post-doc?/Professor?]
    > So far I have only graduated one Ph.D. student: Guolong Zheng (2022) joined A10Networks.
    
 1. What is the lab structure? [how collaborative/disjointed are lab members' projects?]
    > Each Ph.D. student has projects that they lead (i.e., where they will be the first author). Lab members are encouraged to collaborate if there is a match. On average, you will likely work on one primary project (that you lead) and collaborate support 1-2 other projects. In the group meeting each week, you will also hear about the progress of other projects.
+   > As examples, Didier works on Complex analysis. KimHao on analyzing build systems.  Hai works on DNN verification.  Linhan works on DNN testing.  Hai and Linhan colloborate closely as their projects involve neural networks. 
 
 1. Does the advisor consider themselves a "hands-on" or "hands-off" advisor?
    > Usually I am more hands-on for junior students and help iron out many low-level details to the best extent possible. As students become more senior/mature, I would gradually transition to a hands-off advisor.
    > That's typical scenario. Though in many cases newly joined members are highly capable and indepent, in which cases I become a hands-off advisor.
 
 1. How does the advisor give feedback on papers/what is their feedback style?
-   > for the students' first papers, I would ask for drafts and revise the draft iteratively with the students. Typically this means I would rewrite most of the students' drafts for their first papers.  This helps the students see how papers are written.  Same thing with paper rebuttals, I will work with the students and revise the writing directly.
-   > As the students have more experiences, I will let go more and more and by the time the students can write the paper completely by themselves without much revision and editing me.  Typically this happens by the 4th paper or 5th paper.  When this happens, you know you're about to graduate!
+   > for the students' first papers, I would ask for drafts and revise the draft iteratively with the students (e.g., through Overleaf). In many cases I would rewrite most of the students' drafts for their first papers.  This helps the students see how papers are written.  Same thing with paper responses, I will work with the students and revise the writing directly.
+   > As the students have more experiences, I will let go more and more and by the time the students can write the paper completely by themselves without much revision and editing from me.  Typically this happens by the 4th paper or 5th paper.  When this happens, you know you're about to graduate!
 
 1. How often does the advisor meet with their students? [1:1 or all together? Daily guidance by PI or post-doc?]
    > we have weekly meeting where we read papers and talk about students' progress (typically 3-4 mins each students).  Students often talk to me about their projects for longer sessions whenever they need (and during paper deadlines, we often meet several times a day).
-   > **Inspired by Jia-Bin's approach**, this semester I will set aside evening discussion time slots (often 10:00 PM - 11:20 PM) where students can sign up if they want to have more in-depth discussions.
+   > **Inspired by Jia-Bin's approach**, many of my students work late and night and so do I (after kids gone to bed!). So lately I've been making myself available to work with my students at night whenever they need (often 10:00 PM - 11:30).
    
 1. Are there lab meetings? What are other meetings you will see your advisor in a group with other people?
    > *Group meetings*: Lab-wise matter discussions. Everyone talks about what they have been doing in the past week and what they will do next week.
