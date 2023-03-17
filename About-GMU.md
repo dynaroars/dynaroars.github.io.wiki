@@ -5,7 +5,7 @@
 ![Nguyen Engr building](https://dynaroars.github.io/files/nguyen-engr.jpg)
 
 ## GMU Computer Science
-- *CS Rankings*: [36](https://www.csrankings.org) overall (highest in Virginia)
+- *CS Rankings*: [34](https://www.csrankings.org) overall (highest in Virginia)
    - top [30](https://csrankings.org/#/fromyear/2017/toyear/2022/index?all&us) in the last 5 years from 2017-2022
    - 10 in SE,  22 in graphics, 23 in mobile computing, 26 in security, 26 in robotics, 31 in AI
    - [news](https://cs.gmu.edu/blog/csmason-now-ranked-36-in-influential-rankings-of-computer-science-departments/) about our growth
