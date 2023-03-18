@@ -13,10 +13,16 @@
   - DOD
 
 ## Industrial
-- Amazon
-- Microsoft
-- Google Fellowship (open *September 2023*):  https://research.google/outreach/phd-fellowship/
-- Nvidia Fellowship (deadline ??):  [[https://www.nvidia.com/en-us/research/graduate-fellowships/][https://www.nvidia.com/en-us/research/graduate-fellowships/]]
+
+| Award             | Deadline                 | Note                                             |
+| Amazon            |                          |                                                  |
+| Microsoft         |                          |                                                  |
+| Google Fellowship | (open *September 2023*): | https://research.google/outreach/phd-fellowship/ |
+|                   |                          |                                                  |
+- 
+- 
+- 
+- Nvidia Fellowship (deadline ??):  https://www.nvidia.com/en-us/research/graduate-fellowships/
 - Facebook Fellowship (deadline *September 2023*): [[https://research.facebook.com/fellowship/][https://research.facebook.com/fellowship/]]
 - Qualcomm Innovation Fellowship: [[https://www.qualcomm.com/research/university-relations/innovation-fellowship][https://www.qualcomm.com/research/university-relations/innovation-fellowship]]
 - Drapper Scholar: [[https://www.draper.com/careers/scholar-program][https://www.draper.com/careers/scholar-program]]
