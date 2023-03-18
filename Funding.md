@@ -3,11 +3,12 @@
 
 # Students
 - Awards
+
 | Award                                                                           | Date (Deadline or Avail On) | Note                                                       |
 |---------------------------------------------------------------------------------|-----------------------------|------------------------------------------------------------|
 | Computing Research Association (CRA) Outstanding Undergraduate Researcher Award | Nov 2023                    | https://cra.org/cra-awards/undergraduate-researcher-award/ |
 | Computing Research Association (CRA) Graduate Research Fellowship               | Feb 2024                    | https://cra.org/cra-wp/cra-graduate-fellowship/            |
-
+|                                                                                 |                             |                                                            |
 
 ## Government
 > typically require US permanent residency or citizenship
