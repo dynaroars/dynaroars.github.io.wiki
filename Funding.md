@@ -15,6 +15,7 @@
 ## Industrial
 
 | Award             | Deadline                 | Note                                             |
+|-------------------|--------------------------|--------------------------------------------------|
 | Amazon            |                          |                                                  |
 | Microsoft         |                          |                                                  |
 | Google Fellowship | (open *September 2023*): | https://research.google/outreach/phd-fellowship/ |
