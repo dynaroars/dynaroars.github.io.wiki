@@ -1,18 +1,18 @@
 > Scholarships/Fellowships/Awards/Funding Opportunities for Students and Faculty
 
-*** Students
+# Students
 - CRA
   - CRA Undergrad Award
   - CRA Grad Award
 
-*** Government
+## Government
 > typically require US permanent residency or citizenship
   - NSDEG
   - NSF
   - DOE
   - DOD
 
-*** Industrial
+## Industrial
 - Amazon
 - Microsoft
 - Google Fellowship (open *September 2023*):  https://research.google/outreach/phd-fellowship/
@@ -22,11 +22,9 @@
 - Drapper Scholar: [[https://www.draper.com/careers/scholar-program][https://www.draper.com/careers/scholar-program]]
 - IBM
 
+## ACM Dissertation Award
 
-
-- ACM Dissertation Award
-
-* Faculty
+# Faculty
 - IBM
 - Sony (deadline September)
 - Facebook: [[https://research.facebook.com/research-awards/][https://research.facebook.com/research-awards/]]
