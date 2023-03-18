@@ -7,23 +7,27 @@
 
 ## Government
 > typically require US permanent residency or citizenship
-  - NSDEG
-  - NSF
-  - DOE
-  - DOD
+| Award | Date (Deadline or Avail On) | Note |
+|-------|-----------------------------|------|
+| NSF   |                             |      |
+| NSDEG |                             |      |
+| DOE   |                             |      |
+| DOD   |                             |      |
+| SMART |                             |      |
 
+  
 ## Industrial
 
-| Award                          | Date (Deadline or Avail On) | Note                                                                                             |
-|--------------------------------|-----------------------------|--------------------------------------------------------------------------------------------------|
-| Amazon                         |                             |                                                                                                  |
-| Microsoft                      |                             |                                                                                                  |
-| Google Fellowship              | Sep.                        | https://research.google/outreach/phd-fellowship/                                                 |
-| Nvidia Fellowship              |                             | https://www.nvidia.com/en-us/research/graduate-fellowships/                                      |
-| Facebook Fellowship            | Sep.                        | https://research.facebook.com/fellowship/                                                        |
-| Qualcomm Innovation Fellowship |                             | https://www.qualcomm.com/research/university-relations/innovation-fellowship                     |
-| Drapper Scholar                |                             | https://www.draper.com/careers/scholar-program][https://www.draper.com/careers/scholar-program]] |
-| IBM                            |                             |                                                                                                  |
+| Award                          | Date (Deadline or Avail On) | Note                                                                         |
+|--------------------------------|-----------------------------|------------------------------------------------------------------------------|
+| Amazon                         |                             |                                                                              |
+| Microsoft                      |                             |                                                                              |
+| Google Fellowship              | Sep.                        | https://research.google/outreach/phd-fellowship/                             |
+| Nvidia Fellowship              |                             | https://www.nvidia.com/en-us/research/graduate-fellowships/                  |
+| Facebook Fellowship            | Sep.                        | https://research.facebook.com/fellowship/                                    |
+| Qualcomm Innovation Fellowship |                             | https://www.qualcomm.com/research/university-relations/innovation-fellowship |
+| Drapper Scholar                |                             | https://www.draper.com/careers/scholar-program                               |
+| IBM                            |                             |                                                                              |
 
 ## ACM Dissertation Award
 
