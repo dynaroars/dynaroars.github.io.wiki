@@ -1,6 +1,6 @@
 # GMU Computer Science Stats
 
-> Disclaimer: The views expressed in this website are those of the author and do not necessarily reflect the official views or opinions of GMU or GMU CS.
+> Disclaimer: [ThanhVu Nguyen](https://nguyenthanhvuh.github.io) created this website with contributions from CS faculty members. The author's views expressed on this website are personal and do not necessarily represent the official views or opinions of GMU or GMU CS."
 
 ![Nguyen Engr building](https://dynaroars.github.io/files/nguyen-engr.jpg)
 
