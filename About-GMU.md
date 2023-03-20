@@ -179,7 +179,7 @@
    - Naval Station Norfolk, Norfolk, VA is the **largest naval base in the world** 
      -  3,400 acres and including over 100 piers and wharves.
      -  Home to over 75 ships and submarines, and over 130 aircraft, and serves as the headquarters for the Atlantic Fleet of the U.S. Navy
-   - Home to the Pentagon, **[largest office building in the world](https://en.wikipedia.org/wiki/List_of_largest_office_buildings)** (over 6 million square feet of space)
+   - Home to the Pentagon, the **[largest office building in the world](https://en.wikipedia.org/wiki/List_of_largest_office_buildings)** (over 6 million square feet of space)
    - #5th in the US for the **wine industry**
      - 300 wineries and an industry worth over $1.37 billion; known for production of Viognier, Cabernet Franc, and Petit Verdot.
    - Pocahontas, the famous Native American woman who played a key role in early English settlement in Virginia, was born in what is now modern-day Virginia.
