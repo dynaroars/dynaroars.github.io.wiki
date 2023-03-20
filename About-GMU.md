@@ -164,7 +164,7 @@
 
 - Traffic:  DC area (which includes NOVA) consistently ranked among the most congest cities in the US
 
-- But all of these are nowhere compared to other big cities including the Bay Area, New York, Boston, Seattle
+- **But all of these are nowhere compared to other big cities including the Bay Area, New York, Boston, Seattle**
 
 
 # Interesting Things 
