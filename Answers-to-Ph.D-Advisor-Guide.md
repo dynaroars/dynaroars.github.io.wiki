@@ -39,10 +39,10 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
    > Before reading the paper, we talk about our progress, e.g., each person talks about their work for about 2-4 mins. This is inspired by the [SCRUM](https://mwhicks1.github.io/papers/score.pdf) method used in the PLUM Lab at UMD.
 
 1. How many students are in the group? [Number of undergrad/masters/phd/post doc]
-   > Check out the [Dynaroars People section](https://dynaroars.github.io/#people). We are expanding and recruiting highly motivated students at all levels (PhD/MS/undergrad)! We have yet to have a postdoc (yet), but I would be interested in hosting one if there is a good match.
+    > Check out the [Dynaroars People section](https://dynaroars.github.io/#people). We are expanding and recruiting highly motivated students at all levels (PhD/MS/undergrad)! We have yet to have a postdoc, but I would be interested in hosting one if there is a good match.
 
 1. What progress does the advisor generally expect from a student in the course of a semester? [Submission/Publication pace]
-   > I expect the student complete and submit a paper to one of the top conferences each year. It does not have to be accepted because the reviewing could be noisy, but it is curicial to complete a paper and submit it.
+   > I expect the student complete and **submit** a paper to one of the top conferences each year. It does not have to be accepted because the reviewing could be noisy, but it is curicial to complete a paper and submit it.
 
 1. What other expectations does the advisor have for their students: time/vacation/paper/project/experiment wise etc.
    > I want you to *have FUN* with your research. 
@@ -84,24 +84,25 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
 
 
 ## Funding / Obligations
+
 1. Where does their funding primarily come from? [If military / industry-focused funding bothers you, figure this out]
-   > Most of my funding sources are from NSF and some are from the industry (e.g., Facebook).  All of my funded projects are on basic/fundamental scientific research.
+   > Most of my funding sources are from NSF and some are from the industry (e.g., unrestricted gifts from Amazon and Facebook).  All of my funded projects are on basic/fundamental scientific research.
      
 1. What are their constraints from their funding source? [Some restrict research topic and change final deliverables. Some add work — writing progress reports, traveling, preparing presentations for the funding source or engineering overhead for integration]
-   > I may need your assistance on progress reports and presentations if you are funded through specific grants.  But in general no constraints to your work.
+   > Since my funding source are mainly from NSF or unrestricted from industry, in general our work has no constraints. Ocasstionally, I may need your assistance on progress reports and presentations if you are funded through specific grants.
 
 1. If your advisor made you work on a project in their area that you are least interested in (e.g. for a grant) would you still be
 excited doing that work? [Useful for choosing between advisors]
    > It is extremely unlikely that you have to work on something you're not interested in.
 
 1. If you run out of your primary funding for a student how do you expect the student to handle that" [advisor’s responsibility / you’ll have to write a grant with me / dept will cover the student / you have to find their own funding]
-   > One main responsibility of a professor is finding funding to support their students. However, as a fallback, the department can also cover the student with TAship.  CS@GMU is *very good* at providing Ph.D. students TA-ships.  
+   > One main responsibility of a professor is finding funding to support their students, and I have been quite luckly to have sufficient funding to support all of my students (including summer).   However, as a fallback, the department can also cover the student with TA-ship.  CS@GMU is *very good* at providing Ph.D. students TA-ships.  
 
 1. What does the quals process look like?
    > The department has a [very specific guideline](https://cs.gmu.edu/current-students/doctoral-students/comprehensive-exam-new/) that students need to follow for the comprehensive exam. In short, it's quite straightforward and the student needs to write a paper describing the research area and problem they want to work on and present that paper.
      
 1. Is there a TA requirement? / How often would I be expected to TA?
-   > I am not aware if there is a TA requirement from the university or the department. Nevertheless, I strongly recommend doing a TA in your first or second year, before you start focusing on research. Teaching is a great way to learn the fundamentals.  More practically, in some cases not having to support your GRA during the Spring/Fall semesters would allow me to support you during the Summers.
+   > There is no TA requirement from the university or the department. Nevertheless, I strongly recommend doing a TA in your first or second year, before you start focusing on research. Teaching is a great way to learn the fundamentals.  More practically, in some cases not having to support your GRA during the Spring/Fall semesters would allow me to support you more during the Summers.
 
 ## Student-Advisor Fit / Placement
 
@@ -138,13 +139,13 @@ excited doing that work? [Useful for choosing between advisors]
     
 ## Lab Culture
 1. How often do grad students get to attend conferences? [Pace + What constraints]
-   > I support /all/ students in my lab to attend conferences. 
+   > I support **all** students in my lab to attend conferences. 
    
 1. Do students mostly work with senior students or directly with professor?
    >  Mostly they work directly with me, but are also encouraged to work with senior students with similar interests.
      
 1. How many conferences are students expected to target a year? [remember pubs $\neq$ submissions]
-  - One first author paper *submission* for a *major* conference each year (e.g., ICSE, FSE, ASE, ISSTA, PLDI, OOPSLA).
+  > One first author paper *submission* for a *major* conference each year (e.g., ICSE, FSE, ASE, ISSTA, PLDI, OOPSLA).
    
 1. How often do students take time off? Are there lab / department outings/events?
    > Time off: Whenever you feel like you need it (seriously!).
@@ -155,7 +156,7 @@ excited doing that work? [Useful for choosing between advisors]
    > There are some snacks in the lab (shared with other SWE students).
      
 1. Is the professor in an 80/20 with a company? Are student’s research projects tied to industry funding?
-   > No, but I actively collaborate with researchers from the industry. Some students’ projects are to solve industrial problems (and they get to do internships at cool companies)
+   > No, but I actively collaborate with researchers from the industry (e.g., Facebook) and have industrial grants/awards (e.g., Amazon).  Some students’ projects are to solve industrial problems (and they get to do internships at cool companies)
    
 1. Will it be acceptable/encouraged to intern at a company during the summer? [Does this change with seniority?]
    > Definitely, in fact I highly encourage you to do that.  E.g., KimHao works at Facebook (twice) during the summer.
@@ -164,7 +165,7 @@ excited doing that work? [Useful for choosing between advisors]
    > Sort of. Due to office space limitations, my students are sharing space with other students of other Software Engineering faculty.  There are advantages of that as you get to interact with more people outside our lab.  In short, I am quite flexible on where the students work (when I was a grad student, I prefer using public libraries).
      
 1. Do students often work late? [Often / only before conference deadlines.]
-   > Mostly before the conference deadline, but some students like to work late. I also stay up quite late to chat with students if they need.
+   > Mostly before the conference deadline, but many students like to work late. I also stay up quite late to chat with students if they need.
 
 1. How often are students expected to be contactable by their advisor. [Email, slack, hangouts. Online around the cl
    > Unless I know you're completely off (e.g., vacation) or you're busy with finals or other obligations, I expect that you will be contactable in a day via Slack or email.
