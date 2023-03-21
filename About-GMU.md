@@ -83,7 +83,7 @@
     - National Security Agency (NSA) (Fort Meade MD 1 hr)
     - Dept. of Agriculture (USDA) (DC, 30 mins)
     - National Institute of Standards and Technology (NIST) (Gaithersburg MD, 40 mins)
-    - CIA (Langley VA, 20 mins ... but you likely can't go inside anyway)
+    - CIA (Langley VA, 20 mins)
 
   - Research Labs
     - NASA Goddard (Greenbelt MD, 1 hr)
