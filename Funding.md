@@ -4,6 +4,10 @@
 # Students
 - Awards
 
+https://www.bloomberg.com/company/values/tech-at-bloomberg/data-science/academic-engagement-programs/data-science-ph-d-fellowship/?fbclid=IwAR1DFIOPPpSwe4ZPPMnYuMYP07WKrpbnYfuG-o3EEO_9RkFODFT4qN-Gd8I
+
+
+
 | Award                                                                           | Date (Deadline or Avail On) | Note                                                       |
 |---------------------------------------------------------------------------------|-----------------------------|------------------------------------------------------------|
 | Computing Research Association (CRA) Outstanding Undergraduate Researcher Award | Nov                         | https://cra.org/cra-awards/undergraduate-researcher-award/ |
