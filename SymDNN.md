@@ -1,4 +1,4 @@
-> A simple excercise for creating and checking Deep Neural Networks. First, we manually create standard feedforward neural networks using popular framework such as Tensorflow and Torch.  Then, we will check and verify them.
+> A simple excercise for creating and checking Deep Neural Networks. First, we manually create standard feedforward neural networks using popular framework such as Tensorflow and Torch.  Then, we will check and verify them using an SMT solver.
 
    
 ## Encoding
