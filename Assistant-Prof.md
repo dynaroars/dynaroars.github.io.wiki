@@ -12,8 +12,12 @@
 ## Advise
 
 - **Volunteer to serve in NSF Panels**
+  - Contact program managers in your area and ask to volunteer to serve on their NSF Panels. In general NSF PMs are very nice and they'd love to support junior faculty.
+  
 - **Done with draft early to get feedback**
+
 - **Have preliminary results**
+
 - **Have supporting letters**
 
 
