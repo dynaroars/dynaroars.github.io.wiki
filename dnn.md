@@ -5,9 +5,8 @@
 
 
 Consider the following DNN with 2 inputs, 2 hidden layers, and 2 outputs.
+![a DNN example](https://nguyenthanhvuh.github.io/files/dnn1.png)
 
-#+attr_html: :width 800px
-[[../files/dnn1.png]]
 
 
 In addition, for this DNN, the outputs of the neurons in the hidden layers (prefixed
@@ -69,12 +68,10 @@ only applies to hidden neurons, but not outputs).
 - Using Torch
 
 ** Another example
-
-#+attr_html: :width 800px
-[[../files/dnn2.png]]   
+![Another DNN](https://nguyenthanhvuh.github.io/files/dnn2.png)
 
 
-   #+begin_src python
+     ```
      model = Sequential()
 
      # n00, n01
@@ -117,7 +114,7 @@ only applies to hidden neurons, but not outputs).
                 dtype=dtype
                 )
      model.add(d3)
-   #+end_src
+     ```
 
 
 
@@ -126,7 +123,7 @@ After performing symbolic execution on =dnn=, we obtain
 =symbolic states=, represented by a logical formula relating inputs and
 outputs.
 
-#+begin_src python
+```
   # my_symbolic_execution is something you implement,
   # it returns a single (but large) formula representing the symbolic states.
   symbolic_states = my_symbolic_execution(dnn)
@@ -143,14 +140,14 @@ outputs.
   #     If(-1/2*n0_0 + 1/10*n0_1 <= 0, 0, -1/2*n0_0 + 1/10*n0_1),
   #     o0 == n1_0 + -1*n1_1,
   #     o1 == -1*n1_0 + n1_1)
-#+end_src
+```
 
 We can use a constraint solver such as Z3 to query various things about
 this DNN from the obtained symbolic states:
 
 1. Generating random inputs and obtain outputs
 
-   #+begin_src python
+   ```
      z3.solve(symbolic_states)
      [n0_1 = 15/2,
       o1 = 1/2,
@@ -160,11 +157,11 @@ this DNN from the obtained symbolic states:
       n1_0 = 0,
       i0 = 4,
       n0_0 = 1/2]
-   #+end_src
+    ```
 
-2. Simultating a concrete execution
+2. Simulating a concrete execution
 
-   #+begin_src python
+   ```
       i0, i1, n0_0, n0_1, o0, o1 = z3.Reals("i0 i1 n0_0 n0_1 o0 o1")
 
       # finding outputs when inputs are fixed [i0 == 1, i1 == -1]
@@ -178,11 +175,11 @@ this DNN from the obtained symbolic states:
       n1_0 = 1,
       i0 = 1,
       n0_0 = 2]
-   #+end_src
+   ```
 
 3. Checking assertions
 
-   #+begin_src python
+   ```
       print("Prove that if (n0_0 > 0.0 and n0_1 <= 0.0) then o0 > o1")
       g = z3.Implies(z3.And([n0_0 > 0.0, n0_1 <= 0.0]), o0 > o1)
       print(g)  # Implies(And(i0 - i1 > 0, i0 + i1 <= 0), o0 > o1)
@@ -207,5 +204,5 @@ this DNN from the obtained symbolic states:
       # i0 = 4,
       # n1_1 = 1/2,
       # n0_0 = 1/2]
-   #+end_src
+   ```
 
