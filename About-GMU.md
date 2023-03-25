@@ -1,13 +1,13 @@
 # GMU Computer Science Stats
 
-> Disclaimer: The views expressed in this website are those of the author and do not necessarily reflect the official views or opinions of GMU or GMU CS.
+> Disclaimer: [ThanhVu Nguyen](https://nguyenthanhvuh.github.io) created this website with contributions from GMU CS faculty members. The author's views expressed on this website are personal and do not necessarily represent the official views or opinions of GMU or GMU CS."
 
 ![Nguyen Engr building](https://dynaroars.github.io/files/nguyen-engr.jpg)
 
 ## GMU Computer Science
 - *CS Rankings*: [34](https://www.csrankings.org) overall (highest in Virginia)
    - top [30](https://csrankings.org/#/fromyear/2019/toyear/2023/index?all&us) in the last 5 years
-   - 10 in SE,  22 in graphics, 23 in mobile computing, 26 in security, 26 in robotics, 31 in AI
+   - 10 in SE,  20 in graphics, 21 in mobile computing, 25 in security, 26 in robotics, 29 in AI
    - [news](https://cs.gmu.edu/blog/csmason-now-ranked-36-in-influential-rankings-of-computer-science-departments/) about our growth
 - *Faculty*: 78 total (36 tenured, 21 tenure-track, 21 term)
   - 38 *new* faculty (27 tenured/tenure-track, 11 term) during the *last 3 years* (i.e., during [the pandemic](https://cs.gmu.edu/blog/fall22-faculty-retreat/))
@@ -33,7 +33,7 @@
 - Others
   - largest dept in the [College of Engineering and Computing](https://cec.gmu.edu)
 
-### GMU in general
+## GMU in general
   - [R1 ](https://en.wikipedia.org/wiki/List_of_research_universities_in_the_United_States): Doctoral Universities – Very high research activity 
     - $214M research spending in [2021](https://www.gmu.edu/news/2023-02/mason-research-shows-its-strength-nsf-report) (federal funding in Computer and Information Sciences #19 among all universities and #11 among public universities)
 
@@ -83,7 +83,7 @@
     - National Security Agency (NSA) (Fort Meade MD 1 hr)
     - Dept. of Agriculture (USDA) (DC, 30 mins)
     - National Institute of Standards and Technology (NIST) (Gaithersburg MD, 40 mins)
-    - CIA (Langley VA, 20 mins ... but you likely can't go inside anyway)
+    - CIA (Langley VA, 20 mins)
 
   - Research Labs
     - NASA Goddard (Greenbelt MD, 1 hr)
@@ -164,7 +164,7 @@
 
 - Traffic:  DC area (which includes NOVA) consistently ranked among the most congest cities in the US
 
-- But all of these are nowhere compared to other big cities including the Bay Area, New York, Boston, Seattle
+- **But all of these are nowhere compared to other big cities including the Bay Area, New York, Boston, Seattle**
 
 
 # Interesting Things 
@@ -179,7 +179,7 @@
    - Naval Station Norfolk, Norfolk, VA is the **largest naval base in the world** 
      -  3,400 acres and including over 100 piers and wharves.
      -  Home to over 75 ships and submarines, and over 130 aircraft, and serves as the headquarters for the Atlantic Fleet of the U.S. Navy
-   - Home to the Pentagon, **[largest office building in the world](https://en.wikipedia.org/wiki/List_of_largest_office_buildings)** (over 6 million square feet of space)
+   - Home to the Pentagon, the **[largest office building in the world](https://en.wikipedia.org/wiki/List_of_largest_office_buildings)** (over 6 million square feet of space)
    - #5th in the US for the **wine industry**
      - 300 wineries and an industry worth over $1.37 billion; known for production of Viognier, Cabernet Franc, and Petit Verdot.
    - Pocahontas, the famous Native American woman who played a key role in early English settlement in Virginia, was born in what is now modern-day Virginia.
