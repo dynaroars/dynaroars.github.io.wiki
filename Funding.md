@@ -4,12 +4,6 @@
 # Students
 - Awards
 
-https://www.bloomberg.com/company/values/tech-at-bloomberg/data-science/academic-engagement-programs/data-science-ph-d-fellowship/?fbclid=IwAR1DFIOPPpSwe4ZPPMnYuMYP07WKrpbnYfuG-o3EEO_9RkFODFT4qN-Gd8I
-
-https://research.adobe.com/fellowship/
-
-
-https://research.snap.com/fellowships.html
 
 | Award                                                                           | Date (Deadline or Avail On) | Note                                                       |
 |---------------------------------------------------------------------------------|-----------------------------|------------------------------------------------------------|
@@ -18,7 +12,7 @@ https://research.snap.com/fellowships.html
 |                                                                                 |                             |                                                            |
 
 ## Government
-> typically require US permanent residency or citizenship
+> likely require US permanent residency or citizenship
 
 | Award                                                                     | Date (Deadline or Avail On) | Note                                                                                   |
 |---------------------------------------------------------------------------|-----------------------------|----------------------------------------------------------------------------------------|
@@ -34,32 +28,34 @@ https://research.snap.com/fellowships.html
 
 ## Industrial
 
-| Award                                           | Date (Deadline or Avail On) | Note                                                                                                                              |
-|-------------------------------------------------|-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| Adobe Research Fellowship                       | Sep                         | https://research.adobe.com/fellowship/                                                                                            |
-| Adobe Research Women-in-Technology Scholarship  | Oct                         | https://research.adobe.com/scholarship/                                                                                           |
-| Amazon Research Awards                          | Sep                         | https://ara.amazon-ml.com/                                                                                                        |
-| Amazon PhD Fellowship Program                   | Sep                         | https://www.aboutamazon.com/research-awards/fellowships                                                                           |
-| AT&T Labs Fellowship Program                    | Nov                         | https://www.research.att.com/programs/fellowships                                                                                 |
-| Bosch Research and Technology Center Internship |                             | https://www.bosch.com/careers/students/internships/                                                                               |
-| Cisco Research Center Innovation Challenge      | Dec                         | https://www.cisco.com/c/en/us/about/innovation/innovation-centers/global-innovation-challenge.html                                |
-| Drapper Scholar                                 |                             | https://www.draper.com/careers/scholar-program                                                                                    |
-| Ericsson PhD Research Internship                |                             | https://www.ericsson.com/en/careers/student-young-professional/phd-research-internship                                            |
-| Facebook Fellowship                             | Sep                         | https://research.facebook.com/fellowship/                                                                                         |
-| IBM                                             | Oct                         | https://www.research.ibm.com/university/awards/phdfellowship.shtml                                                                |
-| Intel                                           | Nov                         | https://www.intel.com/content/www/us/en/research/graduate-fellowship-program.html                                                 |
-| Huawei Research Fellowship                      |                             | https://www.huawei.com/en/industry-insights/industry/huawei-research-fellowship-program                                           |
-| GE Global Research Internship Program           |                             | https://www.ge.com/research/careers/graduate-programs/internship-program                                                          |
-| Google Fellowship                               | Sep                         | https://research.google/outreach/phd-fellowship/                                                                                  |
-| Microsoft                                       | Sep                         | https://www.microsoft.com/en-us/research/academic-program/phd-fellowship/                                                         |
-| NVIDIA Graduate Fellowship Program              | Sep                         | https://www.nvidia.com/en-us/research/graduate-fellowships/                                                                       |
-| NVIDIA AI Graduate Fellowship                   | Sep                         | https://www.nvidia.com/en-us/research/graduate-fellowships/ai/                                                                    |
-| Qualcomm Innovation Fellowship                  |                             | https://www.qualcomm.com/research/university-relations/innovation-fellowship                                                      |
-| Siemens Research Internship                     |                             | https://www.siemens.com/global/en/home/company/jobs/search-career-opportunities/student-recent-graduates/research-internship.html |
-| Samsung Global Research Outreach Program        |                             | https://research.samsung.com/global-outreach                                                                                      |
-| Symantec Research Labs Graduate Fellowship      | Jan                         | https://www.symantec.com/research/graduate-fellowship-program                                                                     |
-| Xerox Technical Minority Scholarship Program    | Sep                         | https://www.xerox.com/en-us/jobs/minority-scholarships                                                                            |
-| VMware Academic Program                         |                             | https://www.vmware.com/education-services/academic-programs.html                                                                  |
+| Award                                           | Date (Deadline or Avail On) | Note                                                                                                                                                                                                    |
+|-------------------------------------------------|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Adobe Research Fellowship                       | Sep                         | https://research.adobe.com/fellowship/                                                                                                                                                                  |
+| Adobe Research Women-in-Technology Scholarship  | Oct                         | https://research.adobe.com/scholarship/                                                                                                                                                                 |
+| Amazon Research Awards                          | Sep                         | https://ara.amazon-ml.com/                                                                                                                                                                              |
+| Amazon PhD Fellowship Program                   | Sep                         | https://www.aboutamazon.com/research-awards/fellowships                                                                                                                                                 |
+| AT&T Labs Fellowship Program                    | Nov                         | https://www.research.att.com/programs/fellowships                                                                                                                                                       |
+| Bosch Research and Technology Center Internship |                             | https://www.bosch.com/careers/students/internships/                                                                                                                                                     |
+| Bloomberg Data Science Ph.D. Fellowship         |                             | https://www.bloomberg.com/company/values/tech-at-bloomberg/data-science/academic-engagement-programs/data-science-ph-d-fellowship/?fbclid=IwAR1DFIOPPpSwe4ZPPMnYuMYP07WKrpbnYfuG-o3EEO_9RkFODFT4qN-Gd8I |
+| Cisco Research Center Innovation Challenge      | Dec                         | https://www.cisco.com/c/en/us/about/innovation/innovation-centers/global-innovation-challenge.html                                                                                                      |
+| Drapper Scholar                                 |                             | https://www.draper.com/careers/scholar-program                                                                                                                                                          |
+| Ericsson PhD Research Internship                |                             | https://www.ericsson.com/en/careers/student-young-professional/phd-research-internship                                                                                                                  |
+| Facebook Fellowship                             | Sep                         | https://research.facebook.com/fellowship/                                                                                                                                                               |
+| IBM                                             | Oct                         | https://www.research.ibm.com/university/awards/phdfellowship.shtml                                                                                                                                      |
+| Intel                                           | Nov                         | https://www.intel.com/content/www/us/en/research/graduate-fellowship-program.html                                                                                                                       |
+| Huawei Research Fellowship                      |                             | https://www.huawei.com/en/industry-insights/industry/huawei-research-fellowship-program                                                                                                                 |
+| GE Global Research Internship Program           |                             | https://www.ge.com/research/careers/graduate-programs/internship-program                                                                                                                                |
+| Google Fellowship                               | Sep                         | https://research.google/outreach/phd-fellowship/                                                                                                                                                        |
+| Microsoft                                       | Sep                         | https://www.microsoft.com/en-us/research/academic-program/phd-fellowship/                                                                                                                               |
+| NVIDIA Graduate Fellowship Program              | Sep                         | https://www.nvidia.com/en-us/research/graduate-fellowships/                                                                                                                                             |
+| NVIDIA AI Graduate Fellowship                   | Sep                         | https://www.nvidia.com/en-us/research/graduate-fellowships/ai/                                                                                                                                          |
+| Qualcomm Innovation Fellowship                  |                             | https://www.qualcomm.com/research/university-relations/innovation-fellowship                                                                                                                            |
+| Siemens Research Internship                     |                             | https://www.siemens.com/global/en/home/company/jobs/search-career-opportunities/student-recent-graduates/research-internship.html                                                                       |
+| Samsung Global Research Outreach Program        |                             | https://research.samsung.com/global-outreach                                                                                                                                                            |
+| Snap Research Fellowship                        |                             | https://research.snap.com/fellowships.html                                                                                                                                                              |
+| Symantec Research Labs Graduate Fellowship      | Jan                         | https://www.symantec.com/research/graduate-fellowship-program                                                                                                                                           |
+| Xerox Technical Minority Scholarship Program    | Sep                         | https://www.xerox.com/en-us/jobs/minority-scholarships                                                                                                                                                  |
+| VMware Academic Program                         |                             | https://www.vmware.com/education-services/academic-programs.html                                                                                                                                        |
 
 ## ACM Dissertation Award
 
