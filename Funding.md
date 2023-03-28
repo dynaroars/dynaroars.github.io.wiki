@@ -8,6 +8,9 @@ https://www.bloomberg.com/company/values/tech-at-bloomberg/data-science/academic
 
 https://research.adobe.com/fellowship/
 
+
+https://research.snap.com/fellowships.html
+
 | Award                                                                           | Date (Deadline or Avail On) | Note                                                       |
 |---------------------------------------------------------------------------------|-----------------------------|------------------------------------------------------------|
 | Computing Research Association (CRA) Outstanding Undergraduate Researcher Award | Nov                         | https://cra.org/cra-awards/undergraduate-researcher-award/ |
