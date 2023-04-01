@@ -196,7 +196,8 @@
   - [2022 recruit from Xiaokuan](https://mainarke.github.io/ad/Fall22English.html)
 
 
-## Example Budget for a CS Ph.D. student (2023)
+## Example Budget
+> Example budget of a Ph.D. student in CS.  Using stipend and tution rate in 2023. Conference Registration and Travel are estimates.
 
 | Budget                                    | Cost $ |                                                                                    |
 |-------------------------------------------|--------|------------------------------------------------------------------------------------|
