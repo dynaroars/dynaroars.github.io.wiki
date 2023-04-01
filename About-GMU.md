@@ -21,7 +21,6 @@
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
 
 
-
 - *Students*
   - ~200 Ph.D.
   - ~1000 M.S.
@@ -195,6 +194,47 @@
   - [GMU Stats and Figures](https://oiep.gmu.edu/resources/fast-facts/mason-facts-and-figures-2021-2022/)
   - [GMU CS Fast Facts](https://cs.gmu.edu/about/fast-facts/)
   - [2022 recruit from Xiaokuan](https://mainarke.github.io/ad/Fall22English.html)
+
+
+## Example Budget for a CS Ph.D. student (2023)
+
+| Budget                                    | Cost $ |                                                                                    |
+|-------------------------------------------|--------|------------------------------------------------------------------------------------|
+|-------------------------------------------|--------|------------------------------------------------------------------------------------|
+| GRA (9-month)                             | 28K    |                                                                                    |
+| GRA (summer)                              | 9K     | 3-month, 20hrs/week                                                                |
+| Fringe Benefits (7.3%)                    | 0      | for faculty mostly (non-wage expenses such as social security, medicare)           |
+|-------------------------------------------|--------|------------------------------------------------------------------------------------|
+| **Total Salary**                          | 37K    |                                                                                    |
+|-------------------------------------------|--------|------------------------------------------------------------------------------------|
+| Health Insurance                          | 3K     | Full year                                                                          |
+|-------------------------------------------|--------|------------------------------------------------------------------------------------|
+| Tution (In-State) for Fall and Spring     | 15K    | ($680/credit + Student Fee/ Credit)* 9 credits = 7470 ($6120 + $1350) per semester |
+|-------------------------------------------|--------|------------------------------------------------------------------------------------|
+| **Total (full year tuition + insurance)** | 18K    |                                                                                    |
+|-------------------------------------------|--------|------------------------------------------------------------------------------------|
+| Total Materials & Supplies                | 0      |                                                                                    |
+|-------------------------------------------|--------|------------------------------------------------------------------------------------|
+| Conf Registration                         | 500    |                                                                                    |
+| International Travel                      | 700    |                                                                                    |
+| Domestic Travel                           | 1800   |                                                                                    |
+|-------------------------------------------|--------|------------------------------------------------------------------------------------|
+| **Total Travel**                          | 3K     |                                                                                    |
+|-------------------------------------------|--------|------------------------------------------------------------------------------------|
+| Total **Direct** Costs                    | 58K    | Salary 37K + Travel 3K  + Health/Tuition 18K                                       |
+| F & A and  MTDC                           | 21K    | Direct Cost - GRA Salary (- equipments etc)                                        |
+| Indirect Costs  (58.9% of MTDC)           | 12K    |                                                                                    |
+|-------------------------------------------|--------|------------------------------------------------------------------------------------|
+| Total (Direct + Indirect)                 | 70K    |                                                                                    |
+
+- F & A = Facilities & Administrative Cost Base (Direct cost - tuition)
+- MTDC = Modified Total Direct Cost  (Direct cost - equipments etc) 
+
+
+
+### Links
+- https://osp.gmu.edu/faqs/
+
 
 ## Standard Tests Waiver-Eligible Countries
 <details>
