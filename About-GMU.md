@@ -201,26 +201,26 @@
 
 ## Example Budget
 > Example budget of a Ph.D. student in CS at GMU.  Using stipend and tuition rate in 2023. Conference Registration and Travel are estimates.
-> 
+ 
 
-| Budget                                    | Cost |                                                                                           | w/out tuition |
-|-------------------------------------------|------|-------------------------------------------------------------------------------------------|---------------|
-| GRA (9-month)                             | 28K  |                                                                                           |               |
-| GRA (summer)                              | 9K   | 3-month, 20hrs/week                                                                       |               |
-| Fringe Benefits (7.3%)                    | 0    | for faculty mostly (non-wage expenses such as social security, medicare)                  |               |
-| **Total Salary**                          | 37K  |                                                                                           |               |
-| Health Insurance                          | 3K   | Full year                                                                                 |               |
-| Tuition (In-State) for Fall and Spring    | 15K  | ($680/ Credit + $150/Student Fee/ Credit)* 9 credits = $7470 ($6120 + $1350) per semester | 0             |
-| **Total (full year tuition + insurance)** | 18K  |                                                                                           |               |
-| Total Materials & Supplies                | 0    |                                                                                           |               |
-| Conf Registration                         | 500  |                                                                                           |               |
-| International Travel                      | 700  |                                                                                           |               |
-| Domestic Travel                           | 1800 |                                                                                           |               |
-| **Total Travel**                          | 3K   |                                                                                           |               |
-| Total **Direct** Cost                     | 58K  | Salary 37K + Travel 3K  + Health 3K +Tuition 18K                                          | 43K           |
-| F & A (MTDC)                              | 21K  | Direct Cost - GRA Salary (- Materials etc)                                                | 6K            |
-| Total *Indirect* Cost                     | 12K  | **58.9%** of MTDC                                                                         | 3.5K          |
-| **Total** (Direct + Indirect)             | 70K  |                                                                                           | 46.5K         |
+| Budget                                    | Cost    |                                                                                           | w/out tuition |
+|-------------------------------------------|---------|-------------------------------------------------------------------------------------------|---------------|
+| GRA (9-month)                             | 28K     |                                                                                           |               |
+| GRA (summer)                              | 9K      | 3-month, 20hrs/week                                                                       |               |
+| Fringe Benefits (7.3%)                    | 0       | for faculty mostly (non-wage expenses such as social security, medicare)                  |               |
+| **Total Salary**                          | 37K     |                                                                                           |               |
+| Health Insurance                          | 3K      | Full year                                                                                 |               |
+| Tuition (In-State) for Fall and Spring    | 15K     | ($680/ Credit + $150/Student Fee/ Credit)* 9 credits = $7470 ($6120 + $1350) per semester | 0             |
+| **Total (full year tuition + insurance)** | 18K     |                                                                                           |               |
+| Total Materials & Supplies                | 0       |                                                                                           |               |
+| Conf Registration                         | 500     |                                                                                           |               |
+| International Travel                      | 700     |                                                                                           |               |
+| Domestic Travel                           | 1800    |                                                                                           |               |
+| **Total Travel**                          | 3K      |                                                                                           |               |
+| Total **Direct** Cost                     | 58K     | Salary 37K + Travel 3K  + Health 3K +Tuition 18K                                          | 43K           |
+| F & A (MTDC)                              | 21K     | Direct Cost - GRA Salary (- Materials etc)                                                | 6K            |
+| Total **Indirect** Cost                     | 12K     | **58.9%** of MTDC                                                                         | 3.5K          |
+| **Total** (Direct + Indirect)             | **70K** |                                                                                           | 46.5K         |
 
 
 - F & A = Facilities & Administrative Cost Base (Direct cost - tuition)
