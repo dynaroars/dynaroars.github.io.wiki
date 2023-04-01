@@ -20,11 +20,11 @@
   - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
 
-
 - *Students*
   - ~200 Ph.D.
-  - ~1000 M.S.
+  - ~1000 M.S. (this is quite big compared to most other schools)
   - ~2200 undergraduate
+
 - *Degrees* 
   - Ph.D. in CS
   - MS in CS, Information Systems, Information Security Assurance, and Software Engineering
@@ -32,6 +32,7 @@
   
 - Others
   - largest dept in the [College of Engineering and Computing](https://cec.gmu.edu)
+  - TT track faculty, before tenure, can get a study leave semester (i.e., no teaching) 
 
 ## GMU in general
   - [R1 ](https://en.wikipedia.org/wiki/List_of_research_universities_in_the_United_States): Doctoral Universities – Very high research activity 
