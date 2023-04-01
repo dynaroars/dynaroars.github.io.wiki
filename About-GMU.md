@@ -56,6 +56,8 @@
   - Full Tuition / Health Insurance / other benefits typical for R1 universities
 - *GRA*: depending on advisor but at a minimum as good as GTA (usually better)
 
+- Overhead/Indirect: 58.9% (of MTDC). In short, about 70K / Ph.D. student
+  - See [this link](#example-budget) for details on tuition, insurance, indirect etc at GMU
 
 ### PhD Application Info
 - 2 LoRs
@@ -65,6 +67,7 @@
 - Eligible for _Presidential Scholarship_
   - awards to 2 incoming PhD students
   - at minimum as good as GTA
+
 
 ## Places
 > estimated time from GMU
