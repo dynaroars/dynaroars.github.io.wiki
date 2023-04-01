@@ -201,6 +201,7 @@
 
 ## Example Budget
 > Example budget of a Ph.D. student in CS.  Using stipend and tution rate in 2023. Conference Registration and Travel are estimates.
+> 
 
 | Budget                                    | Cost |                                                                                    |
 |-------------------------------------------|------|------------------------------------------------------------------------------------|
@@ -209,7 +210,7 @@
 | Fringe Benefits (7.3%)                    | 0    | for faculty mostly (non-wage expenses such as social security, medicare)           |
 | **Total Salary**                          | 37K  |                                                                                    |
 | Health Insurance                          | 3K   | Full year                                                                          |
-| Tution (In-State) for Fall and Spring     | 15K  | ($680/credit + Student Fee/ Credit)* 9 credits = 7470 ($6120 + $1350) per semester |
+| Tuition (In-State) for Fall and Spring     | 15K  | ($680/credit + Student Fee/ Credit)* 9 credits = 7470 ($6120 + $1350) per semester |
 | **Total (full year tuition + insurance)** | 18K  |                                                                                    |
 | Total Materials & Supplies                | 0    |                                                                                    |
 | Conf Registration                         | 500  |                                                                                    |
@@ -223,6 +224,8 @@
 
 - F & A = Facilities & Administrative Cost Base (Direct cost - tuition)
 - MTDC = Modified Total Direct Cost  (Direct cost - equipments etc) 
+
+> It is also **very likely** that the university will pay for the student tuition starting 2024 (or 25), when this happens then we can take out the Tuition.  
 
 
 ### Links
