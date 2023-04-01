@@ -225,7 +225,7 @@
 | F & A and  MTDC                           | 21K    | Direct Cost - GRA Salary (- equipments etc)                                        |
 | Indirect Costs  (58.9% of MTDC)           | 12K    |                                                                                    |
 |-------------------------------------------|--------|------------------------------------------------------------------------------------|
-| Total (Direct + Indirect)                 | 70K    |                                                                                    |
+| **Total** (Direct + Indirect)             | 70K    |                                                                                    |
 
 - F & A = Facilities & Administrative Cost Base (Direct cost - tuition)
 - MTDC = Modified Total Direct Cost  (Direct cost - equipments etc) 
