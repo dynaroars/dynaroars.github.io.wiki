@@ -217,7 +217,7 @@
 | International Travel                      | 700  |                                                                                           |               |
 | Domestic Travel                           | 1800 |                                                                                           |               |
 | **Total Travel**                          | 3K   |                                                                                           |               |
-| Total **Direct** Cost                     | 58K  | Salary 37K + Travel 3K  + Health+Tuition 18K                                              | 43K           |
+| Total **Direct** Cost                     | 58K  | Salary 37K + Travel 3K  + Health 3K +Tuition 18K                                          | 43K           |
 | F & A (MTDC)                              | 21K  | Direct Cost - GRA Salary (- Materials etc)                                                | 6K            |
 | Indirect Costs  (58.9% of MTDC)           | 12K  |                                                                                           | 3.5K          |
 | **Total** (Direct + Indirect)             | 70K  |                                                                                           | 46.5K         |
