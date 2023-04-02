@@ -33,7 +33,7 @@
 | [[https://www.ccs.neu.edu/home/hlnguyen/][Huy Le Nguyen]]     | Northeastern University             | Theory                    |
 | [[https://khanhtn.engr.tamu.edu/][Khanh Nguyen]]      | Texas A&M                           | Systems                   |
 | [[http://mnslab.org/anhnguyen/][LanAnh Nguyen]]     | University of Montana               | Mobile                    |
-| [[https://luanvietnguyen.github.io/][Luan V. Nguyen]]    | University of Dayton                | Logic; Formal Methods     |
+| [[https://luanvietnguyen.github.io/][Luan V. Nguyen]]    | University of Dayton                | Logic; FM                 |
 | [[https://www3.cs.stonybrook.edu/~minhhoai/][Minh-Hoai Nguyen]]  | Stonybrook                          | CV                        |
 | [[https://tigerweb.towson.edu/npnguyen/][Nam Nguyen]]        | Towson University                   | Data Mining; Security     |
 | [[https://viterbi.usc.edu/directory/faculty/Nguyen/Quan][Quan Nguyen]]       | University of Southern California   | Robotics                  |
@@ -53,7 +53,7 @@
 | [[https://academic.udayton.edu/PhuPhung/][Phu Phung]]         | University of Dayton                | Security                  |
 | [[https://www.cise.ufl.edu/~mythai/][My Thai]]           | University of Florida               | Data Mining; ML           |
 | [[https://www.cs.umb.edu/~duc/www/][Duc (David) Tran]]  | University of Massachusetts-Boston  | Networking                |
-| [[https://sites.google.com/view/v2a2/about][Dung H. Tran]]      | University of Nebraska-Lincoln      | Logic; Formal Methods     |
+| [[https://sites.google.com/view/v2a2/about][Dung H. Tran]]      | University of Nebraska-Lincoln      | Logic; FM                 |
 | [[https://nitrieu.github.io/][Ni Trieu]]          | Arizona State University            | Security                  |
 | [[http://www.cs.nmsu.edu/~tson][Tran Cao Son]]      | New Mexico State                    | Multi-Agent Systems       |
 
