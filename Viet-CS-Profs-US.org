@@ -5,7 +5,6 @@
  - To *add/modify* people or details, please create a [[https://github.com/dynaroars/dynaroars.github.io/issues][Github issue]].
  - *New*: [[https://www.facebook.com/groups/845525936551339][Facebook group]] for Viet Faculty in CS in the US
 
-
  
 | Name              | University                          | Research Areas            |
 |-------------------+-------------------------------------+---------------------------|
