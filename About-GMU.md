@@ -214,8 +214,8 @@
 | **Total (full year tuition + insurance)** | 18K     |                                                                                           |               |
 | Total Materials & Supplies                | 0       |                                                                                           |               |
 | Conf Registration                         | 500     |                                                                                           |               |
-| International Travel                      | 700     |                                                                                           |               |
-| Domestic Travel                           | 1800    |                                                                                           |               |
+| International Travel                      | 1800     |                                                                                           |               |
+| Domestic Travel                           | 700    |                                                                                           |               |
 | **Total Travel**                          | 3K      |                                                                                           |               |
 | Total **Direct** Cost                     | 58K     | Salary 37K + Travel 3K  + Health 3K +Tuition 18K                                          | 43K           |
 | F & A (MTDC)                              | 21K     | Direct Cost - GRA Salary (- Materials etc)                                                | 6K            |
@@ -224,9 +224,9 @@
 
 
 - F & A = Facilities & Administrative Cost Base (Direct cost - tuition)
-- MTDC = Modified Total Direct Cost  (Direct cost - equipments etc) 
+- MTDC = Modified Total Direct Cost  (Direct cost - equipment etc) 
 
-> It is also **very likely** that faculty won't have to pay student tuition starting Fall 2025, when this happens then we can take out the Tuition and total cost is 46.5K. 
+> It is also **very likely** that GMU faculty won't have to pay student tuition starting Fall 2025, when this happens then we can take out  Tuition and total cost is 46.5K. 
 
 ### Links
 - https://osp.gmu.edu/faqs/
