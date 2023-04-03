@@ -64,21 +64,22 @@
 
 # Faculty
 
-| Award                   | Date (Deadline or Avail On) | Note                                                                                    |
-|-------------------------|-----------------------------|-----------------------------------------------------------------------------------------|
-| Amazon                  | Oct                         |                                                                                         |
-| Bell Lab Prize | Aprile                      | https://www.bell-labs.com/collaboration-opportunities/prize/                            |
-| Cisco                   | Year round                  | https://research.cisco.com/open-rfps                                                    |
-| Facebook                |                             | https://research.facebook.com/research-awards/                                          |
-| Google                  | Nov-Dec                     | https://research.google/outreach/research-scholar-program/                              |
-| JPMorgan                |                             | https://www.jpmorgan.com/technology/artificial-intelligence/research-awards             |
-| IBM                     |                             |                                                                                         |
-| Intel                   |                             | https://www.intel.com/content/www/us/en/research/overview.html                          |
-| Microsoft               |                             | https://www.microsoft.com/en-us/research/academic-program/faculty-fellowship/proposal/  |
-| Mozilla                 |                             |                                                                                         |
-| NASA                    |                             |                                                                                         |
-| NetApp fellowship       |                             | https://www.netapp.com/atg/research-grants/                                             |
-| NVIDIA                  |                             | https://mynvidia.force.com/HardwareGrant/s/Application                                  |
-| Qualcomm                |                             | https://www.qualcomm.com/research/university-relations                                  |
-| Sony                    | Sep                         |                                                                                         |
-| VMWare                  |                             | https://www.vmware.com/company/research/faculty-programs.html                           |
+| Award                              | Date (Deadline or Avail On) | Note                                                                                   |
+|------------------------------------|-----------------------------|----------------------------------------------------------------------------------------|
+| Amazon                             | Oct                         |                                                                                        |
+| Bell Lab Prize                     | Aprile                      | https://www.bell-labs.com/collaboration-opportunities/prize/                           |
+| Cisco                              | Year round                  | https://research.cisco.com/open-rfps                                                   |
+| Consumer Report Digital Lab Fellow |                             | https://digital-lab.consumerreports.org                                                |
+| Facebook                           |                             | https://research.facebook.com/research-awards/                                         |
+| Google                             | Nov-Dec                     | https://research.google/outreach/research-scholar-program/                             |
+| JPMorgan                           |                             | https://www.jpmorgan.com/technology/artificial-intelligence/research-awards            |
+| IBM                                |                             |                                                                                        |
+| Intel                              |                             | https://www.intel.com/content/www/us/en/research/overview.html                         |
+| Microsoft                          |                             | https://www.microsoft.com/en-us/research/academic-program/faculty-fellowship/proposal/ |
+| Mozilla                            |                             |                                                                                        |
+| NASA                               |                             |                                                                                        |
+| NetApp fellowship                  |                             | https://www.netapp.com/atg/research-grants/                                            |
+| NVIDIA                             |                             | https://mynvidia.force.com/HardwareGrant/s/Application                                 |
+| Qualcomm                           |                             | https://www.qualcomm.com/research/university-relations                                 |
+| Sony                               | Sep                         |                                                                                        |
+| VMWare                             |                             | https://www.vmware.com/company/research/faculty-programs.html                          |
