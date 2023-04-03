@@ -9,6 +9,9 @@
 # Funding
 > This is about obtaining grants to support students and summer salary for faculty.
 
+
+
+
 ## Advise
 
 - **Volunteer to serve in NSF Panels**
@@ -18,8 +21,7 @@
 
 - **Have preliminary results**
 
-- **Have supporting letters**
-
+- **Have supporting letters**: a supporting letter can help.  Just like having preliminary results, these letters show that you will have collaborators and expoert that can help with the proposed work.  Support letters can be from anyone with the right background that fit with the proposed work (e.g., a high school teacher for hs outreach activity, a collaborator from the industry).
 
 # Mentoring
 > This is about working with and mentoring students.
