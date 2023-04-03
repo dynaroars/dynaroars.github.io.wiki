@@ -59,5 +59,3 @@
   - PL: Programming Languages
   - FM: Formal Methods
   - CV: Computer Vision
-
-
