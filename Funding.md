@@ -69,7 +69,8 @@
 | Amazon                             | Oct                         |                                                                                        |
 | Bell Lab Prize                     | Aprile                      | https://www.bell-labs.com/collaboration-opportunities/prize/                           |
 | Cisco                              | Year round                  | https://research.cisco.com/open-rfps                                                   |
-| Consumer Report Digital Lab Fellow |                             | https://digital-lab.consumerreports.org                                                |
+| Comcast Innovative Research        |                             |                                                                                        |
+| Consumer Report Digital Lab Fellow | Also for Student            | https://digital-lab.consumerreports.org                                                |
 | Facebook                           |                             | https://research.facebook.com/research-awards/                                         |
 | Google                             | Nov-Dec                     | https://research.google/outreach/research-scholar-program/                             |
 | JPMorgan                           |                             | https://www.jpmorgan.com/technology/artificial-intelligence/research-awards            |
