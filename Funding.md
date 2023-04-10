@@ -1,6 +1,7 @@
 Norton/Symantec https://www.nortonlifelock.com/us/en/careers/graduate-fellowship/
 https://www.nortonlifelock.com/us/en/careers/graduate-fellowship/
 
+https://latticex.foundation/grants
 https://foundation.mozilla.org/en/what-we-fund/awards/
 
 > Scholarships/Fellowships/Awards/Funding Opportunities for Students and Faculty in Computer Science in the US
