@@ -51,8 +51,7 @@
 | [[https://sites.google.com/view/v2a2/about][Dung H. Tran]]      | University of Nebraska-Lincoln      | Logic; FM                 |
 | [[https://nitrieu.github.io/][Ni Trieu]]          | Arizona State University            | Security                  |
 | [[http://www.cs.nmsu.edu/~tson][Tran Cao Son]]      | New Mexico State                    | Multi-Agent Systems       |
-| [[https://minhdo.ece.illinois.edu/][Minh N. Do]]      | University of Illinois at Urbana-Champaign
-                    | Graphics/Signal Processing/AI       |
+| [[https://minhdo.ece.illinois.edu/][Minh N. Do]]      | University of Illinois at Urbana-Champaign | Graphics/Signal Processing/AI       |
 
 
    
