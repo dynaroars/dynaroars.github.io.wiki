@@ -64,7 +64,7 @@ If you do not wish to add the server to your ssh config, use the command below (
 scp -P <port_number>  <local_file> <you_username>@lli-debu.me
 ```
 
-# Miscs
+## Others
 - You can use an IDE such as `VSCode` to do remote development on these
   servers (just connect to the server via the builtin remote login
   method in VSCode). You can also use other editors that support remote
