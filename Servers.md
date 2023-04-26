@@ -1,4 +1,4 @@
-Servers for Dynaroars' members and collaborators
+🖥️ Servers for Dynaroars' members and collaborators
 
 # Servers
 Our group has _two_ servers. They will _always_ run
