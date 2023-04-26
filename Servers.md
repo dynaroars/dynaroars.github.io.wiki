@@ -2,7 +2,7 @@
 
 # Servers
 Our group has _two_ servers. They will _always_ run
-GNU/Linux [Debian](https://www.debian.org)
+GNU/Linux [Debian](https://www.debian.org) Stable.
 
 > **DO NOT** install any thing other than Debian stable packages to these computers (e.g., **do not mix unstable or new repositories** to `apt`
 sources list). You can download and install anything in your local/home directory. If in doubt, contact us.
