@@ -18,7 +18,7 @@ sources list). You can download and install anything in your local/home director
      - 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX)
      - 128GB of RAM
      - Nvidia RTX 3080 Ti
-   - This system is ideal for works that can leverage many cores and specialized GPU.
+   - This system is ideal for projects that can leverage many cores and specialized GPU.
 
 #  Getting an account
 - To get an account on the server, send us a request and your SSH public key (for _password-less_ log in)
