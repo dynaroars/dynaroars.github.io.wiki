@@ -52,13 +52,14 @@ Host DYNAROARS
 ```
 Now you can type `ssh DYNAROARS` to log in. Note in this example we use `IdentifyFile` to specify a specific ssh public key.  This is useful if you have lots of public keys.
 
-# Copying file
+# Useful stuff
+## Copying files to the server
 If you have added the server to your ssh config as above, then you can simply use the following command to copy stuff to your home directory:
 ```
 scp <local_file> DYNAROARS:~
 ```
 
-If you do not wish to add the server to your ssh config, please use the command below (the ```-P``` flag is **case-sensitive**!):
+If you do not wish to add the server to your ssh config, use the command below (the ```-P``` flag is **case-sensitive**!):
 ```
 scp -P <port_number>  <local_file> <you_username>@lli-debu.me
 ```
