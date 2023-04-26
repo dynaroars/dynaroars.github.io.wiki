@@ -12,7 +12,7 @@ sources list). You can download and install anything in your local/home director
    - Alienware Aurora
      - 16 cores, 24 threads, 5.20GHz (Intel 12th Gen Core i9-12900KF)
      - 64GB RAM.
-   - This system is ideal for experiments that need very fast CPU but do not require special GPU usage or lots of core. 
+   - This system is ideal for experiments that need very fast CPU but do not require lots of core or special GPU usage . 
 1. 🦖 **DYNAROARS** (*lli-debu.me, port 5022*)
    - Lenovo ThinkStation
      - 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX)
