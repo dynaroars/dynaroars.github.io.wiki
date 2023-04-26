@@ -21,14 +21,13 @@ sources list). You can download and install anything in your local/home director
    - This system is ideal for projects that can leverage many cores and specialized GPU.
 
 #  Getting an account
-- To get an account on the server, send us a request and your SSH public key (for _password-less_ log in)
+- To get an account on the server, send us a request and your **SSH public key** (for _password-less_ log in)
 - After your account is created, we will send you information to log in.
   This includes your username USERNAME and instructions to log in
 
 # Log in
 
-- Do the following on your machine that has the SSH public key you sent
-  me:
+- Do the following on your machine that has the SSH public key you sent:
   - You can simply type `ssh USERNAME@HOSTNAME -p PORTNUMBER` and you
     should automatically log in
   - Or, you can add the following to your `~/.ssh/config` file
