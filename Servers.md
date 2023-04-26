@@ -50,6 +50,7 @@ Host DYNAROARS
      User guestz
      IdentityFile ~/.ssh/NAMEKEY
 ```
+Now you can type `ssh DYNAROARS` to log in. Note in this example we use `IdentifyFile` to specify a specific ssh public key.  This is useful if you have lots of public keys.
 
 # Copying file
 If you have added the server to your ssh config as above, then you can simply use the following command to copy stuff to your home directory:
@@ -61,8 +62,6 @@ If you do not wish to add the server to your ssh config, please use the command 
 ```
 scp -P <port_number>  <local_file> <you_username>@lli-debu.me
 ```
-
-Now you can type `ssh DYNAROARS` to log in. Note in this example we use `IdentifyFile` to specify a specific ssh public key.  This is useful if you have lots of public keys.
 
 # Miscs
 - You can use an IDE such as `VSCode` to do remote development on these
