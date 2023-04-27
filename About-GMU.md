@@ -13,12 +13,12 @@
 
 ## For Faculty Candidates
 - Reputation, quality, quantity steadily increase
-  - CSRankings: 70 in '18,  60 in '21, 50 in '22, 33 in '23
+  - CSRankings: 70 in before '20,  60 in '21, 50 in '22, 33 in '23
   - Faculty: double in size in past 3 years (78 total, 38 are new '20--'22)
   - You will likely get your top student recruits (e.g., due to good stipend)
 - [Close to](#Places) funding agencies NSF, DoD, NIH; New Amazon HQ2
   - internships and opportunies for your students (or even yourself, e.g., Amazon Scholar program)
-- Many generous internal and in-state grants (e.g., VA Initiatives)
+- Many generous internal (e.g., [IDIA](https://idia.gmu.edu)) and in-state grants (e.g., [CCI](https://cyberinitiative.org/))
 - 1-semester study leave before tenure
 - Flexible course scheduling: 2,3 days / week or 1 day / week
 - Beginning in 2024, university will pay GRA tuition
@@ -27,7 +27,7 @@
   - questions about NSF?  We have faculty who were NSF directors / program managers
   - interested in Industrial funding?  Our faculty win Amazon/Google/Meta awards every year (see [Awards](https://cs.gmu.edu/about/faculty-awards/))
 
-## GMU Computer Science
+# GMU Computer Science
 - *CS Rankings*: [33](https://www.csrankings.org) overall (highest in Virginia)
    - top [30](https://csrankings.org/#/fromyear/2019/toyear/2023/index?all&us) in the last 5 years
    - 10 in SE,  20 in graphics, 21 in mobile computing, 25 in security, 26 in robotics, 29 in AI
@@ -56,7 +56,7 @@
   - largest dept in the [College of Engineering and Computing](https://cec.gmu.edu)
   - TT track faculty, before tenure, can get a study leave semester (i.e., no teaching) 
 
-## GMU in general
+# GMU in general
   - [R1 ](https://en.wikipedia.org/wiki/List_of_research_universities_in_the_United_States): Doctoral Universities – Very high research activity 
     - $214M research spending in [2021](https://www.gmu.edu/news/2023-02/mason-research-shows-its-strength-nsf-report) (federal funding in Computer and Information Sciences #19 among all universities and #11 among public universities)
 
@@ -81,7 +81,7 @@
   - Overhead/Indirect: 58.9% (of MTDC). In short, about 70K / Ph.D. student
   - See [this link](#example-budget) for details on tuition, insurance, indirect etc at GMU
 
-### PhD Application Info
+# PhD Application Info
 - 2 LoRs
 - GRE **NOT** required 
 - English tests through TOEFL/IELTS or Duolingo
