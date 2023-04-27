@@ -15,7 +15,7 @@
 - Reputation, quality, size steadily increase
   - CSRankings: 70 in before 2020,  60 in '21, 50 in '22, 33 in '23
   - Faculty: double in size in past 3 years (78 total, 38 were new '20--'22)
-  - You will likely get your top student recruits
+  - Generous Ph.D. stipend: you will likely get your top student recruits !
 - [Close to](#Places) funding agencies NSF, DoD, NIH and industries
   - internships and opportunies for your students (or even yourself, e.g., Amazon Scholar program)
 - Many generous internal (e.g., [IDIA](https://idia.gmu.edu)) and in-state grants (e.g., [CCI](https://cyberinitiative.org/))
@@ -23,7 +23,7 @@
 - Flexible course scheduling: 2,3 days / week or 1 day / week
 - Beginning in 2024, university will help with GRA tuition
 - On-campus living for faculty (Masonvale) and daycare for kids
-- Vibrant and helpful Slack channels!
+- Active and helpful Slack channels!
   - questions about NSF?  We have faculty who were NSF directors / program managers
   - interested in Industrial funding?  Our faculty win Amazon/Google/Meta awards every year (see [Awards](https://cs.gmu.edu/about/faculty-awards/))
 
