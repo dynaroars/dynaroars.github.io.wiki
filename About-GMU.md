@@ -15,7 +15,7 @@
 - Reputation, quality, size steadily increase
   - CSRankings: 70 in before 2020,  60 in '21, 50 in '22, 33 in '23
   - Faculty: double in size in past 3 years (78 total, 38 were new '20--'22)
-  - Generous Ph.D. stipend: you will likely get your top student recruits !
+  - Generous Ph.D. stipend: help recruit top students!
 - [Close to](#Places) funding agencies NSF, DoD, NIH and industries
   - internships and opportunies for your students (or even yourself, e.g., Amazon Scholar program)
 - Many generous internal (e.g., [IDIA](https://idia.gmu.edu)) and in-state grants (e.g., [CCI](https://cyberinitiative.org/))
