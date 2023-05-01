@@ -169,7 +169,7 @@
 
 - Naturally Beautiful
   - stunning natural display of autumn leaf colors (Oct - mid Nov):  [picture](https://dynaroars.github.io/files/autumn.jpeg) taken at GMU Fairfax
-  - Cherry Blossom (DC, Northern VA in the Spring around March)
+  - Cherry Blossom right on [campus](https://www.youtube.com/watch?v=gcBYRc23PYM)!(and of course the national one is in DC in the Spring around March)
   - Shenandoah National Park and [many more](https://www.onlyinyourstate.com/dc/natural-attractions-washington-dc/)
 
 - Also, DC has **highest concentration of museums** in the world
