@@ -35,8 +35,10 @@ I understand that most Vietnamese students (even professors) do not have the opp
 
 
 
+2) Letters of recommendation from internationally known researchers. Frankly, there are very few universities in Vietnam that are well-known in Computer Science.  
+    - It is very well known in the USA that foreign students often write their own letters and have professors sign them.  DO NOT DO THIS
 
-2) Letters of recommendation from internationally known academics.  There are a few academics at the Indian IITs that are well known in some fields.  This means that although letters from your college are required, they may not be very helpful if the person who wrote it is not known in the US.  It is very well known in the USA that foreign students often write their own letters and have professors sign them.  This makes them mostly useless, unless that person is internationally known and trusted to write their own letters.
+ There are a few academics at the Indian IITs that are well known in some fields.  This means that although letters from your college are required, they may not be very helpful if the person who wrote it is not known in the US.   This makes them mostly useless, unless that person is internationally known and trusted to write their own letters.
 
 If you worked at a company (such as an internship or job) a letter from someone at that company will be necessary (to show that you didn’t mess up when you were there), but it will carry less weight than academic letters.  They also may not want you to leave and may not have your best interests at heart.  Talk to anyone writing you a letter first and see what kind of a letter they will write.
 
