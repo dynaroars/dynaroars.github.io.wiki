@@ -2,9 +2,9 @@ Through my experience in being in the Ph.D admission for many years and numerous
 This both makes the US admission system confusing (which discourages students in applying) and difficult (which makes it appear very difficult to get in, e.g., comparing to the Ph.D. programs at other universities elsewhere).  
 
 
-The following compilation of advice represents my *personal* opinions and recommendations.  I've customized it for *Vietnamese* students as I have interacted and mentored many of them.  But these information should be applicable for general *international* students applying for Computer Science Ph.D. in the U.S. If you have suggestion and comment,  create a [Github issue](https://github.com/dynaroars/dynaroars.github.io/issues) for discussion. 
+The following compilation of advice represents my *personal* opinions and recommendations.  I've customized it for *Vietnamese* students as I have interacted and mentored many of them.  But these information should be applicable for general *international* students applying for Computer Science Ph.D. in the U.S. If you have suggestions or comments,  create a [Github issue](https://github.com/dynaroars/dynaroars.github.io/issues) for discussion. 
 
-# Funding and Fit 
+# Funding and Should you apply? 
 First and most importantly, I want to emphasize Ph.D. students in CS *do not* have to worry about funding, especially at an R1 universities in the US.  If you get in, then almost certainly you will have funding to support your study.  This should *at least* overs tuituion (you don't need to pay for tuition), health insurance (you get free health insurance), and 9-month stipend (you get a monthly salary).  Depending on the universities, you might even get summer salary and other stuff.
 
 > at GMU, in addition to the usual tuition waiving and health insurance, admitted students are guaranteed with a GTA stipend (graduate teaching assistantship) which is $28K/9-month for 4 years and a 3-month summer salary ($9K, so $37K first year).  
@@ -16,6 +16,10 @@ Second, I wan to assure you that you are *wanted* at U.S. universities, which ar
 Now that you are assured you don't have to worry about funding and that US universities will welcome you, the next part is the application phase, which I hope this article will make less scary and confusing.
 
 ## Application 
+
+After you submit your Ph.D. application (typically in mid December), it will be sent to a Ph.D admission committee, which consists of faculty members in Computer Science.  Each application will be reviewed by approximately 3 faculty, each of whom will see and evaluate your application (which includes transcripts, letter of recommendations, etc) and then try to reach a consensus about your case. 
+
+> At GMU, we essentially decide that a candidate is (i) accepted with funding (GTA or GRA) or (ii) rejected.  In other words, either we accept you with full funding, or we don't.  In some rare cases, we accept you with no funding because you already have funding on your own (e.g., you are supported by your government or have external grants).  
 
 Ultimately, the primary objective of admissions committees is to assess if the student has the background and interests in doing research. There exist several key indicators of these qualities, listed below in order of significance:
 
