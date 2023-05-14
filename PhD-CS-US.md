@@ -19,7 +19,7 @@ Now that you are assured you don't have to worry about funding and that US unive
 
 After you submit your Ph.D. application (typically in mid December), it will be sent to a Ph.D admission committee, which consists of faculty members in Computer Science.  Each application will be reviewed by approximately 3 faculty, each of whom will see and evaluate your application (which includes transcripts, letter of recommendations, etc) and then try to reach a consensus about your case. 
 
-> At GMU, we essentially decide that a candidate is (i) accepted with funding (GTA or GRA) or (ii) rejected.  In other words, either we accept you with full funding, or we don't.  In some rare cases, we accept you with no funding because you already have funding on your own (e.g., you are supported by your government or have external grants).  
+> At GMU, we typically decide that a candidate is (i) accepted with funding (GTA or GRA) or (ii) rejected.  In other words, either we accept you with full funding, or we don't.  In some rare cases, we accept you with no funding because you already have funding on your own (e.g., you are supported by your government or have external grants).  Also, we justify our decision with a short summary about your application and in it list strengths (e.g., well-known undergrad school) and weaknesses (e.g., weak LoRs). 
 
 Ultimately, the primary objective of admissions committees is to evaluate if the student has the background and interests in doing research. There exist several key indicators of these qualities, listed below in order of significance:
 
@@ -32,23 +32,27 @@ I understand that most Vietnamese students (even professors) do not have the opp
     - Top research places in Vietnam, e.g., VinAI, unfortunately are still relatively unknown to most universities in the US.  It's getting more well-known though, but do not assume US faculty know about them, i.e., you should explicit say something about them in your statement.  
     - Contributions made to local conferences do not carry as much weight.  Publishing in a Vietnamese or Non-English journals and conferences also do not help.  Simply because we do not know about the quality of these work.  Same thing with working at a local companies.
   
+2) Letters of recommendation (LoRs). A letter from a internationally recognized research will help a lot (that's just how it is: words of someone who is reputable and trusted will carry more weight than others).  Unfortunately obtaining a letter from such a person is difficult for Vietnamese students (frankly, most CS professors, even from top schools in Vietnam, do not really publish at top places that are known in the research communities).  So it is OK to have a letter from any professor who knows you well enough to give talk about your *specific* research experience and capabilities.  In general, the letter is useful as long as the letter writer (e.g., a postdoc, someone who you work with on your spare time).
+   - Many foreign students often write their own letters and have professors sign them. These have little values and can be considered as weaknesses.
+   - Similarly, many professors write very generic letters about the students (a common example is that the students didn't do any research or make any impression for the professor to write about).  These letters are also not useful and considered weak.
+   - Many students get letters from someone from their company who they did internship or are working at.  It is OK as long as it is a research-based personalized letter.  Though it is very rare to get such letters from companies (e.g., your supervisor is unlikely a researcher or have the background to assess your research ability).
+
+> PhD Admission committee takes LoRs very seriously and we read them carefully.  For me personally, it's better to have a good personalized letter about your own research ability from someone who is less well-known than a generic/weak letter from a well-known person. 
 
 
+3) Your research statement.  While you might not afford to have good LoRs or change where your go to school, you have completely control of your personal statement!  And you know we will read it, so communicate well.  
 
-2) Letters of recommendation from internationally known researchers. Frankly, there are very few universities in Vietnam that are well-known in Computer Science.  
-    - It is very well known in the USA that foreign students often write their own letters and have professors sign them.  DO NOT DO THIS
+Your statement also allows us to evaluate how you communicate, which is very important in research.  Moreover, it is important because if you need (GTA) funding, it will give evidence that you can communicate to the students.  
 
- There are a few academics at the Indian IITs that are well known in some fields.  This means that although letters from your college are required, they may not be very helpful if the person who wrote it is not known in the US.   This makes them mostly useless, unless that person is internationally known and trusted to write their own letters.
+Do not begin with: “The first time my parents brought home a computer, I knew what I wanted to do with my life”.  This appears in 50% of all applications.  Another 30% begin with some awful, sappy analogy to climbing mountains, playing chess, etc.  The other 20% are useful.  Be short and to the point.  Briefly describe your prior experience, and specifically talk about what kind of research you want to work on.  If you have a lot of work experience, you can talk about how you can draw on that experience to fix problems.  Read a few papers to get some good ideas.  For each school it is helpful to name a few professors who seem to be doing research you are interested in.  That way they will read your application.  Be careful not to send the wrong statement to the wrong school, I have seen that more times than I should.
 
-If you worked at a company (such as an internship or job) a letter from someone at that company will be necessary (to show that you didn’t mess up when you were there), but it will carry less weight than academic letters.  They also may not want you to leave and may not have your best interests at heart.  Talk to anyone writing you a letter first and see what kind of a letter they will write.
+4) The college you went to. 
 
-3) A clear statement of your research interests and skills.  Do not begin with: “The first time my parents brought home a computer, I knew what I wanted to do with my life”.  This appears in 50% of all applications.  Another 30% begin with some awful, sappy analogy to climbing mountains, playing chess, etc.  The other 20% are useful.  Be short and to the point.  Briefly describe your prior experience, and specifically talk about what kind of research you want to work on.  If you have a lot of work experience, you can talk about how you can draw on that experience to fix problems.  Read a few papers to get some good ideas.  For each school it is helpful to name a few professors who seem to be doing research you are interested in.  That way they will read your application.  Be careful not to send the wrong statement to the wrong school, I have seen that more times than I should.
-
-4) The college you went to.  Americans have traditionally been pretty bad about tracking which are the best Indian/Chinese schools.  They definitely know the IITs, Tsinghua etc. but are slowly getting better at knowing the top 15-20 from India and the top 10 from China.
+Americans have traditionally been pretty bad about tracking which are the best Indian/Chinese schools.  They definitely know the IITs, Tsinghua etc. but are slowly getting better at knowing the top 15-20 from India and the top 10 from China.
 
 5) Grades/GREs.   There is certainly a minimum verbal, but that is usually 500.  This is because 1-4 are so much more important than this.  Almost everyone has a 750-800 math.  Grades and scores do not really tell me if you can do research.  You do need to have good grades, but *lots* of applicants have good grades.  You need to rise above those people.
 
-A letter from a US academic will probably carry more weight than 1-4.  That is just how it is, people want to know something from someone they trust or know.
+
 
 You should apply to a good handful of places (6-10).  The rankings are one thing to look at, but you should: A) Look at the rankings for specific area that you are interested in (for instance if you do networking you should look at the “systems” rankings).  B) Don’t believe the rankings.  Look at the research that is going on at the places you want to apply to, see if those people are publishing in good places, and see if you might want to work with them.  I can tell you that there are many places that are clearly ranked way above their abilities for absolutely no good reason.
 
