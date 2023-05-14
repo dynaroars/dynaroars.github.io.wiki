@@ -1,8 +1,24 @@
-After numerous conversations with students applying to CS graduate school from foreign countries (especially India and China), I decided that many of these students do not understand how the admissions process for Computer Science graduate schools in the US works.  This is not that undergraduate students in the US know how the system works, it is just that they can typically ask someone locally for good advice.
+Through my experience in being in the Ph.D admission for many years and numerous discussions with international students interested in the Ph.D CS program at the US,  I've come to conclusion that most of students do not have a clear understanding other admission process of US Universities.
+This both makes the US admission system confusing (which discourages students in applying) and difficult (which makes it appear very difficult to get in, e.g., comparing to the Ph.D. programs at other universities elsewhere).  
 
-This is a collection of advice I have given other students and is completely my opinion.  Please do not take any of this the wrong way, as some of this can tend to sound obnoxious or self-centered, but I can tell you this based on my own experience of looking at more than 1000 applications to grad school.  But still, this is just my opinion.
 
-The bottom line is that what admissions people are looking for is a reliable assessment of whether a student can/wants to do research.  There are several indications of this, in this order of importance:
+The following compilation of advice represents my *personal* opinions and recommendations.  I've customized it for *Vietnamese* students as I have interacted and mentored many of them.  But these information should be applicable for general *international* students applying for Computer Science Ph.D. in the U.S. If you have suggestion and comment,  create a [Github issue](https://github.com/dynaroars/dynaroars.github.io/issues) for discussion. 
+
+# Funding and Fit 
+First and most importantly, I want to emphasize Ph.D. students in CS *do not* have to worry about funding, especially at an R1 universities in the US.  If you get in, then almost certainly you will have funding to support your study.  This should *at least* overs tuituion (you don't need to pay for tuition), health insurance (you get free health insurance), and 9-month stipend (you get a monthly salary).  Depending on the universities, you might even get summer salary and other stuff.
+
+> at GMU, in addition to the usual tuition waiving and health insurance, admitted students are guaranteed with a GTA stipend (graduate teaching assistantship) which is $28K/9-month for 4 years and a 3-month summer salary ($9K, so $37K first year).  
+
+Second, I wan to assure you that you are *wanted* at U.S. universities, which are not any harder than good schools in Asia, Australia, or Europe.  If you think you have chance at schools in other countries, then you sure do in the US.  
+
+> One of the reasons I create this post is several CS faculty has asked me to help recruit Vietnamese students. In general the number of CS Ph.D applications to universities in the US is very low (compared to other countries such as India and China) and would like to see more applications from Vietnam.  
+
+Now that you are assured you don't have to worry about funding and that US universities will welcome you, the next part is the application phase, which I hope this article will make less scary and confusing.
+
+## Application 
+
+Ultimately, the primary objective of admissions committees is to assess if the student has the background and interests in doing research. There exist several key indicators of these qualities, listed below in order of significance:
+
 
 1) Demonstrated research ability.  This means published papers in major, international conferences (and journals).  IEEE/ACM/USENIX conferences.  Publishing in local conferences is not helpful.  Publishing in Chinese language journals/conferences is not helpful.  Not all conferences are created equal.  Also, perhaps internships at very well known research labs (for instance MSR) are good stand ins for this.
 
