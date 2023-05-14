@@ -21,10 +21,21 @@ After you submit your Ph.D. application (typically in mid December), it will be 
 
 > At GMU, we essentially decide that a candidate is (i) accepted with funding (GTA or GRA) or (ii) rejected.  In other words, either we accept you with full funding, or we don't.  In some rare cases, we accept you with no funding because you already have funding on your own (e.g., you are supported by your government or have external grants).  
 
-Ultimately, the primary objective of admissions committees is to assess if the student has the background and interests in doing research. There exist several key indicators of these qualities, listed below in order of significance:
+Ultimately, the primary objective of admissions committees is to evaluate if the student has the background and interests in doing research. There exist several key indicators of these qualities, listed below in order of significance:
 
 
-1) Demonstrated research ability.  This means published papers in major, international conferences (and journals).  IEEE/ACM/USENIX conferences.  Publishing in local conferences is not helpful.  Publishing in Chinese language journals/conferences is not helpful.  Not all conferences are created equal.  Also, perhaps internships at very well known research labs (for instance MSR) are good stand ins for this.
+1) Research ability.  The best and most common evidence for research is having published papers in *top* international conferences and respected journals. Also, work or internships experiences at renowned research laboratories (e.g., Microsoft Research --- which is not in Vietnam) help a lot!  Finally, for research that requires "building" stuff, competing in top international programming competition helps!
+
+  - What confs or journals?  The surprising answer (at least for Vietnamese students) is that it's not the one you would have expected. For example I've heard lots of mentionings about Q1 or Scopus and frankly can assure you most CS faculty would not know what they are.  For examples of top CS conferences, see CSRankings.
+
+  - Top research places in Vietnam, e.g., VinAI, unfortunately are still relatively unknown to most universities in the US.  It's getting more well-known though, but do not assume US faculty know about them, i.e., you should explicit say something about them in your statement.  
+
+  - Contributions made to local conferences do not carry as much weight.  Publishing in a Vietnamese or Non-English journals and conferences also do not help.  Simply because we do not know about the quality of these work.  Same thing with working at a local companies.
+  
+
+
+
+This means published papers in major, international conferences (and journals).  IEEE/ACM/USENIX conferences.  Publishing in local conferences is not helpful.  Publishing in Chinese language journals/conferences is not helpful.  Not all conferences are created equal.  Also, perhaps internships at very well known research labs (for instance MSR) are good stand ins for this.
 
 2) Letters of recommendation from internationally known academics.  There are a few academics at the Indian IITs that are well known in some fields.  This means that although letters from your college are required, they may not be very helpful if the person who wrote it is not known in the US.  It is very well known in the USA that foreign students often write their own letters and have professors sign them.  This makes them mostly useless, unless that person is internationally known and trusted to write their own letters.
 
