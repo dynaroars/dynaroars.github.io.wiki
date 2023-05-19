@@ -15,3 +15,12 @@ After submitting a paper, I save a copy of the submitted pdf file and create a t
     git show icse2020submit
     ````
 
+## After rebuttal
+
+After submitting a rebuttal, save a copy of the reviews and rebuttal as a plain text file
+
+````
+git add pldi2023-reviews.txt
+git commit -am "reviews and rebuttal"
+````
+
