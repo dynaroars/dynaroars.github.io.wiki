@@ -36,3 +36,9 @@ git add pldi2023-reviews.txt
 git commit -am "reviews and rebuttal"
 ````
 
+## Miscs
+- Prefer high-level description than technical one
+  - People will not be interested in reading the rest if they can't understand (or get excited about) Intro
+  - Start technical sections with something high level, e.g., an overview picture or algorithm.  Don't go directly into formulae and theorems.  
+  - Before (or after) presenting some technical things (e.g., a theorem), explain why it is needed or useful.
+- Think of a presentation as an introduction to a paper (i.e., after seeing the slides, people will want to read the paper); and think of the paper as an introduction to the work/code (i.e.., after reading the paper, people will want to use your work/code).
