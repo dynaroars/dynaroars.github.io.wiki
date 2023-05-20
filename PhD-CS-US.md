@@ -86,7 +86,11 @@ Don’t go anywhere that doesn’t give you guaranteed funding for at least the 
 
 Think about where you can live in America (city vs rural, midwest vs coastal).  Foreign students don’t usually know anything about American geography, nor do they usually care.  That is probably a good policy.  This can be more important to domestic students.   If you have a family/kids you should look at what kind of support the college has for housing, health care, child care etc.
 
-That should about cover it.  Yes, you should apply to UMass, but no, I cannot make any promises, nor can I really estimate whether you would get in.  There are just a lot of variables at work.
+
+
+That's it. Wish you the best of luck. And if you follow these advice, you will at least have a good chance at GMU (see [why you want to study at GMU here](https://github.com/dynaroars/dynaroars.github.io/wiki/About-GMU)). 
+
+
 
 # Links
 
