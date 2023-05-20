@@ -24,7 +24,7 @@ Now that you are assured you don't have to worry about funding and that US unive
 
 > It is worth noting that most Ph.D. committee members are *new assistant professors*.  This is designed to give junior faculty, which typically don't have students yet), opportunities to recruit students. The chair of the committee will be a tenured/senior faculty, but they typically will not review your papers and instead assign it to other committee members. So, keep that in mind.
 
-Ultimately, the primary objective of admissions committees is to evaluate if the student has the background and interests in doing research. There exist several key indicators of these qualities, listed below in order of significance:
+Ultimately, the primary objective of admissions committees is to evaluate if the student has the background and interests in **doing research**, which you should by now realize and accept: a PhD in CS is a research degree, and everything is about research!!  So to evaluate your research capability, we look at several key indicators listed below in order of significance:
 
 ### Research ability.  
 
