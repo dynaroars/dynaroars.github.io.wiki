@@ -14,7 +14,7 @@ Second, I wan to assure you that you are *wanted* at U.S. universities, which ar
 
 > One of the reasons I create this post is that several CS faculty has asked me to help recruit Vietnamese students. In general the number of CS Ph.D applications to universities in the US is very low (compared to other countries such as India and China) and I personally would like to see more applications from Vietnam.  
 
-Now that you are assured you don't have to worry about funding and that US universities welcome you, the next part is the application phase, which I hope this article will make less scary and confusing.
+Now that you are assured you don't have to worry about funding and that US universities welcome you, the next part is the application phase, which I hope this article will make less scary and help you prepare. 
 
 ## Application 
 
