@@ -18,7 +18,7 @@ Now that you are assured you don't have to worry about funding and that US unive
 
 ## Application 
 
-After you submit your Ph.D. application (typically in mid December), it will be sent to a Ph.D admission committee, which consists of faculty members in Computer Science.  Each application will be reviewed by approximately 3 faculty, each of whom will see and evaluate your application (which includes transcripts, letter of recommendations, etc) and then try to reach a consensus about your case. 
+**How is your application evaluated?** After you submit your Ph.D. application (typically in mid December), it will be sent to a Ph.D admission committee, which consists of faculty members in Computer Science.  Each application will be reviewed by approximately 3 faculty, each of whom will see and evaluate your application (which includes transcripts, letter of recommendations, etc) and then try to reach a consensus about your case. 
 
 > At GMU, we typically decide that a candidate is (i) accepted with funding (GTA or GRA) or (ii) rejected.  In other words, either we accept you with full funding, or we don't.  In some rare cases, we accept you with no funding because you already have funding on your own (e.g., you are supported by your government or have external grants).  Also, we justify our decision with a short summary about your application and in it list strengths (e.g., well-known undergrad school) and weaknesses (e.g., weak LoRs). 
 
