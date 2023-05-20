@@ -6,7 +6,7 @@ The following compilation of advice represents my **personal** opinions and reco
 If you have suggestions or comments,  create a [Github issue](https://github.com/dynaroars/dynaroars.github.io/issues) for discussion. 
 
 # Funding and Should you apply? 
-First and most importantly, I want to emphasize Ph.D. students in CS *do not* have to worry about funding, especially at an R1 universities in the US.  If you get in, then almost certainly you will have funding to support your study.  This should *at least* overs tuituion (you don't need to pay for tuition), health insurance (you get free health insurance), and 9-month stipend (you get a monthly salary).  Depending on the universities, you might even get summer salary and other stuff.
+First and most importantly, I want to emphasize Ph.D. students in CS *do not* have to worry about funding, especially at R1 universities in the US.  If you get in, then almost certainly you will have funding to support your study.  This should *at least* overs tuituion (you don't need to pay for tuition), health insurance (you get free health insurance), and 9-month stipend (you get a monthly salary).  Depending on the universities, you might even get summer salary and other stuff.
 
 > at GMU, in addition to the usual tuition waiving and health insurance, admitted students are guaranteed with a GTA stipend (graduate teaching assistantship) which is $28K/9-month for 4 years and a 3-month summer salary ($9K, so $37K first year).  
 
