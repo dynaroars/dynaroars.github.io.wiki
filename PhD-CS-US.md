@@ -91,3 +91,4 @@ That should about cover it.  Yes, you should apply to UMass, but no, I cannot ma
 # Links
 
 - https://emeryberger.com/admission-notes/
+- https://www.elsevier.com/connect/9-things-you-should-consider-before-embarking-on-a-phd
