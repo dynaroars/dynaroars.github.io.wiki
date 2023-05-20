@@ -1,7 +1,9 @@
-After being in the Ph.D admission for many years and having numerous discussions with international, especially Vietnamese and Chinese, students interested in the Ph.D CS program at the US,  I've came to conclusion that most of these students do not have a clear understanding about the Ph.D. admission process at US Universities.
+After being in the Ph.D admission for many years and having numerous discussions with international students interested in the Ph.D CS program at the US,  I've came to conclusion that most of these students do not have a clear understanding about the Ph.D. admission process at US Universities.
 This both makes the US admission system confusing, which discourages students in applying, and far reached, which makes it appears difficult to get accepted, e.g., compared to the Ph.D. programs at other universities elsewhere.  
 
-The following compilation of advice represents my **personal** opinions and recommendations.  I've customized it for *Vietnamese* students as I have interacted and mentored many of them.  But these information should be applicable for general *international* students applying for Computer Science Ph.D. in the U.S. If you have suggestions or comments,  create a [Github issue](https://github.com/dynaroars/dynaroars.github.io/issues) for discussion. 
+The following compilation of advice represents my **personal** opinions and recommendations.  I've customized them for *Vietnamese* students as I have interacted and mentored many of them.  However, they should be applicable in general to *international* students interested in applying for Computer Science Ph.D. in the U.S. 
+
+If you have suggestions or comments,  create a [Github issue](https://github.com/dynaroars/dynaroars.github.io/issues) for discussion. 
 
 # Funding and Should you apply? 
 First and most importantly, I want to emphasize Ph.D. students in CS *do not* have to worry about funding, especially at an R1 universities in the US.  If you get in, then almost certainly you will have funding to support your study.  This should *at least* overs tuituion (you don't need to pay for tuition), health insurance (you get free health insurance), and 9-month stipend (you get a monthly salary).  Depending on the universities, you might even get summer salary and other stuff.
