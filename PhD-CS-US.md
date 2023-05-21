@@ -53,7 +53,7 @@ A letter from a internationally recognized research will help a lot.  That's jus
 
 While you might not be able to get good LoRs or change where your go to school, you have control of your personal statement!  And you know we will read it, so write it well.  Another reason for having a well-written LOR is that it allows us to evaluate how you communicate, which is very important in research.  Moreover, it is important because if you need (GTA) funding, it will provide evidence that you can teach and communicate with students.
 
-There are many guides on writing research statement so I will not talk too much about it. In short, convince us that you can do research through your previous/current experience, e.g., if you work on some projects, talk about it.  
+There are many guides on writing research statement (e.g., this [one](https://chrisblattman.com/blog/2022/01/11/phd-applicants-writing-your-statement-of-purpose/)), so I will not talk too much about it. In short, convince us that you can do research through your previous/current experience, e.g., if you work on some projects, talk about it.  
 
 Finally, this is something that very easy to do, but is missed by many applicants:  *customize the statement* for the school you're applying to, e.g., why do you apply there ?  name some professors who you're interested in working with (this might help your letter get sent to them). Be careful not to send wrong statement to wrong school or mixing facts (e.g., talking about school X but mentioned wanting to work with profs. at school Y).  I have seen such statements more time that I should. 
 
@@ -95,8 +95,18 @@ Don’t go anywhere that doesn’t give you guaranteed funding for at least the 
 
 Think about where you can live in America (city vs rural, midwest vs coastal).  Foreign students don’t usually know anything about American geography, nor do they usually care.  That is probably a good policy.  This can be more important to domestic students.   If you have a family/kids you should look at what kind of support the college has for housing, health care, child care etc.
 
-That should about cover it.  Yes, you should apply to UMass, but no, I cannot make any promises, nor can I really estimate whether you would get in.  There are just a lot of variables at work.
+
+
+That's it. Wish you the best of luck. And if you follow these advice, you will at least have a good chance at GMU (see [why you want to study at GMU here](https://github.com/dynaroars/dynaroars.github.io/wiki/About-GMU)). 
+
+
 
 # Links
 
 - https://emeryberger.com/admission-notes/
+- https://www.elsevier.com/connect/9-things-you-should-consider-before-embarking-on-a-phd
+- https://grad.uchicago.edu/wp-content/uploads/2019/08/Applying-to-PhD-Programs-Guide-2019.pdf
+- https://www.pathwaystoscience.org/pdf/CIC_GradSchoolGuide.pdf
+- https://www.science.org/content/article/applying-phd-these-10-tips-can-help-you-succeed
+- https://chrisblattman.com/blog/2022/03/25/faqs-on-phd-applications/
+- 
