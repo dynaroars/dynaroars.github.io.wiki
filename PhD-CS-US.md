@@ -80,6 +80,15 @@ In general, even if you have good grades from known school and high standard sco
 - Asking professors if they can get in or if they take students.  
 > Many international students will write professors asking if they can get in, or if they are taking students.  They will almost certainly never answer you and it isn’t very helpful to write them.  I get piles of email from India and China and I ignore almost all of it.  We have 700-800 students applying each year and we take <70.  After you are accepted, you *should* email professors asking about working with them etc.  At that point, they should be willing to talk to you.
 
+- How long for a CS Ph.D. in US ?
+> 5-6 years on avg. 
+
+- Does having an MS help?
+> May be if your MS gives research experience.  But not having an MS does not hurt either.  Nowadays it is normal for students with bachelor degrees apply directly to Ph.D. in CS. 
+
+
+
+
 # After you get in:
 
 Don’t go anywhere that doesn’t give you guaranteed funding for at least the first year.  This will include free (waived) tuition and fees and a stipend that will be $20-25k/year.  This is enough to live a comfortable student life in most places in America.   Pay attention to how much health care costs, it can be rather expensive, but the “student” health care is usually fine.  Some places, for instance some unnamed top schools, will admit lots of students with no money.  Do not be lured by a big name school that has no money for you.  That is a huge mistake.
