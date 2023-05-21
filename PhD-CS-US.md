@@ -28,16 +28,19 @@ Ultimately, the primary objective of admissions committees is to evaluate if the
 
 ## Research ability.  
 
-The best and most common evidence for research is having *published papers* in good international conferences and respected journals.
+The most common and effective evidence for research is having *published papers in good international conferences and respected journals*.
     - What confs or journals should you aim for?  The surprising answer, at least for Vietnamese students, is that it's probably not the one you often hear about. For example I've heard lots of mentionings about Q1 or Scopus, which unfortunately most CS faculty in the US probably do not know what they are.
-    - For examples of top CS conferences, see CSRankings, which can be quite controversial in its methods of ranking scores, but in general is well-known and most top researchers would publish at these venues or know about their reputation.
-    - Contributions made to local conferences do not carry as much weight.  Publishing in a Vietnamese or Non-English journals and conferences also do not help.  Simply because we do not know about the quality of these work.  Same thing with working at a local companies.
+    - For examples of top CS conferences, see [CSRankings](https://www.csrankings.org). Most top researchers would publish at these venues or know about their reputation.  While CSRankings can be controversial in its methods of ranking scores, but it is quite well-known and is transparent in what it does, which is unlike rankings such as US News (e.g., do you know how US News calculate their rankings? Neither do we). 
+    - Contributions made to local conferences help, but do not carry as much weight.  Publishing in a Vietnamese or Non-English journals and conferences also do not help.  Simply because we do not know about the quality of these work.
     - I understand that most Vietnamese students (even professors) do not have the opportunities to publish in these places, so general IEEE/ACM/USENIX confs/journals would suffice.
+		
 
-Work or internships experiences at renowned research laboratories (e.g., Microsoft Research --- which is not in Vietnam) help a lot! 
+Just like with publication, Work or internship experiences at renowned research laboratories (e.g., Microsoft Research --- which is not in Vietnam) help a lot! 
+	- However, just like with unknown venues for publications, working at a local companies doesn't help much.
     - Top research places in Vietnam, e.g., VinAI, unfortunately are still relatively unknown to most universities in the US.  It's getting more well-known though, but do not assume US faculty know about them, i.e., you should explicit say something about them in your statement. 
-  
 Finally, for research that requires "building" stuff, competing in top international programming competition helps!
+
+Where is the place to show your research experience, in your CV and more importantly, your [research statement](#your-research-statement).
 
 ## Letters of recommendation (LoRs). 
 
@@ -49,20 +52,21 @@ A letter from a internationally recognized research will help a lot.  That's jus
 > PhD Admission committee takes LoRs very seriously and we read them carefully.  For me personally, it's better to have a good personalized letter about your own research ability from someone who is less well-known than a generic/weak letter from a well-known person. 
 
 
-## Your research statement.  
+## Your research (personal) statement.  
 
-While you might not be able to get good LoRs or change where your go to school, you have control of your personal statement!  And you know we will read it, so write it well.  Another reason for having a well-written LOR is that it allows us to evaluate how you communicate, which is very important in research.  Moreover, it is important because if you need (GTA) funding, it will provide evidence that you can teach and communicate with students.
+While you might not be able to get good LoRs or change [where your go to school](#your-school), you have control of your statement!  And you know we will read it, so write it well.  Another reason for having a well-written LOR is that it allows us to evaluate how you communicate, which is very important in research.  Moreover, it is important because if you need (GTA) funding, it will provide evidence that you can teach and communicate with students.
 
 There are many guides on writing research statement (e.g., this [one](https://chrisblattman.com/blog/2022/01/11/phd-applicants-writing-your-statement-of-purpose/)), so I will not talk too much about it. In short, convince us that you can do research through your previous/current experience, e.g., if you work on some projects, talk about it.  
 
 Finally, this is something that very easy to do, but is missed by many applicants:  *customize the statement* for the school you're applying to, e.g., why do you apply there ?  name some professors who you're interested in working with (this might help your letter get sent to them). Be careful not to send wrong statement to wrong school or mixing facts (e.g., talking about school X but mentioned wanting to work with profs. at school Y).  I have seen such statements more time that I should. 
 
-> For me I always read the research statement first and then LoRs. If I am persuaded by then, I would not care much about other factors and advocate for acceptance.  If I am not convinced, then I will likely recommend rejection.
+> For me I always read the research statement first and then LoRs. If I am persuaded by then, I would skim over other factors and advocate for acceptance (unless I see something so bad in other parts).  If I am not convinced, then I will likely recommend rejection (unless I see something standout in other parts).
 
-## The college you went to. 
+## Your school
 
-Unfortunately, US faculty likely will not know much about the top schools in Vietnam or many other countries.  And top Vietnamese universities also don't do much to help.  For example, XYZ, perhaps the best science and tech university in Vietnam, is ranked 400 in US News and not in CSRanking database. More
+Attending top universities (e.g., the top 20 in US Rankings) help a lot. However, most universities in Vietnam, even the very top ones, are unknown to outsiders. Part of the reason is that "top" Vietnamese universities aren't really active in research, e.g., faculty do not publish in the top venues. For example, Bach Khoa Hanoi, perhaps the best science and tech university in Vietnam, is not in CSRanking database and ranked 400+ in US News.
 
+So US faculty likely will not know much about the top schools in Vietnam or many other countries and just treat your school as "unknown foreign" (if your school is well-known, then it is "top foreign"). 
 
 > I've created a document containing the top schools in several countries and share it with other PhD addmission committees. 
 
@@ -76,6 +80,9 @@ In general, even if you have good grades from known school and high standard sco
 > Faculty will simply evaluate grades from schools they don't know as "good grades but from unknown schools" 
 
 # Miscs
+
+<!-- - Being stand out -->
+
 
 - Asking professors if they can get in or if they take students.  
 > Many international students will write professors asking if they can get in, or if they are taking students.  They will almost certainly never answer you and it isn’t very helpful to write them.  I get piles of email from India and China and I ignore almost all of it.  We have 700-800 students applying each year and we take <70.  After you are accepted, you *should* email professors asking about working with them etc.  At that point, they should be willing to talk to you.
