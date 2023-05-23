@@ -17,16 +17,15 @@ Second, I believe that applying to a good US university is not any harder than a
 # Application 
 
 **How is your application evaluated?** 
-After you submit your Ph.D. application (usually in mid-December), it will be reviewed by a Ph.D. admission committee consisting of faculty members in Computer Science. Each application is typically reviewed by about three faculty members who assess various aspects, such as transcripts and letters of recommendation, to reach a consensus about your case.
+After you submit your Ph.D. application (usually in mid-December), it will be first screened for general requirements (e.g., did you submit things that are required, did you pay application fee etc).  And then it will be reviewed by a Ph.D. admission committee consisting of faculty members in the department. Each application is typically reviewed by about three faculty members who assess various aspects, such as transcripts and letters of recommendation, to reach a consensus about your case.
 
-> At GMU, we typically decide that a candidate is either (i) accepted with funding (GTA or GRA) or (ii) rejected.  In other words, either we accept you with full funding, or we don't.  In some rare cases, we accept you with no funding because you have funding on your own (e.g., you are supported by your government or have external grants).  Also, we justify our decision with a short summary about your application and in it list strengths (e.g., well-known undergrad school) and weaknesses (e.g., weak LoRs). 
+> At GMU, we usually decide that a candidate is either (i) accepted with funding (GTA or GRA) or (ii) rejected.  In other words, either we either accept you with full funding, or we don't.  In some rare cases, we accept you with no funding because you have funding on your own (e.g., you are supported by your government or have external grants).  Also, we justify our decision with a short summary about your application and in it list strengths (e.g., well-known undergrad school) and weaknesses (e.g., weak LoRs). 
 
-> It is worth noting that most Ph.D. committee members are *new assistant professors*.  This is designed to give junior faculty, which typically don't have students yet), opportunities to recruit students. The chair of the committee will be a tenured/senior faculty, but they typically will not review your papers and instead assign it to other committee members. So, keep that in mind.
+> It is worth noting that most Ph.D. committee members are *new assistant professors*.  This is designed to give junior faculty, who don't have students yet, the opportunities to recruit students. The chair of the committee will be a tenured/senior faculty, but they typically will not review your papers and instead assign it to other committee members. So, keep that in mind.
 
 The primary focus of the admissions committee is to *evaluate your background and interest in research* since a Ph.D. in Computer Science is a research degree. To assess your research capability, they consider several key indicators:
 
 ## Research ability.  
-
 
 The most effective evidence of research ability is having published papers in reputable international conferences and journals. It's important to aim for the top conferences in your field, which you can find on places such as CSRankings, designed specifically to help PhD applicants. Local conferences and non-English journals or conferences do not carry as much weight since their quality is often unknown to US faculty.  However, I understand that most Vietnamese students (even professors) do not have the opportunities to publish in top places, so general IEEE/ACM/USENIX confs/journals would suffice.
 
@@ -56,20 +55,21 @@ Finally, this is something that very easy to do, but is missed by many applicant
 
 ## Your school
 
-Attending top universities (e.g., the top 20 in US Rankings) help a lot. However, most universities in Vietnam, even the very top ones, are unknown to outsiders. Part of the reason is that "top" Vietnamese universities aren't really active in research, e.g., faculty do not publish in the top venues. For example, Bach Khoa Hanoi, perhaps the best science and tech university in Vietnam, is not in CSRanking database and ranked 400+ in US News.
+Attending top universities (e.g., the top 20-3- in CSRankings) help a lot. However, most universities in Vietnam, even the very top ones, are unknown to outsiders. Part of the reason is that top Vietnamese universities aren't really active in research, e.g., faculty do not publish in the top international conferences. For example, Bach Khoa Hanoi, perhaps the best science and tech university in Vietnam, is not in CSRanking database or rank really low in other sources. 
 
 So US faculty likely will not know much about the top schools in Vietnam or many other countries and just treat your school as "unknown foreign" (if your school is well-known, then it is "top foreign"). 
 
-> I've created a document containing the top schools in several countries and share it with other PhD addmission committees. 
-
+> I've created a document containing the top schools in several countries and share it with other PhD admission committees. 
 
 ## Grades/GREs.
 
-Unless your school is well-known, having top grades usually will not help. This is simply because we cannot evaluate them.  However, if you have low grades, then that will be a huge minus point.  This is actually a big issue for students in top universities in Vietnam (and probably in many other top schools) where the competition is so high that even students that ranked low are still very good.  So what to do with this?  well, apply to a place with a Vietnamse faculty! Otherwise you should put a note about this in your statement.
+Having good grades in related courses is important, but of course not as important as other things such as LOR and statements above.  However, in general, unless your school is well-known, having top grades/ranks usually will not help. This is simply because we cannot evaluate them.  This is actually a big issue for students in top universities in Vietnam where the competition is so high that even students that ranked low are still very good.  So what to do with this?  well, apply to a place with a Vietnamse faculty! Otherwise you should put a note about this in your statement.
 
-In general, even if you have good grades from known school and high standard scores, they still might not help much (unless you're from the very top schools that we know about). This simply is because many applicants have good grades and scores. Moreover, many faculty will argue that grades and scores do not really correlate to research capabilities and often overlook that.   In short, what this means is that do not worry if your grades are not very high (as long as it's not extremely low, we don't really care). 
+Not that while having good grades at unknown school does not help, having bad grades will generally hurt your case (unless your LoRs or statements give proper explaination). This is especially true if you have bad grades in CS/Math/Engineering courses.
 
-> Faculty will simply evaluate grades from schools they don't know as "good grades but from unknown schools" 
+Most CS programs in the US no longer require GREs, so you don't need to take them unless you think it will help prove something.  You do need to take some standarized English test.  Just do well enough to pass minimum requirement set by the university.  
+
+> I typically just scan over your transcripts looking for "bad" grades in related courses.  If you have very good grades from top schools that I know, I will also put a note on it. 
 
 # Miscs
 
@@ -77,7 +77,7 @@ In general, even if you have good grades from known school and high standard sco
 
 
 - Asking professors if they can get in or if they take students.  
-> Many international students will write professors asking if they can get in, or if they are taking students.  They will almost certainly never answer you and it isn’t very helpful to write them.  I get piles of email from international student and I ignore almost all of it.
+> Many international students will write professors asking if they can get in, or if they are taking students.  Unlikely anyone will reply to such email because the short answer is we simply cannot evaluate your profile ourselves, it needs to go to the whole committee as explained. Even if a professor is seeking for students (almost everyone is looking for good students), they simply cannot take one in without going through the application process.
 
 - How long for a CS Ph.D. in US ?
 > 5-6 years on avg. 
