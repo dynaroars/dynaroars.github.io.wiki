@@ -1,8 +1,8 @@
-Having been involved in Ph.D. admissions for many years and having numerous discussions with international students interested in Ph.D. programs in Computer Science in the US, I've realized that most of these students lack a clear understanding of the admission process at US universities. This confusion not only discourages students from applying but also creates the perception that getting accepted is difficult compared to Ph.D. programs in other universities.
+Having been involved in Ph.D. admissions for many years and having numerous discussions with international (especially Vietnamese) students interested in Ph.D. programs in Computer Science in the US, I've realized that many international students lack a clear understanding of the admission process at US universities. This confusion not only discourages students from applying but also creates the perception that getting accepted is difficult compared to Ph.D. programs in other universities.
 
-In the following I want to share my personal opinions and recommendations for /Vietnamese/ students, although they can be useful for international students in general who are interested in applying for a Ph.D. in Computer Science in the US.
+So I want to share my personal opinions and recommendations for international students who are interested in applying for a Ph.D. in Computer Science in the US. While I wrote this with Vietnamese applicants in mind, my observation and advice should be applicable to general international students. 
 
-If you have suggestions or comments, feel free to create a [Github issue](https://github.com/dynaroars/dynaroars.github.io/issues) for discussion. 
+If you have suggestions or comments, feel free to create a [Github issue](https://github.com/dynaroars/dynaroars.github.io/issues) for discussion.
 
 # Funding and Should you apply? 
 
