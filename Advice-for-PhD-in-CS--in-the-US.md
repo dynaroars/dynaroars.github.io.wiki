@@ -10,7 +10,7 @@ First and foremost, I want to emphasize that Ph.D. students in Computer Science 
 
 > at GMU, in addition to the usual tuition waiving and health insurance, admitted students are guaranteed with a GTA stipend (graduate teaching assistantship) which is $28K/9-month for 4 years and a 3-month summer salary ($9K, so $37K first year).
 
-Second, I want to assure you that US universities welcome international students, and the admission process is not any harder than at good schools in other countries. If you think you have a chance at schools in other countries, then you surely have a chance in the US as well.
+Second, I believe that applying to a good US university is not any harder than at good schools in other countries. If you think you have a chance at schools in other countries, then you surely have a chance in the US as well.
 
 > One of the reasons I create this post is that several CS faculty has asked me to help recruit Vietnamese students. In general the number of CS Ph.D applications to universities in the US is very low (compared to other countries such as India and China) and I personally would like to see more applications from Vietnam.  
 
