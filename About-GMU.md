@@ -9,7 +9,6 @@
 
 
 # Why CS@GMU ?
-> Summaries of main attraction points for CS@GMU
 
 ## For Faculty Candidates
 - Reputation, quality, size steadily increase
