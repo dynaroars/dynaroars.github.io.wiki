@@ -56,9 +56,7 @@ Finally, this is something that very easy to do, but is missed by many applicant
 
 ## Your school
 
-Attending top universities (e.g., the top 20 in US Rankings) help a lot. However, most universities in Vietnam, even the very top ones, are unknown to outsiders. Part of the reason is that "top" Vietnamese universities aren't really active in research, e.g., faculty do not publish in the top venues. For example, Bach Khoa Hanoi, perhaps the best science and tech university in Vietnam, is not in CSRanking database and ranked 400+ in US News.
-
-So US faculty likely will not know much about the top schools in Vietnam or many other countries and just treat your school as "unknown foreign" (if your school is well-known, then it is "top foreign"). 
+Attending top universities help a lot. However, most universities in Vietnam, even the top ones, are unknown to outsiders. Part of the reason is that Vietnamese universities aren't really active in the international research community, e.g., faculty do not publish in the top venues.  So US faculty likely will not know much about the top schools in Vietnam or many other countries and just treat your school as "unknown foreign" (if your school is well-known, then it is "top foreign"). 
 
 > I've created a document containing the top schools in several countries and share it with other PhD addmission committees. 
 
