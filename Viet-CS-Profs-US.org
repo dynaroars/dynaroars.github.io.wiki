@@ -1,7 +1,7 @@
 #+HTML_HEAD: <link rel="stylesheet" href="https://dynaroars.github.io/files/org.css">
 
  - *Goal*: for students interested in pursuing a Ph.D. in Computer Science in the US under the guidance of a Vietnamese prof. Here's a [[https://raw.githubusercontent.com/nguyenthanhvuh/phd-cs-us/main/demystify.pdf][document]] that can help demystify the PhD Admission process in the US.  
- - *Inclusion Criteria*:  Vietnamese, full-time (tenured/tenure-track), and can *soley advise* Ph.D students in Computer Science.  Similar to the [[https://csrankings.org/faq.html][inclusion criteria]] at [[https://csrankings.org][CSRankings.org]]
+ - *Inclusion Criteria*:  Vietnamese, full-time (tenured/tenure-track), and can *solely advise* Ph.D students in Computer Science.  Similar to the [[https://csrankings.org/faq.html][inclusion criteria]] at [[https://csrankings.org][CSRankings.org]]
  - To *add/modify* people or details, please create a [[https://github.com/dynaroars/dynaroars.github.io/issues][Github issue]].
  - *New*: [[https://www.facebook.com/groups/845525936551339][Facebook group]] for Viet Faculty in CS in the US
 
