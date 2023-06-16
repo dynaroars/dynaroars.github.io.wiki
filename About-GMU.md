@@ -6,13 +6,11 @@
 
 ![Nguyen Engr building](https://dynaroars.github.io/files/nguyen-engr.jpg)
 
-
-
 # Why CS@GMU ?
 
 ## For Faculty Candidates
 - Reputation, quality, size steadily increase
-  - CSRankings: 70 in before 2020,  60 in '21, 50 in '22, 33 in '23
+  - CSRankings: 70 in before 2020,  60 in '21, 50 in '22, 32 in '23
   - Faculty: double in size in past 3 years (78 total, 38 were new '20--'22)
   - Generous Ph.D. stipend: help recruit top students!
 - [Close to](#Places) funding agencies NSF, DoD, NIH and industries
@@ -37,7 +35,7 @@
     - cybersecurity, cryptography, systems and networks, machine learning and data mining, artificial intelligence, robotics, mobile computing, natural language processing, theory, databases, bioinformatics, computer graphics, computer vision, HCI, and software engineering 
   - [Awards](https://cs.gmu.edu/about/faculty-awards/)
     - 7 Fellows (ACM, IEEE, etc)
-    - 24 NSF CAREER and Young Investigator Awards
+    - 25 NSF CAREER and Young Investigator Awards
   - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
 
@@ -78,7 +76,6 @@
   - Full Tuition / Health Insurance / other benefits typical for R1 universities
 - *GRA*: depending on advisor but at a minimum as good as GTA (usually better)
   - Overhead/Indirect: 58.9% (of MTDC). In short, about 70K / Ph.D. student
-  - See [this link](#example-budget) for details on tuition, insurance, indirect etc at GMU
 
 # PhD Application Info
 - 2 LoRs
@@ -220,37 +217,6 @@
   - [GMU CS Fast Facts](https://cs.gmu.edu/about/fast-facts/)
   - [2022 recruit from Xiaokuan](https://mainarke.github.io/ad/Fall22English.html)
 
-
-## Example Budget
-> Example budget of a Ph.D. student in CS at GMU.  Using stipend and tuition rate in 2023. Conference Registration and Travel are estimates.
-> It is also **very likely** that GMU faculty won't have to pay student tuition starting Fall 2025, when this happens then we can take out  Tuition and total cost is 46.5K.  
-
-| Budget                                 | Cost    |                                                                                           |
-|----------------------------------------|---------|-------------------------------------------------------------------------------------------|
-| GRA (9-month)                          | 28K     |                                                                                           |
-| GRA (summer)                           | 9K      | 3-month, 20hrs/week                                                                       |
-| Fringe Benefits (7.3%)                 | 0       | for faculty mostly (non-wage expenses such as social security, medicare)                  |
-| **Total Salary**                       | 37K     |                                                                                           |
-| Health Insurance                       | 3K      | Full year                                                                                 |
-| Tuition (In-State) for Fall and Spring | 15K     | ($680/ Credit + $150/Student Fee/ Credit)* 9 credits = $7470 ($6120 + $1350) per semester |
-| **Total**                              | 18K     | Full year tuition + insurance                                                             |
-| Total Materials & Supplies             | 0       |                                                                                           |
-| Conference Registration                | 500     |                                                                                           |
-| International Travel                   | 1.8K    |                                                                                           |
-| Domestic Travel                        | 700     |                                                                                           |
-| **Total Travel**                       | 3K      |                                                                                           |
-| Total **Direct** Cost                  | 58K     | Salary 37K + Travel 3K  + Health 3K + Tuition 18K                                         |
-| F & A (MTDC)                           | 21K     | Direct Cost - GRA Salary                                                                  |
-| Total **Indirect** Cost                | 12K     | **58.9%** of MTDC                                                                         |
-| **Total** (Direct + Indirect)          | **70K** |                                                                                           |
-
-
-- F & A = Facilities & Administrative Cost Base 
-- MTDC = Modified Total Direct Cost 
-
-
-### Links
-- https://osp.gmu.edu/faqs/
 
 
 ## Standard Tests Waiver-Eligible Countries
