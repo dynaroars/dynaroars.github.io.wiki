@@ -118,7 +118,8 @@
 - Industry
   - Amazon
     - AWS (Herdon VA, 30 mins)
-    - [Amazon HQ](https://www.amazon.jobs/en/locations/arlington) (Arlington VA, 30 mins)
+    - [Amazon HQ2](https://www.amazon.jobs/en/locations/arlington) (Arlington VA, 30 mins)
+      - is [now opened](https://www.cnbc.com/2023/06/19/why-amazon-built-hq2-and-how-covid-pandemic-reshaped-it.html)
   - [Upcoming Boeing HQ](https://www.washingtonpost.com/dc-md-va/2022/05/14/boeing-headquarters-move-arlington-chicago/) (Arlington VA, 30 mins)
   - Capital One
   - MITRE
@@ -155,7 +156,7 @@
 - Miscs
   - White House (30 mins)
 
-# Health & Life Quality & Travel
+# Health & Life Quality & Others
 - Healthiest College town
    - Fairfax, VA (home of GMU) [#2 healthiest college town](https://brokescholar.com/americas-healthiest-college-towns) in US 
    - #1 is College Park, MD (UMD), #3 is Berkeley, CA (UC-Berkeley)
@@ -195,6 +196,7 @@
      - completed 335,489+ orders
        - 39,828 coffees delivered.
        - most popular item is Steak ‘N Shake’s The Original Double ‘N Fries (ordered 13,637 times!)
+    - VA is the [most patriot state](https://wallethub.com/edu/most-patriotic-states/13680) in the US (based on Military Enlistees/Veterans and Voters)
    - VA is known as the **Mother of Presidents** 
      - 8 total: George Washington, Thomas Jefferson, James Madison, James Monroe, William Henry Harrison, John Tyler, Zachary Taylor, and Woodrow Wilson
      - also known as the "Birthplace of a Nation"
