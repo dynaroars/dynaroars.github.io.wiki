@@ -196,7 +196,7 @@
      - completed 335,489+ orders
        - 39,828 coffees delivered.
        - most popular item is Steak ‘N Shake’s The Original Double ‘N Fries (ordered 13,637 times!)
-    - VA is the [most patriot state](https://wallethub.com/edu/most-patriotic-states/13680) in the US (based on Military Enlistees/Veterans and Voters)
+   - VA is the [most patriot state](https://wallethub.com/edu/most-patriotic-states/13680) in the US (based on Military Enlistees/Veterans and Voters)
    - VA is known as the **Mother of Presidents** 
      - 8 total: George Washington, Thomas Jefferson, James Madison, James Monroe, William Henry Harrison, John Tyler, Zachary Taylor, and Woodrow Wilson
      - also known as the "Birthplace of a Nation"
