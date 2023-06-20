@@ -33,6 +33,7 @@ https://www.sait.samsung.co.kr/saithome/about/collabo_overview.do
 | NASA Space Technology Research Fellowship                                 | Feb                         | https://www.nasa.gov/directorates/spacetech/strg/graduate-fellowship-program/          |
 | National GEM Consortium Fellowship                                        | Nov                         | https://www.gemfellowship.org/                                                         |
 | Schlumberger Foundation Faculty for the Future Fellowship                 | Nov                         | https://www.fftf.slb.com/Apply-to-FFF/How-to-Apply                                     |
+| AAAS Science & Technology Policy Fellowship.                              | Nov                         | https://www.aaas.org/programs/science-technology-policy-fellowships         |
 
 ## Industrial
 
