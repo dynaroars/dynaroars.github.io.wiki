@@ -46,7 +46,7 @@
 | [[https://thu-d-nguyen.cs.rutgers.edu/][Thu Duc Nguyen]]    | Rutgers University                  | Computer Architecture     |
 | [[https://personal.utdallas.edu/~tien.n.nguyen/index.html][Tien Nguyen]]       | University of Texas-Dallas          | SE                        |
 | [[https://bioinformatics.cse.unr.edu//home/][Tin Nguyen]]        | University of Nevada-Reno           | Bioinformatics            |
-| [[https://ksuweb.kennesaw.edu/~tnguy360/][Tu Nguyen]]         | Kennesaw State University           | Networking, Cybersecurity |
+| [[https://ksuweb.kennesaw.edu/~tnguy360/][Tu Nguyen]]         | Kennesaw State University           | Quantum Networking & Computing |
 | [[https://scholar.google.com/citations?user=bpqJ-N0AAAAJ][Tung Nguyen]]       | Auburn University                   | SE                        |
 | [[http://wsslab.org/vpnguyen/][VP (Phuc) Nguyen]]  | University of Texas-Dallas          | Wireless Networks         |
 | [[http://dept.stat.lsa.umich.edu/~xuanlong][XuanLong Nguyen]]   | University of Michigan              | Statistics                |
