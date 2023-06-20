@@ -48,7 +48,7 @@
 | [[https://bioinformatics.cse.unr.edu//home/][Tin Nguyen]]        | University of Nevada-Reno           | Bioinformatics            |
 | [[https://ksuweb.kennesaw.edu/~tnguy360/][Tu Nguyen]]         | Kennesaw State University           | Quantum Networking & Computing |
 | [[https://scholar.google.com/citations?user=bpqJ-N0AAAAJ][Tung Nguyen]]       | Auburn University                   | SE                        |
-| [[http://wsslab.org/vpnguyen/][VP (Phuc) Nguyen]]  | University of Texas-Dallas          | Wireless Networks         |
+| [[http://wsslab.org/vpnguyen/][VP (Phuc) Nguyen]]  | University of Massachusetts-Amshert           | Wireless Networks         |
 | [[http://dept.stat.lsa.umich.edu/~xuanlong][XuanLong Nguyen]]   | University of Michigan              | Statistics                |
 | [[https://www.cis.upenn.edu/~linhphan/][Linh Phan]]         | University of Pennsylvania          | Embedded System           |
 | [[https://academic.udayton.edu/PhuPhung/][Phu Phung]]         | University of Dayton                | Security                  |
