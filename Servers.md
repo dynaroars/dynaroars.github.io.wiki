@@ -15,7 +15,7 @@ sources list). You can download and install anything in your local/home director
      - 64GB RAM
      - Nvidia RTX 3080 Ti 12GB RAM
 
-   - This system is ideal for experiments that need very fast CPU (but do not require lots of core) and special GPU usage .
+   - This system is ideal for experiments that need very fast CPU (but not lots of core) and fast GPU.
 
 1. 🦖 **DYNAROARS** (*lli-debu.me, port 5022*)
 
