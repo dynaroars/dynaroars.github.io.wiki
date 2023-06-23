@@ -1,6 +1,5 @@
-🖥️ Servers for Dynaroars' members and collaborators
-
-# Servers
+# 🖥️ Servers for Dynaroars Lab
+## Servers Specs
 Our group has _two_ servers. They will _always_ run
 GNU/Linux [Debian](https://www.debian.org) Stable.
 
@@ -27,13 +26,13 @@ sources list). You can download and install anything in your local/home director
    - This system is ideal for projects that can leverage many cores and specialized GPU.
    ![DYNAROARS](files/dynaroars.jpeg)
 
-#  Getting an account
+##  Getting an account
 
 - To get an account on the server, send us a request and your **SSH public key** (for _password-less_ log in)
 - After your account is created, we will send you information to log in.
   This includes your username USERNAME and instructions to log in
 
-# Log in
+## Log in
 
 - Do the following on your machine that has the SSH public key you sent:
   - You can simply type `ssh USERNAME@HOSTNAME -p PORTNUMBER` and you
@@ -60,8 +59,9 @@ Host DYNAROARS
 ```
 Now you can type `ssh DYNAROARS` to log in. Note in this example we use `IdentifyFile` to specify a specific ssh public key.  This is useful if you have lots of public keys.
 
-# Useful stuff
-## Copying files to the server
+## Useful stuff
+### Copying files to the server
+
 If you have added the server to your ssh config as above, then you can simply use the following command to copy stuff to your home directory:
 ```
 scp <local_file> DYNAROARS:~
@@ -72,7 +72,8 @@ If you do not wish to add the server to your ssh config, use the command below (
 scp -P <port_number>  <local_file> <you_username>@lli-debu.me
 ```
 
-## Others
+### Others
+
 - You can use an IDE such as `VSCode` to do remote development on these
   servers (just connect to the server via the builtin remote login
   method in VSCode). You can also use other editors that support remote
