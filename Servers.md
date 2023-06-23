@@ -18,7 +18,7 @@ sources list). You can download and install anything in your home (local) direct
 
 1. 🦖 **DYNAROARS** (*lli-debu.me, port 5022*)
 
-   - Lenovo ThinkStation
+   - Lenovo ThinkStation P620
      - CPU: 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX)
      - Graphic: Nvidia RTX 4090 RTX 24GB RAM
      - Memory: 128GB RAM
