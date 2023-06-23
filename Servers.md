@@ -1,32 +1,31 @@
 # 🖥️ Servers for Dynaroars Lab
+
 ## Servers Specs
-Our group has _two_ servers. They will _always_ run
-GNU/Linux [Debian](https://www.debian.org) Stable.
+
+Our lab has **two** servers. They will **always** run
+GNU/Linux [Debian](https://www.debian.org) **Stable**.
 
 > **DO NOT** install any thing other than Debian stable packages to these computers (e.g., **do not mix unstable or new repositories** to `apt`
-sources list). You can download and install anything in your local/home directory. If in doubt, contact us.
-
+sources list). You can download and install anything in your home (local) directory. If in doubt, contact us.
 
 1. 👽 **ALIENWARE** (*lli-debu.me, port 7022*)
 
    - Alienware Aurora
-     - 16 cores, 24 threads, 5.20GHz (Intel 12th Gen Core i9-12900KF)
-     - Nvidia RTX 3080 Ti 12GB RAM
-     - 64GB RAM
-     - Nvidia RTX 3080 Ti 12GB RAM
-
+     - CPU: 16 cores, 24 threads, 5.20GHz (Intel 12th Gen Core i9-12900KF)
+     - Graphic: Nvidia RTX 3080 Ti 12GB RAM
+     - Memory: 64GB RAM
    - This system is ideal for experiments that need very fast CPU (but not lots of core) and fast GPU.
 
 1. 🦖 **DYNAROARS** (*lli-debu.me, port 5022*)
 
    - Lenovo ThinkStation
-     - 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX)
-     - Nvidia RTX 4090 RTX 24GB RAM
-     - 128GB RAM
+     - CPU: 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX)
+     - Graphic: Nvidia RTX 4090 RTX 24GB RAM
+     - Memory: 128GB RAM
    - This system is ideal for projects that can leverage many cores and specialized GPU.
    ![DYNAROARS](files/dynaroars.jpeg)
 
-##  Getting an account
+## Getting an account
 
 - To get an account on the server, send us a request and your **SSH public key** (for _password-less_ log in)
 - After your account is created, we will send you information to log in.
@@ -39,7 +38,7 @@ sources list). You can download and install anything in your local/home director
     should automatically log in
   - Or, you can add the following to your `~/.ssh/config` file
 
-```
+``` txt
 Host SomeName
     Hostname HOSTNAME
     Port PORTNUMBER
@@ -50,25 +49,29 @@ After this, you can type `ssh SomeName` from the command line to automatically l
 
 Here's a concrete example
 
-```
+``` txt
 Host DYNAROARS
      HostName lli-debu.me
      Port 5022
      User guestz
      IdentityFile ~/.ssh/NAMEKEY
 ```
+
 Now you can type `ssh DYNAROARS` to log in. Note in this example we use `IdentifyFile` to specify a specific ssh public key.  This is useful if you have lots of public keys.
 
 ## Useful stuff
+
 ### Copying files to the server
 
 If you have added the server to your ssh config as above, then you can simply use the following command to copy stuff to your home directory:
-```
+
+``` sh
 scp <local_file> DYNAROARS:~
 ```
 
 If you do not wish to add the server to your ssh config, use the command below (the ```-P``` flag is **case-sensitive**!):
-```
+
+``` sh
 scp -P <port_number>  <local_file> <you_username>@lli-debu.me
 ```
 
@@ -81,4 +84,3 @@ scp -P <port_number>  <local_file> <you_username>@lli-debu.me
 - Do take advantage of the multicores these machine have. Most
   programming languages support multiprocessing (e.g., `Python`) and can
   significantly reduce program runtime.
-
