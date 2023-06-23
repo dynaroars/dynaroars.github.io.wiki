@@ -9,20 +9,23 @@ sources list). You can download and install anything in your local/home director
 
 
 1. 👽 **ALIENWARE** (*lli-debu.me, port 7022*)
+
    - Alienware Aurora
      - 16 cores, 24 threads, 5.20GHz (Intel 12th Gen Core i9-12900KF)
-     - 64GB RAM.
-   - This system is ideal for experiments that need very fast CPU but do not require lots of core or special GPU usage .
+     - Nvidia RTX 3080 Ti 12GB RAM
+     - 64GB RAM
+     - Nvidia RTX 3080 Ti 12GB RAM
+
+   - This system is ideal for experiments that need very fast CPU (but do not require lots of core) and special GPU usage .
 
 1. 🦖 **DYNAROARS** (*lli-debu.me, port 5022*)
+
    - Lenovo ThinkStation
      - 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX)
+     - Nvidia RTX 4090 RTX 24GB RAM
      - 128GB RAM
-     - Nvidia RTX 3080 Ti 12GB RAM
    - This system is ideal for projects that can leverage many cores and specialized GPU.
-
-
-   ![GMU](files/dynaroars.jpeg)
+   ![DYNAROARS](files/dynaroars.jpeg)
 
 #  Getting an account
 
