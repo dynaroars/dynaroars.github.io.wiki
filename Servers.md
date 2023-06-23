@@ -77,10 +77,11 @@ scp -P <port_number>  <local_file> <you_username>@lli-debu.me
 
 ### Others
 
-- You can use an IDE such as `VSCode` to do remote development on these
+1. You can use an IDE such as `VSCode` to do remote development on these
   servers (just connect to the server via the builtin remote login
   method in VSCode). You can also use other editors that support remote
   development (e.g., `Emac` + `TRAMP`).
-- Do take advantage of the multicores these machine have. Most
+1. Do take advantage of the multicores these machine have. Most
   programming languages support multiprocessing (e.g., `Python`) and can
   significantly reduce program runtime.
+1. Periodically check `/var/tmp` or `/tmp/` to make sure **you** are not taking too much space there.  
