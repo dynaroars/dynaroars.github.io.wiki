@@ -17,7 +17,7 @@ Vietnam
 8. [Posts and Telecommunications Institute of Technology (PTIT)](https://portal.ptit.edu.vn/eng/)
 9. [Ton Duc Thang University](https://www.tdtu.edu.vn/en)
 10. [Duy Tan University](https://duytan.edu.vn/en)
-11. [University of Information Technology](https://www.uit.edu.vn/)
+11. [University of Information Technology (UIT)](https://www.uit.edu.vn/)
 
 ## Top research institutions 
 
