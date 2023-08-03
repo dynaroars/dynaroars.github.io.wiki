@@ -12,12 +12,12 @@ Vietnam
 4. [Hanoi University of Industry (HUI)](https://www.haui.edu.vn/en)
 5. [Ho Chi Minh City University of Science (HCMUS)](https://www.hcmus.edu.vn/)
 6. [University of Engineering and Technology, VNU (VNU-UET)](https://uet.vnu.edu.vn/en/)
-7. [Vin University](https://vinuni.edu.vn/) 
+7. [VinUniversity](https://vinuni.edu.vn/) 
 - [CS Department](https://vinuni.edu.vn/college-of-engineering-computer-science/) 
 8. [Posts and Telecommunications Institute of Technology (PTIT)](https://portal.ptit.edu.vn/eng/)
 9. [Ton Duc Thang University](https://www.tdtu.edu.vn/en)
 10. [Duy Tan University](https://duytan.edu.vn/en)
-
+11. [University of Information Technology](https://www.uit.edu.vn/)
 
 ## Top research institutions 
 
