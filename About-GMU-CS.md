@@ -40,4 +40,4 @@
 
 
 # History of this page
-- 3/30: started this page while waiting and chatting with a Verizon rep
+- 3/30: started this page while waiting to chat with Verizon customer service.
