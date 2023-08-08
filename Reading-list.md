@@ -10,6 +10,8 @@
 ## Verification
 - [An axiomatic basis for computer programming](https://dl.acm.org/doi/abs/10.1145/363235.363259)
 - [Model checking: algorithmic verification and debugging](https://dl.acm.org/doi/abs/10.1145/1592761.1592781)  : model checking, abstract interpretation, symbolic testing
+- [Towards Verifying the Geometric Robustness of Large-scale Neural Networks](https://livrepository.liverpool.ac.uk/3169336/1/2301.12456.pdf)
+
 
 ## Attacking
 - [A Branch and Bound Framework for Stronger Adversarial Attacks of ReLU Networks](https://proceedings.mlr.press/v162/zhang22ae/zhang22ae.pdf)
