@@ -13,6 +13,9 @@
 
 ### P-Card
 
+#### For traveling
+P-Card: You may purchase airline tickets and conference registration.
+Purchased by the individual and reimbursed: Everything else involved in travel including things like the hotel, Uber, taxi's, food, car rentals, subways,  parking, tolls and more.  
 
 
 ## Travelling
