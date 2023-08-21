@@ -28,4 +28,7 @@
 - [A review of formal methods applied to machine learning](https://arxiv.org/abs/2104.02466)
 
 ## Book
-- [Fuzzing Book](https://www.fuzzingbook.org)
+- [Fuzzing Book](https://www.fuzzingbook.org) by A. Zeller
+- [Formal Reasoning About Programs](http://adam.chlipala.net/frap/frap_book.pdf) by A. Chlipala
+- [Static Program Analysis](https://cs.au.dk/~amoeller/spa/) by [Anders Møller](http://cs.au.dk/~amoeller/) and Michael I. Schwartzbach
+- [Intro to Abstraction Interpretation](https://web.eecs.umich.edu/~weimerw/2021-590/reading/AbramskiAI.pdf) Abramsky and Hakin
