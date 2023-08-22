@@ -8,7 +8,7 @@
 - Mutation (read Mutation Testing from Fuzzing Book)
 
 ## Verification
-- [PRIMA: General and Precise Neural Network Certification via Scalable Convex Hull Approximations](https://arxiv.org/pdf/2103.03638.pdf): abstraction domain used by MN-BaB (top performer at VNN-COMP)
+- [PRIMA: General and Precise Neural Network Certification via Scalable Convex Hull Approximations](https://arxiv.org/pdf/2103.03638.pdf): abstraction domain used by MN-BaB (one of the top performers at VNN-COMP)
 - [An axiomatic basis for computer programming](https://dl.acm.org/doi/abs/10.1145/363235.363259)
 - [Model checking: algorithmic verification and debugging](https://dl.acm.org/doi/abs/10.1145/1592761.1592781): model checking, abstract interpretation, symbolic testing
 - [Towards Verifying the Geometric Robustness of Large-scale Neural Networks](https://livrepository.liverpool.ac.uk/3169336/1/2301.12456.pdf)
