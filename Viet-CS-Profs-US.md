@@ -1,6 +1,8 @@
+# Vietnamese Professors in Computer Science in the US
+
 -   **Goal**: for students interested in pursuing a Ph.D. in Computer
     Science in the US under the guidance of a Vietnamese prof. Here's a
-    [document](https://raw.githubusercontent.com/nguyenthanhvuh/phd-cs-us/main/demystify.pdf)
+    [document](https://dynaroars.github.io/pubs/demystify.pdf)
     that can help _demystify the PhD Admission process in the US_.
 -   **Inclusion Criteria**: Vietnamese, full-time
     (tenured/tenure-track), and can **solely advise** Ph.D students in
