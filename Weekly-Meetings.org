@@ -59,7 +59,8 @@ Tuesday afternoon from 2-4
   by Caterina Urban, and Antoine Miné. 2021.
 - [[http://arxiv.org/abs/2008.10715][Adversarial Robustness of Deep Neural Networks: A Survey from a Formal Verification Perspective]].
   2022
-
+- [[http://theory.stanford.edu/~barrett/pubs/IBZ+22.pdf][Neural Network Verification with Proof Production]]. 2022
+- [[https://www.cs.tufts.edu/~jfoster/papers/sas11.pdf][Directed symbolic execution]
 ** Slides
 :PROPERTIES:
 :CUSTOM_ID: slides
