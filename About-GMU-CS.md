@@ -23,6 +23,21 @@ Purchased by the individual and reimbursed: Everything else involved in travel i
 
 ## Services
 
+
+### Website on CS
+
+- login to `home.cs.gmu.edu` using your Mason username `your_user_name` and password
+- put your stuff in  `/public_html/your_user_name`
+
+
+
+
+
+[5:10](https://gmucompsci.slack.com/archives/C0135ABQKT3/p1597957832002000)
+“/public_html/<uname>” is where you put your www files
+
+### Short URLS
+
 1. `go.gmu.edu`  is a really nice and free service that gives short URLs, which can help avoid the URL mangling issues we have seen in sent emails.  For example,  `http://go.gmu.edu/cs-stats` points to the CS Stats page.
 
 
