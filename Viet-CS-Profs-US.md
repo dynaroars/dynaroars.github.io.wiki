@@ -58,7 +58,6 @@
   [Tien Nguyen](https://personal.utdallas.edu/~tien.n.nguyen/index.html)                                        |University of Texas-Dallas                   |SE
   [Tin Nguyen](https://bioinformatics.cse.unr.edu//home/)                                                       |University of Nevada-Reno                    |Bioinformatics
   [Tu Nguyen](https://ksuweb.kennesaw.edu/~tnguy360/)                                                           |Kennesaw State University                    |Quantum Networking & Computing
-  [Tung Nguyen](https://scholar.google.com/citations?user=bpqJ-N0AAAAJ)                                         |Auburn University                            |SE
   [VP (Phuc) Nguyen](http://wsslab.org/vpnguyen/)                                                               |University of Massachusetts-Amshert          |Wireless Networks
   [XuanLong Nguyen](http://dept.stat.lsa.umich.edu/~xuanlong)                                                   |University of Michigan                       |Statistics
   [Linh Phan](https://www.cis.upenn.edu/~linhphan/)                                                             |University of Pennsylvania                   |Embedded System
