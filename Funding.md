@@ -1,23 +1,8 @@
-Norton/Symantec https://www.nortonlifelock.com/us/en/careers/graduate-fellowship/
-https://www.nortonlifelock.com/us/en/careers/graduate-fellowship/
-https://research.adobe.com/data-science-research-awards/  Adobe Data Science research awards
-https://latticex.foundation/grants
-https://foundation.mozilla.org/en/what-we-fund/awards/
-https://www.sait.samsung.co.kr/saithome/about/collabo_overview.do
-
 
 
 > Scholarships/Fellowships/Awards/Funding Opportunities for Students and Faculty in Computer Science in the US
 
 # Students
-- Awards
-
-
-| Award                                                                           | Date (Deadline or Avail On) | Note                                                       |
-|---------------------------------------------------------------------------------|-----------------------------|------------------------------------------------------------|
-| Computing Research Association (CRA) Outstanding Undergraduate Researcher Award | Nov                         | https://cra.org/cra-awards/undergraduate-researcher-award/ |
-| Computing Research Association (CRA) Graduate Research Fellowship               | Feb                         | https://cra.org/cra-wp/cra-graduate-fellowship/            |
-|                                                                                 |                             |                                                            |
 
 ## Government
 > likely require US permanent residency or citizenship
@@ -58,6 +43,7 @@ https://www.sait.samsung.co.kr/saithome/about/collabo_overview.do
 | Microsoft                                       | Sep                         | https://www.microsoft.com/en-us/research/academic-program/phd-fellowship/                                                                                                                               |
 | NVIDIA Graduate Fellowship Program              | Sep                         | https://www.nvidia.com/en-us/research/graduate-fellowships/                                                                                                                                             |
 | NVIDIA AI Graduate Fellowship                   | Sep                         | https://www.nvidia.com/en-us/research/graduate-fellowships/ai/                                                                                                                                          |
+| Norton                                          |                             | https://www.nortonlifelock.com/us/en/careers/graduate-fellowship/                                                                                                                                       |
 | Qualcomm Innovation Fellowship                  |                             | https://www.qualcomm.com/research/university-relations/innovation-fellowship                                                                                                                            |
 | Siemens Research Internship                     |                             | https://www.siemens.com/global/en/home/company/jobs/search-career-opportunities/student-recent-graduates/research-internship.html                                                                       |
 | Samsung Global Research Outreach Program        |                             | https://research.samsung.com/global-outreach                                                                                                                                                            |
@@ -66,6 +52,16 @@ https://www.sait.samsung.co.kr/saithome/about/collabo_overview.do
 | Xerox Technical Minority Scholarship Program    | Sep                         | https://www.xerox.com/en-us/jobs/minority-scholarships                                                                                                                                                  |
 | VMware Academic Program                         |                             | https://www.vmware.com/education-services/academic-programs.html                                                                                                                                        |
 
+
+## Miscs
+
+| Award                                                                           | Date (Deadline or Avail On) | Note                                                       |
+|---------------------------------------------------------------------------------|-----------------------------|------------------------------------------------------------|
+| Computing Research Association (CRA) Outstanding Undergraduate Researcher Award | Nov                         | https://cra.org/cra-awards/undergraduate-researcher-award/ |
+| Computing Research Association (CRA) Graduate Research Fellowship               | Feb                         | https://cra.org/cra-wp/cra-graduate-fellowship/            |
+|                                                                                 |                             |                                                            |
+
+    
 ## ACM Dissertation Award
 
 
@@ -75,6 +71,7 @@ https://www.sait.samsung.co.kr/saithome/about/collabo_overview.do
 
 | Award                              | Date (Deadline or Avail On) | Note                                                                                   |
 |------------------------------------|-----------------------------|----------------------------------------------------------------------------------------|
+| Adobe Data Science research awards |                             | https://research.adobe.com/data-science-research-awards/                               |
 | Amazon                             | Oct                         |                                                                                        |
 | Bell Lab Prize                     | Aprile                      | https://www.bell-labs.com/collaboration-opportunities/prize/                           |
 | Cisco                              | Year round                  | https://research.cisco.com/open-rfps                                                   |
@@ -85,11 +82,23 @@ https://www.sait.samsung.co.kr/saithome/about/collabo_overview.do
 | JPMorgan                           |                             | https://www.jpmorgan.com/technology/artificial-intelligence/research-awards            |
 | IBM                                |                             |                                                                                        |
 | Intel                              |                             | https://www.intel.com/content/www/us/en/research/overview.html                         |
+| Latticex                           |                             | https://latticex.foundation/grants                                                     |
 | Microsoft                          |                             | https://www.microsoft.com/en-us/research/academic-program/faculty-fellowship/proposal/ |
-| Mozilla                            |                             |                                                                                        |
+| Mozilla                            |                             | https://foundation.mozilla.org/en/what-we-fund/awards/                                 |
 | NASA                               |                             |                                                                                        |
 | NetApp fellowship                  |                             | https://www.netapp.com/atg/research-grants/                                            |
 | NVIDIA                             |                             | https://mynvidia.force.com/HardwareGrant/s/Application                                 |
+| Norton/Symantec                    |                             | https://www.nortonlifelock.com/us/en/careers/graduate-fellowship/                      |
 | Qualcomm                           |                             | https://www.qualcomm.com/research/university-relations                                 |
-| Sony                               | Sep                         |                                                                                        |
+| Samsung                            |                             | https://www.sait.samsung.co.kr/saithome/about/collabo_overview.do                      |
+| Sony                               | Sep                         | https://www.sony.com/en/SonyInfo/research-award-program/                               |
 | VMWare                             |                             | https://www.vmware.com/company/research/faculty-programs.html                          |
+
+
+
+
+
+
+
+
+
