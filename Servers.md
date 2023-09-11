@@ -2,7 +2,7 @@
 
 ## Servers Specs
 
-Our lab has **two** servers. They will **always** run
+Our [lab](https://dynaroars.github.io) has **two** servers. They will **always** run
 GNU/Linux [Debian](https://www.debian.org) **Stable**.
 
 > **DO NOT** install any thing other than Debian stable packages to these computers (e.g., **do not mix unstable or new repositories** to `apt`
