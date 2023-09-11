@@ -35,7 +35,7 @@
     - cybersecurity, cryptography, systems and networks, machine learning and data mining, artificial intelligence, robotics, mobile computing, natural language processing, theory, databases, bioinformatics, computer graphics, computer vision, HCI, and software engineering 
   - [Awards](https://cs.gmu.edu/about/faculty-awards/)
     - 7 Fellows (ACM, IEEE, etc)
-    - 25 NSF CAREER and Young Investigator Awards
+    - 26 NSF CAREER and Young Investigator Awards
   - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
 
@@ -57,7 +57,7 @@
   - [R1 ](https://en.wikipedia.org/wiki/List_of_research_universities_in_the_United_States): Doctoral Universities – Very high research activity 
     - $214M research spending in [2021](https://www.gmu.edu/news/2023-02/mason-research-shows-its-strength-nsf-report) (federal funding in Computer and Information Sciences #19 among all universities and #11 among public universities)
 
-  - 39,000 students from 130 countries and all 50 states
+  - 40,000+ students from 130 countries and all 50 states
     - **Largest** in Virginia
     
   - Multiple campuses
