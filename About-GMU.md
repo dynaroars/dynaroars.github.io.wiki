@@ -21,7 +21,7 @@
 - Beginning in 2024, university will help with GRA tuition
 - On-campus living for faculty (Masonvale) and daycare for kids
 - Active and helpful Slack channels!
-  - questions about NSF?  We have faculty who were NSF directors / program managers
+  - questions about NSF?  We have multiple faculty who are/were NSF directors / program managers
   - interested in Industrial funding?  Our faculty win Amazon/Google/Meta awards every year (see [Awards](https://cs.gmu.edu/about/faculty-awards/))
 
 # GMU Computer Science
