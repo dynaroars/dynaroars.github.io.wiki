@@ -20,7 +20,7 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
      - CPU: 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX)
      - Graphic: Nvidia RTX 4090 RTX 24GB RAM
      - Memory: 128GB RAM
-   - This system is ideal for projects that can leverage many cores and specialized GPU.
+   - This system is ideal for projects that can leverage many cores and specialized GPU.   
    ![DYNAROARS](files/dynaroars.jpeg)
 
 
