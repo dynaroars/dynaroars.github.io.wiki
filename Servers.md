@@ -5,8 +5,6 @@
 Our [lab](https://dynaroars.github.io) has **two** servers. They will **always** run
 GNU/Linux [Debian](https://www.debian.org) **Stable**.
 
-> **DO NOT** install any thing other than Debian stable packages to these computers (e.g., **do not mix unstable or new repositories** to `apt`
-sources list). You can download and install anything in your home (local) directory. If in doubt, contact us.
 
 1. 👽 **ALIENWARE** (*lli-debu.me, port 7022*)
 
@@ -24,6 +22,14 @@ sources list). You can download and install anything in your home (local) direct
      - Memory: 128GB RAM
    - This system is ideal for projects that can leverage many cores and specialized GPU.
    ![DYNAROARS](files/dynaroars.jpeg)
+
+
+***
+
+## IMPORTANT
+
+> ⚠️ **DO NOT** install any thing other than Debian stable packages to these computers (e.g., **do not mix unstable or new repositories** to `apt`
+sources list). You can download and install anything in your home (local) directory. If in doubt, contact us.
 
 ## Getting an account
 
