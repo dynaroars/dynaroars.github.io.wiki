@@ -26,9 +26,9 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
 
 ***
 
-## IMPORTANT
+## ⚠️ IMPORTANT
 
-> ⚠️ **DO NOT** install any thing other than Debian stable packages to these computers (e.g., **do not mix unstable or new repositories** to `apt`
+>  🛑 **DO NOT** install any thing other than Debian stable packages to these computers (e.g., **do not mix unstable or new repositories** to `apt`
 sources list). You can download and install anything in your home (local) directory. If in doubt, contact us.
 
 ## Getting an account
