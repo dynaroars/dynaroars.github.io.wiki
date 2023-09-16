@@ -149,7 +149,7 @@ excited doing that work? [Useful for choosing between advisors]
    
 1. How often do students take time off? Are there lab / department outings/events?
    > Time off: Whenever you feel like you need it (seriously!).
-   > Lab dinner/gathering: Usually twice a semester (e.g., party at my house at the beginning and the end of a semester).  We also go out to lunch often (typically after paper submission deadlines).
+   > Lab dinner/gathering: Usually twice a semester (e.g., party at my house at the beginning and the end of a semester and during Thanksgiving).  We also go out to lunch often (typically after paper submission deadlines).
    > Department outings/events: ther are many fun events throughout the semester in both the SWE group and the department. I highly encourage my students to attend these.   
 
 1. Are there snacks in the lab?
@@ -162,7 +162,7 @@ excited doing that work? [Useful for choosing between advisors]
    > Definitely, in fact I highly encourage you to do that.  E.g., KimHao works at Facebook (twice) during the summer.
      
 1. Do students work together in common space?  Do students often get meals together?
-   > Sort of. Due to office space limitations, my students are sharing space with other students of other Software Engineering faculty.  There are advantages of that as you get to interact with more people outside our lab.  In short, I am quite flexible on where the students work (when I was a grad student, I prefer using public libraries).
+   > Sort of. Due to office space limitations, my students are sharing space with other SWE PhD students.  There are advantages of that as you get to interact with more people outside our lab. 
      
 1. Do students often work late? [Often / only before conference deadlines.]
    > Mostly before the conference deadline, but many students like to work late. I also stay up quite late to chat with students if they need.
