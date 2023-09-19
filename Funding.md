@@ -72,7 +72,7 @@
 | Award                              | Date (Deadline or Avail On) | Note                                                                                   |
 |------------------------------------|-----------------------------|----------------------------------------------------------------------------------------|
 | Adobe Data Science research awards |                             | https://research.adobe.com/data-science-research-awards/                               |
-| Amazon                             | Oct                         |                                                                                        |
+| Amazon                             | Year round                         |  https://www.amazon.science/research-awards/call-for-proposals                                                                                      |
 | Bell Lab Prize                     | Aprile                      | https://www.bell-labs.com/collaboration-opportunities/prize/                           |
 | Cisco                              | Year round                  | https://research.cisco.com/open-rfps                                                   |
 | Comcast Innovative Research        |                             |                                                                                        |
