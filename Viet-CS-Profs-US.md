@@ -56,7 +56,7 @@
   [Thinh Nguyen](https://web.engr.oregonstate.edu/~thinhq)                                                      |Oregon State University                      |Systems
   [Thu Duc Nguyen](https://thu-d-nguyen.cs.rutgers.edu/)                                                        |Rutgers University                           |Computer Architecture
   [Tien Nguyen](https://personal.utdallas.edu/~tien.n.nguyen/index.html)                                        |University of Texas-Dallas                   |SE
-  [Tin Nguyen](https://bioinformatics.cse.unr.edu//home/)                                                       |University of Nevada-Reno                    |Bioinformatics
+  [Tin Nguyen](https://tinnguyen-lab.com//home/)                                                       | Auburn University                 |Bioinformatics
   [Tu Nguyen](https://ksuweb.kennesaw.edu/~tnguy360/)                                                           |Kennesaw State University                    |Quantum Networking & Computing
   [VP (Phuc) Nguyen](http://wsslab.org/vpnguyen/)                                                               |University of Massachusetts-Amshert          |Wireless Networks
   [XuanLong Nguyen](http://dept.stat.lsa.umich.edu/~xuanlong)                                                   |University of Michigan                       |Statistics
