@@ -60,7 +60,7 @@ Host DYNAROARS
      HostName lli-debu.me
      Port 5022
      User guestz
-     IdentityFile ~/.ssh/NAMEKEY
+     IdentityFile ~/.ssh/NAMEKEY      # if you sent public key `~/.ssh/id_rsa.pub` then here use use the private key `~/.ssh/id_rsa`
 ```
 
 Now you can type `ssh DYNAROARS` to log in. Note in this example we use `IdentifyFile` to specify a specific ssh public key.  This is useful if you have lots of public keys.
