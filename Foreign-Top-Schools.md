@@ -43,7 +43,7 @@ Bangladesh
 4. Islamic University of Technology- IUT (private)
 5. Ahsanullah University of Science & Technology- AUST (private)
 
-## General top scools
+## General top schools
 1. [Dhaka University](https://www.du.ac.bd/) - DU  (public)
   - Two different departments dedicated for CS studies: CSE and IIT
 2. Jahangirnagar University- JU (public)
