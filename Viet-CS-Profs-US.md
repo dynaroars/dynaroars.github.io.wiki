@@ -79,7 +79,7 @@
 Name                                                     | University                                  |Research Areas
 ---------------------------------------------------------| --------------------------------------------|--------------------
 [Thang Bui](https://thangbui.github.io)                  | Australian National University, Australia          | AI
+[Du Huynh](https://research-repository.uwa.edu.au/en/persons/du-huynh) | University of Western Australia      |   CV
 [Bach Le](https://xuanbachle.github.io)                  | University of Melbourne, Australia                 | SE
 [Tan Nguyen](https://tanmnguyen89.github.io)             | National University of Singapore                   | AI
 [Long Tran-Thanh](https://human-agentlearning.github.io) | University of Warwick, UK                          |  AI; Game Theory
-[Du Huynh](https://research-repository.uwa.edu.au/en/persons/du-huynh) | University of Western Australia      |   CV
