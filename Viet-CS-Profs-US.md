@@ -1,4 +1,6 @@
-# Vietnamese Professors in Computer Science in the US
+# Vietnamese Professors in Computer Science 
+
+## In the US
 
 -   **Goal**: for students interested in pursuing a Ph.D. in Computer
     Science in the US under the guidance of a Vietnamese prof. Here's a
@@ -68,3 +70,9 @@
   [Ni Trieu](https://nitrieu.github.io/)                                                                        |Arizona State University                     |Security
   [Tran Cao Son](http://www.cs.nmsu.edu/~tson)                                                                  |New Mexico State                             |Multi-Agent Systems
   [Minh N. Do](https://minhdo.ece.illinois.edu/)                                                                |University of Illinois at Urbana-Champaign   |Graphics/Signal Processing/AI
+
+
+
+## Non-US
+
+
