@@ -1,9 +1,7 @@
 # Vietnamese Professors in Computer Science 
 
-## In the US
-
 -   **Goal**: for students interested in pursuing a Ph.D. in Computer
-    Science in the US under the guidance of a Vietnamese prof. Here's a
+    Science under the guidance of a Vietnamese prof. Here's a
     [document](https://dynaroars.github.io/pubs/demystify.pdf)
     that can help _demystify the PhD Admission process in the US_.
 -   **Inclusion Criteria**: Vietnamese, full-time
@@ -15,8 +13,9 @@
     issue](https://github.com/dynaroars/dynaroars.github.io/issues).
 -   **New**: [Facebook
     group](https://www.facebook.com/groups/845525936551339) for CS Viet
-    Profs. in the US.  Another [Facebook group](https://www.facebook.com/groups/vietphdcs) for Vietnamese doing CS.
+    Profs.  Another [Facebook group](https://www.facebook.com/groups/vietphdcs) for Vietnamese doing CS.
 
+## In the US
 
 -   **Research Areas**
 
@@ -75,4 +74,12 @@
 
 ## Non-US
 
+> This list is quite incomplete as I just started to collect data for it, mainly from [csrankings.org](csrankings.org) database.  Please help add data through Github requests(see above).  Also keep in mind the inclusion rules above, e.g., must be equivalent to tenured/tenure track in the US (i.e., not teaching, adjunct, research) and can *solely* advise CS Ph.D. students (in short, same rules as csrankings).  
 
+Name                                                     | University                                  |Research Areas
+---------------------------------------------------------| --------------------------------------------|--------------------
+[Thang Bui](https://thangbui.github.io)                  | Australian National University, Australia          | AI
+[Bach Le](https://xuanbachle.github.io)                  | University of Melbourne, Australia                 | SE
+[Tan Nguyen](https://tanmnguyen89.github.io)             | National University of Singapore                   | AI
+[Long Tran-Thanh](https://human-agentlearning.github.io) | University of Warwick, UK                          |  AI; Game Theory
+[Du Huynh](https://research-repository.uwa.edu.au/en/persons/du-huynh) | University of Western Australia      |   CV
