@@ -10,7 +10,7 @@
 
 ## For Faculty Candidates
 - Reputation, quality, size steadily increase
-  - CSRankings: 70 before 2020,  60 in '21, 50 in '22, 33 in '23
+  - CSRankings: 70 before 2020,  60 in '21, 50 in '22, 32 in '23
   - Faculty: double in size in past 3 years (78 total, 38 were new '20--'22)
   - Generous Ph.D. stipend: help recruit top students!
 - [Close to](#Places) funding agencies NSF, DoD, NIH and industries
