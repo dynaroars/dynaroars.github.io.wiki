@@ -18,7 +18,6 @@
 ## In the US
 
 -   **Research Areas**
-
     -   SE: Software Engineering
     -   PL: Programming Languages
     -   FM: Formal Methods
@@ -57,9 +56,9 @@
   [Thinh Nguyen](https://web.engr.oregonstate.edu/~thinhq)                                                      |Oregon State University                      |Systems
   [Thu Duc Nguyen](https://thu-d-nguyen.cs.rutgers.edu/)                                                        |Rutgers University                           |Computer Architecture
   [Tien Nguyen](https://personal.utdallas.edu/~tien.n.nguyen/index.html)                                        |University of Texas-Dallas                   |SE
-  [Tin Nguyen](https://tinnguyen-lab.com//home/)                                                       | Auburn University                 |Bioinformatics
+  [Tin Nguyen](https://tinnguyen-lab.com//home/)                                                                |Auburn University                            |Bioinformatics
   [Tu Nguyen](https://ksuweb.kennesaw.edu/~tnguy360/)                                                           |Kennesaw State University                    |Quantum Networking & Computing
-  [VP (Phuc) Nguyen](http://wsslab.org/vpnguyen/)                                                               |University of Massachusetts-Amshert          |Wireless Networks
+  [VP (Phuc) Nguyen](http://wsslab.org/vpnguyen/)                                                               |University of Massachusetts-Amherst          |Wireless Networks
   [XuanLong Nguyen](http://dept.stat.lsa.umich.edu/~xuanlong)                                                   |University of Michigan                       |Statistics
   [Linh Phan](https://www.cis.upenn.edu/~linhphan/)                                                             |University of Pennsylvania                   |Embedded System
   [Phu Phung](https://academic.udayton.edu/PhuPhung/)                                                           |University of Dayton                         |Security
@@ -74,12 +73,12 @@
 
 ## Non-US
 
-> This list is quite incomplete as I just started to collect data for it, mainly from [csrankings.org](csrankings.org) database.  Please help add data through Github requests(see above).  Also keep in mind the inclusion rules above, e.g., must be equivalent to tenured/tenure track in the US (i.e., not teaching, adjunct, research) and can *solely* advise CS Ph.D. students (in short, same rules as csrankings).  
+> This list is quite incomplete as I just started to collect data for it, mainly from [csrankings.org](CSRankings) database.  Please help add data through Github requests(see above).  Also keep in mind the inclusion rules above, e.g., must be equivalent to tenured/tenure track in the US (i.e., not teaching, adjunct, research) and can *solely* advise CS Ph.D. students (in short, same rules as CSRankings).  
 
-Name                                                     | University                                  |Research Areas
----------------------------------------------------------| --------------------------------------------|--------------------
-[Thang Bui](https://thangbui.github.io)                  | Australian National University, Australia          | AI
-[Du Huynh](https://research-repository.uwa.edu.au/en/persons/du-huynh) | University of Western Australia      |   CV
-[Bach Le](https://xuanbachle.github.io)                  | University of Melbourne, Australia                 | SE
-[Tan Nguyen](https://tanmnguyen89.github.io)             | National University of Singapore                   | AI
-[Long Tran-Thanh](https://human-agentlearning.github.io) | University of Warwick, UK                          |  AI; Game Theory
+Name                                                     | University                                           |Research Areas
+---------------------------------------------------------| -----------------------------------------------------|--------------------
+[Thang Bui](https://thangbui.github.io)                  | Australian National University, Australia            | AI
+[Du Huynh](https://research-repository.uwa.edu.au/en/persons/du-huynh) | University of Western Australia        | CV
+[Bach Le](https://xuanbachle.github.io)                  | University of Melbourne, Australia                   | SE
+[Tan Nguyen](https://tanmnguyen89.github.io)             | National University of Singapore                     | AI
+[Long Tran-Thanh](https://human-agentlearning.github.io) | University of Warwick, UK                            | AI; Game Theory
