@@ -18,7 +18,6 @@
 - Many generous internal (e.g., [IDIA](https://idia.gmu.edu)) and in-state grants (e.g., [CCI](https://cyberinitiative.org/))
 - 1-semester study leave before tenure
 - Flexible course scheduling: 2,3 days / week or 1 day / week
-- Beginning in 2024, university will help with GRA tuition
 - On-campus living for faculty (Masonvale) and daycare for kids
 - Active and helpful Slack channels!
   - questions about NSF?  We have multiple faculty who are/were NSF directors / program managers
