@@ -15,13 +15,15 @@
     group](https://www.facebook.com/groups/845525936551339) for CS Viet
     Profs.  Another [Facebook group](https://www.facebook.com/groups/vietphdcs) for Vietnamese doing CS.
 
-## In the US
-
 -   **Research Areas**
     -   SE: Software Engineering
     -   PL: Programming Languages
     -   FM: Formal Methods
     -   CV: Computer Vision
+
+
+## In the US
+
 
   Name                                                                                                          | University                                  |Research Areas
   --------------------------------------------------------------------------------------------------------------| --------------------------------------------|--------------------
