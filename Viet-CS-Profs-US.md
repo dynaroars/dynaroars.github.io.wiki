@@ -75,7 +75,7 @@
 
 ## Non-US
 
-> This list is quite incomplete as I just started to collect data for it, mainly from [csrankings.org](CSRankings) database.  Please help add data through Github requests(see above).  Also keep in mind the inclusion rules above, e.g., must be equivalent to tenured/tenure track in the US (i.e., not teaching, adjunct, research) and can *solely* advise CS Ph.D. students (in short, same rules as CSRankings).  
+> This list is quite incomplete as I just started to collect data for it, mainly from [CSRankings](csrankings.org) database.  Please help add data through Github requests(see above).  Also keep in mind the inclusion rules above, e.g., must be equivalent to tenured/tenure track in the US (i.e., not teaching, adjunct, research) and can *solely* advise CS Ph.D. students (in short, same rules as CSRankings).  
 
 Name                                                     | University                                           |Research Areas
 ---------------------------------------------------------| -----------------------------------------------------|--------------------
