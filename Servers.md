@@ -2,7 +2,7 @@
 
 ## Servers Specs
 
-Our [lab](https://dynaroars.github.io) has **two** servers. They will **always** run
+Our [lab](https://dynaroars.github.io) has **three** servers. They will **always** run
 GNU/Linux [Debian](https://www.debian.org) **Stable**.
 
 
