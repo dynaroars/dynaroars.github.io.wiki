@@ -29,7 +29,8 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
      - Graphic: Nvidia RTX 4090 RTX 24GB RAM
      - Memory: 128GB RAM
    - This system is ideal for projects that can leverage many cores and specialized GPU.   
-   ![DYNAROARS](files/dynaroars.jpeg)
+
+![DYNAROARS](files/dynaroars.jpeg)
 
 
 ***
