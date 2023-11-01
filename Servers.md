@@ -14,6 +14,14 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
      - Memory: 64GB RAM
    - This system is ideal for experiments that need very fast CPU (but not lots of core) and fast GPU.
 
+1. 👽 **PizzaBox** (*lli-debu.me, port 6022*)
+
+   - Custom built
+     - CPU: 32 cores, 64 threads, 3.6GHz (AMD Ryzen Threadripper PRO 5975WX)
+     - Graphic: Nvidia RTX 4090 RTX 24GB RAM
+     - Memory: 128GB RAM
+   - This system is ideal for projects that can leverage many cores and specialized GPU.   
+
 1. 🦖 **DYNAROARS** (*lli-debu.me, port 5022*)
 
    - Lenovo ThinkStation P620
