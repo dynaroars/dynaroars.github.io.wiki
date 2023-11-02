@@ -33,7 +33,7 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
 |![DYNAROARS](files/dynaroars.jpeg)|
 |:--:|
 |*DYNAROARS*|
-|![PIZZABOX](files/pizzabox.jpeg)|
+|![PIZZABOX](files/pizzabox.jpg)|
 |*PIZZABOX*|
 
 ***
