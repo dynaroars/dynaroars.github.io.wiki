@@ -2,8 +2,8 @@
 
 ## Servers Specs
 
-Our [lab](https://dynaroars.github.io) has **three** servers. They will **always** run
-GNU/Linux [Debian](https://www.debian.org) **Stable**. See their [pictures](#pictures).
+Our [lab](https://dynaroars.github.io) has **three** servers ([pictures](#pictures)). They will **always** run
+GNU/Linux [Debian](https://www.debian.org) **Stable**.
 
 
 1. 👽 **ALIENWARE** (*lli-debu.me, port 7022*)
