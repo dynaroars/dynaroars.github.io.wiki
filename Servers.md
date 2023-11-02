@@ -3,7 +3,7 @@
 ## Servers Specs
 
 Our [lab](https://dynaroars.github.io) has **three** servers. They will **always** run
-GNU/Linux [Debian](https://www.debian.org) **Stable**.
+GNU/Linux [Debian](https://www.debian.org) **Stable**. See their [pictures](#pictures).
 
 
 1. 👽 **ALIENWARE** (*lli-debu.me, port 7022*)
@@ -12,15 +12,15 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
      - CPU: 16 cores, 24 threads, 5.20GHz (Intel 12th Gen Core i9-12900KF)
      - Graphic: Nvidia RTX 3080 Ti 12GB RAM
      - Memory: 64GB RAM
-   - This system is ideal for experiments that need very fast CPU (but not lots of core) and fast GPU.
+   > This system is ideal for experiments that need very fast CPU (but not lots of core) and fast GPU.
 
-1. 🍕 **PizzaBox** (*lli-debu.me, port 6022*)
+1. 🍕 **PIZZABOX** (*lli-debu.me, port 6022*)
 
    - Custom built
      - CPU: 32 cores, 64 threads, 3.6GHz (AMD Ryzen Threadripper PRO 5975WX)
      - Graphic: Nvidia RTX 4090 RTX 24GB RAM
      - Memory: 128GB RAM
-   - This system is ideal for projects that can leverage many cores and specialized GPU.   
+   > This system is ideal for projects that can leverage many cores and specialized GPU.   
 
 1. 🦖 **DYNAROARS** (*lli-debu.me, port 5022*)
 
@@ -28,15 +28,9 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
      - CPU: 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX)
      - Graphic: Nvidia RTX 4090 RTX 24GB RAM
      - Memory: 128GB RAM
-   - This system is ideal for projects that can leverage many cores and specialized GPU.   
+   > This system is ideal for projects that can leverage many cores and specialized GPU.   
 
-|![DYNAROARS](files/dynaroars.jpeg)|
-|:--:|
-|*DYNAROARS*|
-|![PIZZABOX](files/pizzabox.jpg)|
-|*PIZZABOX*|
 
-***
 
 ## ⚠️ IMPORTANT
 
@@ -103,3 +97,11 @@ scp -P <port_number>  <local_file> <you_username>@lli-debu.me
   programming languages support multiprocessing (e.g., `Python`) and can
   significantly reduce program runtime.
 1. Periodically check `/var/tmp` or `/tmp/` to make sure **you** are not taking too much space there.  
+
+
+## Pictures
+|![DYNAROARS](files/dynaroars.jpeg)|
+|:--:|
+|**DYNAROARS**|
+|![PIZZABOX](files/pizzabox.jpg)|
+|**PIZZABOX**|
