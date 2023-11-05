@@ -6,7 +6,7 @@ Our [lab](https://dynaroars.github.io) has **three** servers ([pictures](#pictur
 GNU/Linux [Debian](https://www.debian.org) **Stable**.
 
 
-1. 🐞 **BUGBAGEL** (*lli-debu.me, port 7022*)
+1. :taco: **TacoBite** (*lli-debu.me, port 7022*)
 
    - Alienware Aurora
      - CPU: 16 cores, 24 threads, 5.20GHz (Intel 12th Gen Core i9-12900KF)
@@ -22,7 +22,7 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
      - Memory: 128GB RAM
    > This system is ideal for projects that can leverage many cores and specialized GPU.   
 
-1. 🧽 **NEURALNUGGET** (*lli-debu.me, port 5022*)
+1. :sushi: **SushiRoll** (*lli-debu.me, port 5022*)
 
    - Lenovo ThinkStation P620
      - CPU: 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX)
