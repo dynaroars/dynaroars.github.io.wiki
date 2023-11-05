@@ -30,8 +30,6 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
      - Memory: 128GB RAM
    > This system is ideal for projects that can leverage many cores and specialized GPU.   
 
-
-
 ## ⚠️ IMPORTANT
 
 >  🛑 **DO NOT** install any thing other than Debian stable packages to these computers (e.g., **do not mix unstable or new repositories** to `apt`
@@ -66,7 +64,7 @@ Host DYNAROARS
      HostName lli-debu.me
      Port 5022
      User guestz
-     IdentityFile ~/.ssh/NAMEKEY      # if you sent public key `~/.ssh/id_rsa.pub` then here use use the private key `~/.ssh/id_rsa`
+     # IdentityFile ~/.ssh/NAMEKEY    # Optional, specify specific private key (if you sent us a non-default public key)
 ```
 
 Now you can type `ssh DYNAROARS` to log in. Note in this example we use `IdentifyFile` to specify a specific ssh public key.  This is useful if you have lots of public keys.
@@ -88,7 +86,10 @@ scp -P <port_number>  <local_file> <you_username>@lli-debu.me
 ```
 
 ### Others
-
+1. If you already have an account (with password), you can add new SSH public key to your account by running:
+    ```
+    cat ~/.ssh/id_rsa.pub | ssh username@host 'cat >> ~/.ssh/authorized_keys' 
+    ```
 1. You can use an IDE such as `VSCode` to do remote development on these
   servers (just connect to the server via the builtin remote login
   method in VSCode). You can also use other editors that support remote
