@@ -6,7 +6,7 @@ Our [lab](https://dynaroars.github.io) has **three** servers ([pictures](#pictur
 GNU/Linux [Debian](https://www.debian.org) **Stable**.
 
 
-1. 👽 **ALIENWARE** (*lli-debu.me, port 7022*)
+1. :taco: **TacoBite** (*lli-debu.me, port 7022*)
 
    - Alienware Aurora
      - CPU: 16 cores, 24 threads, 5.20GHz (Intel 12th Gen Core i9-12900KF)
@@ -14,7 +14,7 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
      - Memory: 64GB RAM
    > This system is ideal for experiments that need very fast CPU (but not lots of core) and fast GPU.
 
-1. 🍕 **PIZZABOX** (*lli-debu.me, port 6022*)
+1. :pizza: **PizzaBox** (*lli-debu.me, port 6022*)
 
    - Custom built
      - CPU: 32 cores, 64 threads, 3.6GHz (AMD Ryzen Threadripper PRO 5975WX)
@@ -22,7 +22,7 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
      - Memory: 128GB RAM
    > This system is ideal for projects that can leverage many cores and specialized GPU.   
 
-1. 🦖 **DYNAROARS** (*lli-debu.me, port 5022*)
+1. :sushi: **SushiRoll** (*lli-debu.me, port 5022*)
 
    - Lenovo ThinkStation P620
      - CPU: 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX)
@@ -103,6 +103,6 @@ scp -P <port_number>  <local_file> <you_username>@lli-debu.me
 ## Pictures
 |![DYNAROARS](files/dynaroars.jpeg)|
 |:--:|
-|**DYNAROARS**|
+|:sushi: **SushiRoll**|
 |![PIZZABOX](files/pizzabox.jpg)|
-|**PIZZABOX**|
+|:pizza: **PizzaBox**|
