@@ -14,7 +14,7 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
      - Memory: 64GB RAM
    > This system is ideal for experiments that need very fast CPU (but not lots of core) and fast GPU.
 
-1. 🍕 **PIZZABOX** (*lli-debu.me, port 6022*)
+1. :pizza: **PizzaBox** (*lli-debu.me, port 6022*)
 
    - Custom built
      - CPU: 32 cores, 64 threads, 3.6GHz (AMD Ryzen Threadripper PRO 5975WX)
