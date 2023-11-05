@@ -102,6 +102,6 @@ scp -P <port_number>  <local_file> <you_username>@lli-debu.me
 ## Pictures
 |![DYNAROARS](files/dynaroars.jpeg)|
 |:--:|
-|**DYNAROARS**|
+|:sushi: **SushiRoll**|
 |![PIZZABOX](files/pizzabox.jpg)|
-|**PIZZABOX**|
+|:pizza: **PizzaBox**|
