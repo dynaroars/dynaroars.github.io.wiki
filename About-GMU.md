@@ -33,7 +33,7 @@
   - Research in a [wide range of areas](https://cs.gmu.edu/research/research-areas/)
     - cybersecurity, cryptography, systems and networks, machine learning and data mining, artificial intelligence, robotics, mobile computing, natural language processing, theory, databases, bioinformatics, computer graphics, computer vision, HCI, and software engineering 
   - [Awards](https://cs.gmu.edu/about/faculty-awards/)
-    - 7 Fellows (ACM, IEEE, etc)
+    - 8 Fellows (ACM, IEEE, etc)
     - 26 NSF CAREER and Young Investigator Awards
   - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
