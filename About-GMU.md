@@ -214,7 +214,7 @@
 
 # Other stuff
 ## Useful Links
-  - [GMU Stats and Figures](https://oiep.gmu.edu/resources/fast-facts/mason-facts-and-figures-2021-2022/)
+  - [GMU Stats and Figures](https://oiep.gmu.edu/resources/fast-facts/mason-facts-and-figures-2022-2023/)
   - [GMU CS Fast Facts](https://cs.gmu.edu/about/fast-facts/)
   - [2022 recruit from Xiaokuan](https://mainarke.github.io/ad/Fall22English.html)
 
