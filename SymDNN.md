@@ -9,14 +9,7 @@ Consider the following DNN with 2 inputs, 2 hidden layers, and 2 outputs.
 
 
 
-In addition, for this DNN, the outputs of the neurons in the hidden layers (prefixed
-with =n=) are applied with the =relu= activation function, but the
-outputs of the DNN (prefixed with =o=) are not. These settings are
-controlled by the =True=, =False= parameters as shown in the code below. Also, this
-example does not use =bias=, i.e., bias values are all 0.0's as shown below.
-Note that all of these settings are parameterized and I deliberately use
-this example to show these how these parameters are used (e.g., =relu=
-only applies to hidden neurons, but not outputs).
+
 
 - Using Tensorflow:
 
