@@ -29,6 +29,7 @@
   --------------------------------------------------------------------------------------------------------------| --------------------------------------------|--------------------
   [Hieu Bui](https://engineering.catholic.edu/research-and-faculty/faculty-profiles/eecs/hieu-bui/index.html)   |Catholic University of America               |Molecular Computing
   [Tommy Dang](http://www.myweb.ttu.edu/tnhondan/index.html)                                                    |Texas Tech University                        |Visual
+  [Minh N. Do](https://minhdo.ece.illinois.edu/)                                                                |University of Illinois at Urbana-Champaign   |Graphics/Signal Processing/AI
   [AnHai Doan](https://pages.cs.wisc.edu/~anhai/)                                                               |University of Wisconsin-Madison              |Data Management
   [Thang N. Dinh](http://www.people.vcu.edu/~tndinh/)                                                           |Virginia Commonwealth University             |Data Mining; Security
   [Quoc Tran Dinh](https://quoctd.web.unc.edu/)                                                                 |University of North Carolina                 |ML
@@ -67,11 +68,9 @@
   [My Thai](https://www.cise.ufl.edu/~mythai/)                                                                  |University of Florida                        |Data Mining; ML
   [Duc (David) Tran](https://www.cs.umb.edu/~duc/www/)                                                          |University of Massachusetts-Boston           |Networking
   [Dung H. Tran](https://sites.google.com/view/v2a2/about)                                                      |University of Nebraska-Lincoln               |Logic; FM
+  [Son Tran](http://www.cs.nmsu.edu/~tson)                                                                  |New Mexico State                             |Multi-Agent Systems
   [Ni Trieu](https://nitrieu.github.io/)                                                                        |Arizona State University                     |Security
-  [Tran Cao Son](http://www.cs.nmsu.edu/~tson)                                                                  |New Mexico State                             |Multi-Agent Systems
-  [Minh N. Do](https://minhdo.ece.illinois.edu/)                                                                |University of Illinois at Urbana-Champaign   |Graphics/Signal Processing/AI
-
-
+  [Tu Vu](https://tuvllms.github.io) |Virginia Tech | NLP; ML
 
 ## Non-US
 
