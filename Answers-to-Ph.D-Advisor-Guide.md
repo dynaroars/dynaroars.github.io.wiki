@@ -51,7 +51,7 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
    > For the project where you lead, you will *be in charge*, i.e., stay on top of the projects you and communicate well with all the collaborators involved.
 
 1. When have you given a letter of concern? Why?
-   > When a student does not meet the expectation (completing and submitting work in a year) and needs to be on track. Here is the expected progress for a CS Ph.D. student. By the end of the second year, you should publish at least a second-author paper. You are doing well if you publish a first-author paper at that time. By the end of the third year, you are considered behind if you do not publish a first-author paper and are seriously behind if no good submissions were made. A typical student will have 4-5 publications.
+   > When a student does not meet the expectation (not completing and submitting work in a year) and needs to be on track. Here is the expected progress for a CS Ph.D. student. By the end of the second year, you should publish at least a second-author paper. You are doing well if you publish a first-author paper at that time. By the end of the third year, you are considered behind if you do not publish a first-author paper and are seriously behind if no good submissions were made. A typical student will have 4-5 publications.
 
 1. What do you do when students are struggling?
    > First, identify the problems, e.g., motivation, external obligations, implementation/technical skills, and communication issues. Then, talk with the student to develop strategies to address the problems.
@@ -68,7 +68,7 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
    > We are working on various software analysis projects, including neural network verification and inference, analysis on highly-configurable software, and program testing, analysis, and repair.
 
 4. In general, do you tend to give your students projects or have them select their own?
-   - It depends. I prefer students to develop and pursue their ideas.  However, this could be challenging for junior students. For junior students, I give them smaller projects or have them work with with a more experienced student to learn research skills.
+   > It depends. I prefer students to develop and pursue their ideas.  However, this could be challenging for junior students. For junior students, I give them smaller projects or have them work with with a more experienced student to learn research skills.
 
 5. Do you have particular projects that you see me working on?
    > It depends on your background and interests, but I do have many ideas to try.
@@ -89,14 +89,14 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
    > Most of my funding sources are from NSF and some are from the industry (e.g., unrestricted gifts from Amazon and Facebook).  All of my funded projects are on basic/fundamental scientific research.
      
 1. What are their constraints from their funding source? [Some restrict research topic and change final deliverables. Some add work — writing progress reports, traveling, preparing presentations for the funding source or engineering overhead for integration]
-   > Since my funding source are mainly from NSF or unrestricted from industry, in general our work has no constraints. Ocasstionally, I may need your assistance on progress reports and presentations if you are funded through specific grants.
+   > Since my funding source are mainly from NSF or unrestricted from industry, our work has few constraints. Ocasstionally, I may need your assistance on progress reports and presentations if you are funded through specific grants.
 
 1. If your advisor made you work on a project in their area that you are least interested in (e.g. for a grant) would you still be
 excited doing that work? [Useful for choosing between advisors]
    > It is extremely unlikely that you have to work on something you're not interested in.
 
 1. If you run out of your primary funding for a student how do you expect the student to handle that" [advisor’s responsibility / you’ll have to write a grant with me / dept will cover the student / you have to find their own funding]
-   > One main responsibility of a professor is finding funding to support their students, and I have been quite luckly to have sufficient funding to support all of my students (including summer).   However, as a fallback, the department can also cover the student with TA-ship.  CS@GMU is *very good* at providing Ph.D. students TA-ships.  
+   > One main responsibility of a professor is finding funding to support their students, and I have been quite luckly to have sufficient funding to support all of my students (including summer).   However, as a fallback, the department can also cover the student with TA-ship.  CS@GMU is *very good* at providing Ph.D. students TA-ships.
 
 1. What does the quals process look like?
    > The department has a [very specific guideline](https://cs.gmu.edu/current-students/doctoral-students/comprehensive-exam-new/) that students need to follow for the comprehensive exam. In short, it's quite straightforward and the student needs to write a paper describing the research area and problem they want to work on and present that paper.
@@ -110,7 +110,7 @@ excited doing that work? [Useful for choosing between advisors]
    > Yes. Co-advising can help you do research better (I was co-advised, btw). Let me know if you find another faculty at GMU that can help with your work. Even faculty/researchers outside GMU works too. We can reach out and see if there are opportunities for collaboration.
     
 1. Are you taking a student? Do you have funding to take students in this year (or, for which projects)
-   > We always are looking for new students each year. I plan to recruit 2-4 Ph.D. students this year.
+   > We always are looking for new students each year. I plan to recruit 2 Ph.D. students this year.
     
 1. What factors will affect whether or not you take a student?
    > Research interests, background, and motivation.
@@ -128,24 +128,24 @@ excited doing that work? [Useful for choosing between advisors]
   > If you come to GMU and want to work with me, let's chat.  We can start on a small project and see if it fits you. In the meantime, feel free to reach out to other faculty and explore different opportunities.
     
 - Are there other faculty you think I'd be a good match for?
-  > Yes! Check out the list of [[https://cs.gmu.edu/directory/by-category/faculty/][faculty members]]. Areas that overlap with mine include AI/ML/Security.
+  > Yes! Check out the list of [faculty members](https://cs.gmu.edu/directory/by-category/faculty/). Areas that overlap with mine include AI/ML/Security.
 
 ## Co-advising
 1. How much overlap would they have in research?
    > Depends. Ask me if you're interested in having co-advising.
      
 1. Have these advisors co-advised in the past? Or worked together in the past?
-   > Depends on which advisors
+   > I do co-advise with other faculty. Typcially we share the same interest area (e.g., software analysis).
     
 ## Lab Culture
 1. How often do grad students get to attend conferences? [Pace + What constraints]
-   > I support **all** students in my lab to attend conferences. 
+   > If you have a full paper at a conference, even not as first author, I will support your travel to the conference to present it. I also encourage (and pay for) you and other lab members to go to local conferences or workshops (e.g., PL meetings at school in the Northeast region such as Stevens, Princeton, UPenn).
    
 1. Do students mostly work with senior students or directly with professor?
    >  Mostly they work directly with me, but are also encouraged to work with senior students with similar interests.
      
 1. How many conferences are students expected to target a year? [remember pubs $\neq$ submissions]
-  > One first author paper *submission* for a *major* conference each year (e.g., ICSE, FSE, ASE, ISSTA, PLDI, OOPSLA).
+   > One first author paper *submission* for a *major* conference each year (e.g., ICSE, FSE, ASE, ISSTA, PLDI, OOPSLA). Essentially I expect you get some results to present after a full year of research.
    
 1. How often do students take time off? Are there lab / department outings/events?
    > Time off: Whenever you feel like you need it (seriously!).
