@@ -1,7 +1,7 @@
-# Vietnamese Professors in Computer Science 
+# Vietnamese Professors in Computer Science in the US
 
 -   **Goal**: for students interested in pursuing a Ph.D. in Computer
-    Science under the guidance of a Vietnamese prof. Here's a
+    Science under the guidance of a Vietnamese professor. Here's a
     [document](https://dynaroars.github.io/pubs/demystify.pdf)
     that can help _demystify the PhD Admission process in the US_.
 -   **Inclusion Criteria**: Vietnamese, full-time
@@ -21,16 +21,13 @@
     -   FM: Formal Methods
     -   CV: Computer Vision
 
-
-## In the US
-
-
   Name                                                                                                          | University                                  |Research Areas
   --------------------------------------------------------------------------------------------------------------| --------------------------------------------|--------------------
   [Hieu Bui](https://engineering.catholic.edu/research-and-faculty/faculty-profiles/eecs/hieu-bui/index.html)   |Catholic University of America               |Molecular Computing
   [Tommy Dang](http://www.myweb.ttu.edu/tnhondan/index.html)                                                    |Texas Tech University                        |Visual
   [Minh N. Do](https://minhdo.ece.illinois.edu/)                                                                |University of Illinois at Urbana-Champaign   |Graphics/Signal Processing/AI
   [AnHai Doan](https://pages.cs.wisc.edu/~anhai/)                                                               |University of Wisconsin-Madison              |Data Management
+  [Tri Dao](https://tridao.me/)                                                                                 |Princeton                                   | AI/ML
   [Thang N. Dinh](http://www.people.vcu.edu/~tndinh/)                                                           |Virginia Commonwealth University             |Data Mining; Security
   [Quoc Tran Dinh](https://quoctd.web.unc.edu/)                                                                 |University of North Carolina                 |ML
   [Viet Tung Hoang](http://www.cs.fsu.edu/~tvhoang)                                                             |Florida State University                     |Cryptography
@@ -68,18 +65,6 @@
   [My Thai](https://www.cise.ufl.edu/~mythai/)                                                                  |University of Florida                        |Data Mining; ML
   [Duc (David) Tran](https://www.cs.umb.edu/~duc/www/)                                                          |University of Massachusetts-Boston           |Networking
   [Dung H. Tran](https://sites.google.com/view/v2a2/about)                                                      |University of Nebraska-Lincoln               |Logic; FM
-  [Son Tran](http://www.cs.nmsu.edu/~tson)                                                                  |New Mexico State                             |Multi-Agent Systems
+  [Son Tran](http://www.cs.nmsu.edu/~tson)                                                                      |New Mexico State                             |Multi-Agent Systems
   [Ni Trieu](https://nitrieu.github.io/)                                                                        |Arizona State University                     |Security
-  [Tu Vu](https://tuvllms.github.io) |Virginia Tech | NLP; ML
-
-## Non-US
-
-> This list is quite incomplete as I just started to collect data for it, mainly from [CSRankings](https://csrankings.org) database.  Please help add data through Github requests (see above).  Also keep in mind the inclusion rules above, e.g., must be equivalent to tenured/tenure track in the US (i.e., not teaching, adjunct, research) and can *solely* advise CS Ph.D. students (in short, same rules as CSRankings).  
-
-Name                                                     | University                                           |Research Areas
----------------------------------------------------------| -----------------------------------------------------|--------------------
-[Thang Bui](https://thangbui.github.io)                  | Australian National University, Australia            | AI
-[Du Huynh](https://research-repository.uwa.edu.au/en/persons/du-huynh) | University of Western Australia        | CV
-[Bach Le](https://xuanbachle.github.io)                  | University of Melbourne, Australia                   | SE
-[Tan Nguyen](https://tanmnguyen89.github.io)             | National University of Singapore                     | AI
-[Long Tran-Thanh](https://human-agentlearning.github.io) | University of Warwick, UK                            | AI; Game Theory
+  [Tu Vu](https://tuvllms.github.io)                                                                            |Virginia Tech                                | NLP; ML
