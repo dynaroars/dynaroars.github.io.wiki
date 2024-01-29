@@ -70,11 +70,9 @@
 
 # CS PhD Students' Stipend
 - *GTA* 
-  - $28K 9-month stipend for TA (guaranteed for 4 years) 
-  - $28K/3 = ~9K summer for the *first year* (~37.3K first year)
   - Full Tuition / Health Insurance / other benefits typical for R1 universities
 - *GRA*: depending on advisor but at a minimum as good as GTA (usually better)
-  - Overhead/Indirect: 58.9% (of MTDC). In short, about 70K / Ph.D. student
+  - Overhead/Indirect: 58.9% (of MTDC). In short, about $70K budget per Ph.D. student
 
 # PhD Application Info
 - 2 LoRs
