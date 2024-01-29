@@ -1,47 +1,32 @@
-::: {#content .content}
-::: {#table-of-contents role="doc-toc"}
-## Table of Contents
+# Collaborators and Students
 
-::: {#text-table-of-contents role="doc-toc"}
--   [1. Collaborators](#org800c31d)
-:::
-:::
+> People that I have [published](https://dynaroars.github.io/#publications) at least 2 papers together.
 
-::: {#outline-container-org800c31d .outline-2}
-## [1.]{.section-number-2} Collaborators {#org800c31d}
+Collaborators                           |Affiliations                              |#Papers  | Last Paper Together In
+----------------------------------------|------------------------------------------|---------|------------------------
+Prof. Matt Dwyer                        |   UVA                                    |3        |2024
+Dr. Quoc-Sang Phan                      |   Meta                                   |4        |2023
+Dr. Chanh Le                            |   Algorand                               |2        |2022
+Dr. German Regis                        |   Univrersity of Río Cuarto              |6        |2022
+Prof. Hamid Bagheri                     |   UNL                                    |7        |2022
+Dr. Simón Gutiérrez Brida               |   University of Río Cuarto               |6        |2022
+Prof. Marcelo Frias                     |   UTexas-El Paso                         |6        |2022
+Prof. Nazareno Aguirre                  |   University of Río Cuarto               |6        |2022
+Dr. Timos Antonopoulos                  |   Yale                                   |3        |2020
+Prof. Jeff Foster (Postdoc mentor)      |   Tuft                                   |2        |2019
+Prof. Claire Le Goues                   |   CMU                                    |5        |2017
+Prof. Deepak Kapur (PhD advisor)        |   University of New Mexico               |5        |2017
+Prof. West Weimer                       |   University of Michigan                 |9        |2017
+Prof. Stephanie Forrest (PhD advisor)   |   Arizona State                          |9        |2017
+Prof. Thang Bui (MS advisor)            |   PSU                                    |3        |2009
+Dr. James F. Smith III                  |   Naval Research Laboratory              |12       |2007
+                                                                                             
+                                                                                             
+My Students                            | Affiliations          | #Papers    | Last Paper Together In
+-------------------------------------- | ----------------------| -----------|-----------------------
+Hai Duong (PhD)                        |   GMU                 |   2        |    2024 
+KimHao Nguyen (undergrad)              |   Jump Trading        |   8        |    2023
+Dr. Guolong Zheng (PhD)                |   A1Network           |   7        |    2022
+Didier Ishimwe (PhD)                   |   GMU                 |   2        |    2022
 
-::: {#text-1 .outline-text-2}
-People that I have at least 2 published papers with or collaborated on
-grant proposals.
 
-  Collaborators                           #Papers   Affiliations                            Last Paper Together In
-  --------------------------------------- --------- --------------------------------------- ------------------------
-  Dr. Chanh Le                            2         Algorand                                2022
-  Dr. German Regis                        6         Univrersity of Río Cuarto               2022
-  Dr. James F. Smith III                  12        Naval Research Laboratory               2007
-  Dr. Quoc-Sang Phan                      4         Meta                                    2023
-  Dr. Simón Gutiérrez Brida               6         University of Río Cuarto                2022
-  Dr. Timos Antonopoulos                  2         Yale                                    2022
-  Prof. Marcelo Frias                     6         Instituto Tecnológico de Buenos Aires   2022
-  Prof. Claire Le Goues                   5         CMU                                     2017
-  Prof. Deepak Kapur (PhD advisor)        5         University of New Mexico                2017
-  Prof. Eric Koskinen                     1         Stevens Institution of Technology       2022
-  Prof. Hamid Bagheri                     7         UNL                                     2022
-  Prof. Jeff Foster (Postdoc mentor)      2         Tuft                                    2019
-  Prof. Matt Dwyer                        2         UVA                                     2021
-  Prof. Mike Hicks                        1         UMD                                     2017
-  Prof. Nazareno Aguirre                  6         University of Río Cuarto                2022
-  Prof. Qiben Yan                         1         Michigan State                          2023
-  Prof. Stephanie Forrest (PhD advisor)   9         Arizona State                           2017
-  Prof. Thang Bui (MS advisor)            3         PSU                                     2009
-  Prof. West Weimer                       9         University of Michigan                  2017
-  Prof. Xiaokang Qiu                      1         Purdue                                  2019
-  My students                                                                                
-  Hai Duong (PhD)                         1         GMU                                      
-  KimHao Nguyen (undergrad)               8         Jump Trading                            2023
-  Dr. Guolong Zheng (PhD)                 7         A1Network                               2022
-  Didier Ishimwe                          2         GMU                                     2021
-                                                                                             
-:::
-:::
-:::
