@@ -2,10 +2,10 @@
 
 -   **Goal**: for students interested in pursuing a Ph.D. in Computer
     Science under the guidance of a Vietnamese professor. Here's a
-    [document](https://dynaroars.github.io/pubs/demystify.pdf)
+    [document](https://nguyenthanhvuh.github.io/phd-cs-us/demystify.pdf)
     that can help _demystify the PhD Admission process in the US_.
 -   **Inclusion Criteria**: Vietnamese, full-time
-    (tenured/tenure-track), and can **solely advise** Ph.D students in
+    (tenured/tenure-track), and can **solely advise** Ph.D. students in
     Computer Science. Similar to the [inclusion
     criteria](https://csrankings.org/faq.html) at
     [CSRankings.org](https://csrankings.org)
