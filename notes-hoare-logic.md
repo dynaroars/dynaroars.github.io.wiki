@@ -91,7 +91,7 @@ specification, i.e., reasoning about program correctness using *pre* and
 
 Fill in `P,S,Q` to make the following Hoare tripples valid.
 
-1.  `{Q} x:=3 {x = 8}`
+1.  `{P} x:=3 {x = 8}`
 
 2.  `{P} x:= y - 3 {x = 8}`
 
