@@ -323,25 +323,24 @@ and postcondition `Q: i==N`.
     3.  Thus this loop invariant is not sufficiently strong for us to
         prove the program.
 
-        **Important**: as mentioned [here](#li-to-use), not being able
+        **Important**: as mentioned, not being able
         to prove simply means we cannot prove it using this loop
         invariant. It **does not** mean that you disprove it or show
         that the Hoare triple is invalid. (in fact, we know the Hoare
-        tripple is valid if we used a different loop invariant, e.g., i
-        \<= N )
+        tripple is valid if we used a different loop invariant, e.g., `i <= N` )
 
-## Loop Invariants
+# Loop Invariants
 
 At a high level, loop invariant capture the meaning of the loop, and
 thus help understand and reason about the loop. They are especially
-helpful for automatic verification (e.g., using [Hoare](#hoare) logic)
+helpful for automatic verification (e.g., using [Hoare](#hoare-logic) logic)
 
 A loop invariant is a property `I` that always holds at the **loop
 entrance**. This means that `I` (i) holds when the loop entered and (ii)
 is preserved after the loop body is executed (i.e., `I` is an inductive
 loop invariant).
 
-### Where is the loop invariant `I`?
+## Where is the loop invariant `I`?
 
 If you have a loop that looks like
 
@@ -373,7 +372,7 @@ while (b){
 }
 ```
 
-### What is the loop invariant `I`?
+## What is the loop invariant `I`?
 
 We will use an example to demonstrate loop invariants. Consider a simple
 program
@@ -411,7 +410,7 @@ property that is true at `[I]`):
     which itself is `>=0` and never changed.
 4.  `i <= N`: because `i` can only either be `0` or `N`, and `N >=0`.
 
-### Which loop invariants to use?
+## Which loop invariants to use?
 
 An important question to ask is which of these invariants are useful?
 Typically, the more stronger the better as they capture the meaning of
@@ -435,12 +434,12 @@ programs:
 2.  if we use insufficiently strong loop invariants, then we will *not*
     be able to prove the program is correct.
 
-The [*loop*]{.spurious-link target="LOOP"} section in Hoare logic gives
+The [*loop*](#loop) section in Hoare logic gives
 concrete examples demonstrating these two cases.
 
 Thus, this gives an **crucial** observation: if we can prove that a
 program is correct (e.g., using Hoare logic), then it is really correct.
 However, if we cannot prove that the program is correct, then we do not
 know whether the program is correct or not (it could really be wrong, or
-it is actually correct but we can\'t prove it because we use rather weak
+it is actually correct but we can't prove it because we use rather weak
 loop invariants).
