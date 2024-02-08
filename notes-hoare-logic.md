@@ -115,12 +115,12 @@ different kind of (imperative) program statements as shown below.
 ### Quick summary of Hoare rules
 
 
-  | Statement             | `S`                    | `wp(S, Q)`                                 | Comment                                                                  |
-  |-----------------------|------------------------|--------------------------------------------|--------------------------------------------------------------------------|
-  | [*Assignment*]        | `x := E`               | `Q[x/E]`                                   | replace all occurences of the variable `x` in `Q` with the expresion `E` |
-  | [List of Assignments] | `S1;S2`                | `wp(S1, wp(S2,Q))`                         |                                                                          |
-  | [*Conditional*        | `if b then S1 else S2` | `b => wp(S1,Q) & !b => wp(S2,Q)`           |                                                                          |
-  | [*Loop*]              | `while b do S`         | `(I) & (I & B => wp(S,I)) & (I & !B => Q)` | `I` is a user supplied loop invariant                                    |
+  | Statement                                 | `S`                    | `wp(S, Q)`                                 | Comment                                                                  |
+  |-------------------------------------------|------------------------|--------------------------------------------|--------------------------------------------------------------------------|
+  | [Assignment](#assignment)                 | `x := E`               | `Q[x/E]`                                   | replace all occurences of the variable `x` in `Q` with the expresion `E` |
+  | [List of Statements](#list-of-statements) | `S1;S2`                | `wp(S1, wp(S2,Q))`                         |                                                                          |
+  | [Conditional](#conditional)               | `if b then S1 else S2` | `b => wp(S1,Q) & !b => wp(S2,Q)`           |                                                                          |
+  | [Loop](#loop)                             | `while b do S`         | `(I) & (I & B => wp(S,I)) & (I & !B => Q)` | `I` is a user supplied loop invariant                                    |
 
 ### ASSIGNMENT
 
@@ -183,9 +183,10 @@ Example:
     
     WP(if x > 0 then y :=x  else y:= 0,  y > 0) 
     = (x>0 => WP(y:=x, y >0)) & (x<=0 => WP(y:=0, y>0))
-    = (x > 0 => x > 0)  &  (x <= 0  =>  0 > 0)
-    = True & x > 0   
-    = x > 0 # (0> 0 is false,  and so !(x<=0) or false is !(x<=0) = x>0)
+    = (x > 0 => x > 0)      &  (x <= 0  =>  0 > 0)
+    = !(x > 0) || (x > 0)   &  !(x <= 0) || False
+    =       True           &         x > 0   
+    =                    x > 0  
 
 Note: Instead of using `=>` (imply), which might be confusing to some,
 we can use just `!` (not) and `||` (or)
@@ -213,14 +214,14 @@ As can be seen, the WP for loop consists of 3 conjuncts:
     exiting the loop, the post condition holds
 
 Thus, to compute WP for loop, you would need to come up with invariants.
-Moreover, as [*mentioned*]{.spurious-link target="Loop Invariants"}, we
+Moreover, as [mentioned](#loop-invariants), we
 will need to pick a sufficiently strong loop invariants to be able to
 prove the program. Note that we will always able to create the weakest
 WP, but it might not be good enough to prove the program at the end.
 
 Below we demonstrate the computation of WPs using sufficiently and
 insufficiently strong invariants. We use the same example program used
-[here](#li):
+[here](#what-is-a-loop-invariant):
 
 ``` c
 // {N >= 0} 
@@ -345,7 +346,6 @@ loop invariant).
 If you have a loop that looks like
 
     while (b){
-      // I 
       //loop body
     }
 
@@ -372,7 +372,7 @@ while (b){
 }
 ```
 
-## What is the loop invariant `I`?
+## What is a loop invariant?
 
 We will use an example to demonstrate loop invariants. Consider a simple
 program
