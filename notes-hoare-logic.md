@@ -341,7 +341,7 @@ entrance**. This means that `I` (i) holds when the loop entered and (ii)
 is preserved after the loop body is executed (i.e., `I` is an inductive
 loop invariant).
 
-## Where is the loop invariant `I`?
+## Where is the loop invariant?
 
 If you have a loop that looks like
 
@@ -362,7 +362,7 @@ while (True){
 Then the loop invariant `I` is right when you enter the loop, as
 indicated by `[I]` in the code above.
 
-Note that `I` is not located **after** the guard condition `b` is
+Note that `I` is **not** located **after** the guard condition `b` is
 satisfied, e.g.,
 
 ``` c
