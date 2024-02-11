@@ -226,7 +226,7 @@ insufficiently strong invariants. We use the same example program used
 ``` c
 // {N >= 0} 
 i := 0;
-while(true){
+while(True){
   // [I]: loop invariants here
   if(!i < N) break;
   i := N;
@@ -392,7 +392,7 @@ this program into an equivalent one:
 ``` c
 // {N >= 0} 
 i := 0;
-while(true){
+while(True){
   // [I]: loop invariants here
   if(!i < N) break;
   i := N;
@@ -403,7 +403,7 @@ while(true){
 The `while` loop in this program has many possible loop invariants (any
 property that is true at `[I]`):
 
-1.  `true` : is always a loop invariant, but it is very weak and
+1.  `True` : is always a loop invariant, but it is very weak and
     trivial, i.e., almost useless for any analysis
 2.  `N >= 0`: because `N>0` is a precondition and `N` is never changed
 3.  `i>=0`: because `i` is initalized to `0` can only changed to `N`,
