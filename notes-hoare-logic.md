@@ -120,7 +120,7 @@ different kind of (imperative) program statements as shown below.
   | [Assignment](#assignment)                 | `x := E`               | `Q[x/E]`                                   | replace all occurences of the variable `x` in `Q` with the expresion `E` |
   | [List of Statements](#list-of-statements) | `S1;S2`                | `wp(S1, wp(S2,Q))`                         |                                                                          |
   | [Conditional](#conditional)               | `if b then S1 else S2` | `b => wp(S1,Q) & !b => wp(S2,Q)`           |                                                                          |
-  | [Loop](#loop)                             | `while b do S`         | `(I) & (I & B => wp(S,I)) & (I & !B => Q)` | `I` is a user supplied loop invariant                                    |
+  | [Loop](#loop)                             | `while b do S`         | `(I) & (I & b => wp(S,I)) & (I & !b => Q)` | `I` is a user supplied loop invariant                                    |
 
 ### ASSIGNMENT
 
