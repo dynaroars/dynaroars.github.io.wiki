@@ -99,20 +99,21 @@ Fill in `P,S,Q` to make the following Hoare tripples valid.
 
 4.  `{x < 0} while(x!=0) do x := x - 1 {Q}`
 
-## Computing Weakest Preconditions
+## (Partial Correctness) Verification using Hoare Logic
 
 We can automatically verify (partial) program correctness using Hoare
 Triples and weakest preconditions. To prove `{P} S {Q}` is valid, i.e.,
 to prove the program `S` is correct wrt to the precondition `P` and
-postcondition `Q`, we check that `P => wp(S, Q)` is valid. Here, the
-function **wp** returns the weakest precondition allowing the program
-`S` to achieve the postcondition `Q`.
-
+postcondition `Q`, we form a **verification condition** `P => wp(S, Q)` and check that it is valid. Here, the
+function **wp** returns the **weakest precondition** (WP) allowing the program
+`S` to achieve the postcondition `Q`.  
 Thus, to show the validity of `{P} S {Q}`, we show that `P` implies
-(`=>`) the WP of `S` wrt to `Q`. Hoare defines rules to obtain the WP of
-different kind of (imperative) program statements as shown below.
+(`=>`) the WP of `S` wrt to `Q`.
 
-### Quick summary of Hoare rules
+
+### Computing Weakest Preconditions
+
+Hoare defines rules to obtain the WP of different kind of (imperative) program statements as shown below.
 
 
   | Statement                                 | `S`                    | `wp(S, Q)`                                 | Comment                                                                  |
@@ -144,6 +145,11 @@ Example:
     = 3 + y > 0  
     = y > -3
     Thus, we have {y > -3}  x := 3 {x + y> 0}
+
+
+    WP(x:=3, {y > 0) 
+    = y > 0    # because there is no `x` in `y > 0`, the result is just `y > 0`
+    Thus, we have {y > 0}  x := 3 y > 0}
 
 ### LIST of statements
 
@@ -198,7 +204,7 @@ we can use just `!` (not) and `||` (or)
 ### LOOP
 
 Unlike other statements where we have rules to compute WP automatically,
-for loop, we (the user) need to supply a *loop invariant* `I` obtain
+for loop, we (the user) need to supply a **loop invariant** `I` obtain
 the WP of loop. The WP for loop is:
 
 ```
@@ -334,12 +340,11 @@ and postcondition `Q: i==N`.
 
 At a high level, loop invariant capture the meaning of the loop, and
 thus help understand and reason about the loop. They are especially
-helpful for automatic verification (e.g., using [Hoare](#hoare-logic) logic)
+helpful for automatic verification (e.g., using [Hoare](#hoare-logic) logic).
 
 A loop invariant is a property `I` that always holds at the **loop
 entrance**. This means that `I` (i) holds when the loop entered and (ii)
-is preserved after the loop body is executed (i.e., `I` is an inductive
-loop invariant).
+is preserved after the loop body is executed.  `I` is also called an **inductive loop invariant**.
 
 ## Where is the loop invariant?
 
@@ -378,7 +383,7 @@ We will use an example to demonstrate loop invariants. Consider a simple
 program
 
 ``` c
-// {N >= 0} 
+// {N >= 0}  // pre condition
 i := 0;
 while(i < N){
   i := N;
@@ -390,7 +395,7 @@ To make it easier to see where loop invariants are, we first transform
 this program into an equivalent one:
 
 ``` c
-// {N >= 0} 
+// {N >= 0} // pre condition
 i := 0;
 while(True){
   // [I]: loop invariants here
@@ -412,11 +417,11 @@ property that is true at `[I]`):
 
 ## Which loop invariants to use?
 
-An important question to ask is which of these invariants are useful?
+An important question to ask is which loop invariants are useful?
 Typically, the more stronger the better as they capture the meaning of
 the loop more precisely (thus `true` is not very useful). However, the
 answer really depends on the task we are trying to achieve. If the task
-is to prove a very weak property, then we might not need strong loop
+is to prove a very weak (trivial) property, then we might not need strong loop
 invariants, e.g., for instance to prove that `N >= 0` as the
 postcondition, then we only need the loop invariant `N >= 0`. Vice
 versa, if the task is to prove a strong property such as `i=N`, then we
@@ -431,15 +436,14 @@ programs:
 
 1.  if we use sufficiently strong loop invariants, then we will be able
     to prove the program is correct.
-2.  if we use insufficiently strong loop invariants, then we will *not*
+2.  if we use insufficiently strong loop invariants, then we will **not***
     be able to prove the program is correct.
 
 The [*loop*](#loop) section in Hoare logic gives
 concrete examples demonstrating these two cases.
 
-Thus, this gives an **crucial** observation: if we can prove that a
+Thus, this gives an **crucial observation****: if we can prove that a
 program is correct (e.g., using Hoare logic), then it is really correct.
 However, if we cannot prove that the program is correct, then we do not
-know whether the program is correct or not (it could really be wrong, or
-it is actually correct but we can't prove it because we use rather weak
-loop invariants).
+know whether the program is correct or not: it could be wrong, or
+it is actually correct but we can't prove it.
