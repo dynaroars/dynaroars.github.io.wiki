@@ -101,8 +101,8 @@ Fill in `P,S,Q` to make the following Hoare tripples valid.
 
 ## (Partial Correctness) Verification using Hoare Logic
 
-We can automatically verify (partial) program correctness using Hoare
-Triples and weakest preconditions. To prove `{P} S {Q}` is valid, i.e.,
+We can automatically verify (partial) program correctness using HoareT
+triples and weakest preconditions. To prove `{P} S {Q}` is valid, i.e.,
 to prove the program `S` is correct wrt to the precondition `P` and
 postcondition `Q`, we form a **verification condition** `P => wp(S, Q)` and check that it is valid. Here, the
 function **wp** returns the **weakest precondition** (WP) allowing the program
@@ -112,8 +112,7 @@ Thus, to show the validity of `{P} S {Q}`, we show that `P` implies
 
 
 ### Computing Weakest Preconditions
-
-Hoare defines rules to obtain the WP of different kind of (imperative) program statements as shown below.
+The function `wp(S,Q)` returns the weakest precondition (a logical formula) from a given program  `S`, and a formula `Q`. `wp` is defined using the following rules for different kind of (imperative) program statements as shown below.  
 
 
   | Statement                                 | `S`                    | `wp(S, Q)`                                 | Comment                                                                  |
@@ -208,7 +207,7 @@ for loop, we (the user) need to supply a **loop invariant** `I` obtain
 the WP of loop. The WP for loop is:
 
 ```
-    WP(while [I] b do S, Q) =  I & (I & b => WP(S,I) & (I & !b)  => Q)
+    WP(while [I] b do S, Q) =    I   &   (I & b) => WP(S,I)    &  (I & !b)  => Q   
 ```
 
 As can be seen, the WP for loop consists of 3 conjuncts:
@@ -219,15 +218,81 @@ As can be seen, the WP for loop consists of 3 conjuncts:
 3.  `(I & !b) =>  Q` (exiting the loop because `b` is false), when
     exiting the loop, the post condition holds
 
-Thus, to compute WP for loop, you would need to come up with invariants.
-Moreover, as [mentioned](#loop-invariants), we
-will need to pick a sufficiently strong loop invariants to be able to
-prove the program. Note that we will always able to create the weakest
-WP, but it might not be good enough to prove the program at the end.
 
-Below we demonstrate the computation of WPs using sufficiently and
-insufficiently strong invariants. We use the same example program used
-[here](#what-is-a-loop-invariant):
+
+Example:
+
+Let's consider the while loop
+```
+while(i < N){
+  i:=N
+}
+
+note that this is equivalent to 
+
+while(True){
+  // [I]: loop invariants here
+  if(!i < N) break;
+  i := N;
+}
+```
+
+Assume that we have found two loop invariants at `[I]` for this loop
+- `i <= N`
+- `N >= 0`
+
+Let's compute the WP of this loop using these loop invariants; also let's use `i == N` as `Q`
+```
+# Using loop invariant i <= N
+WP(while[i<=N] (i < N ) i := N, i == N)    
+=  i<=N & (i <= N & i < N) => WP(i:= N, i<=N) & (i<=N & !(i<N))  => i == N)
+# let's deal these 3 conjuncts one by one, easier that way
+
+1. i <= N
+
+2. (i <= N & i < N) => WP(i:= N, i<=N)
+   = i < N          =>  N <= N
+   = i < N          =>  True
+   =        True
+
+3. (i<=N & !(i<N))  => i == N)
+   = (i <= N  & i >= N)  => i == N
+   =     i == N   =>  i == N
+   =          True
+   
+# so these 3 conjuncts become
+i <= N  & True  & True
+= i <= N    #  the WP of the while loop
+
+
+
+# Using loop invariant N >= 0
+WP(while[N >= 0] (i < N ) i := N, i == N)    
+=  N >= 0 & (N >= 0 & i < N) => WP(i:= N, N >= 0) & (N >= 0 & !(i<N))  => i == N)
+# let's deal these 3 conjuncts one by one
+
+1. N >= 0
+
+2. (N >= 0 & i < N) => WP(i:= N, N >= 0)
+   = (N >= 0 & i < N) =>  N >= 0
+   =    True     # because a & b = > a    is True
+
+3. (N >= 0 & !(i<N))  => i == N)
+   = (N >= 0  & i >= N)  => i == N   # can't simplify much further, so just leave as is
+ 
+   
+# so these 3 conjuncts become
+N >= 0 &  (N >= 0  & i >= N)  => i == N  #  the WP of the while loop
+```
+    
+Thus, we get different WPs when we use different loop invariants.  As we will see later, this can affect our verification task. That is, if we pick a good or strong invariant, we can prove the program.  But if we pick a weak invariant, we cannot prove the program.  
+
+## Putting Everything Together
+
+Now that we know how to do WP, we can get back to program verification. Recall that to verify that the program `S` satisfies the precondition `P` and postcondition `Q` (i.e., the Hoare triple `{P} S {Q}` is valid), we create the verification condition (VC)  `P => WP(S, Q)` and check its validity, i.e., if the `VC` becomes `True`.  If the `VC` is valid, we have proved the program (i.e., it's correct wrt to the specs); otherwise, we cannot say anything about the program (we don't know if it's correct or not).  
+
+
+Example:
 
 ``` c
 // {N >= 0} 
