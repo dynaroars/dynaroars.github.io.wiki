@@ -36,7 +36,7 @@ specification, i.e., reasoning about program correctness using *pre* and
     `x=5 and y > 2`, if `z:x +y; z := z + 2` runs successfully, then we
     have `z > 9`
 
-## Partial and Total Correctness
+### Partial and Total Correctness
 
 -   **Partial**: assume `P` holds and `S` *successfully* executes, `Q`
     holds
@@ -106,13 +106,12 @@ triples and weakest preconditions. To prove `{P} S {Q}` is valid, i.e.,
 to prove the program `S` is correct wrt to the precondition `P` and
 postcondition `Q`, we form a **verification condition** `P => wp(S, Q)` and check that it is valid. Here, the
 function **wp** returns the **weakest precondition** (WP) allowing the program
-`S` to achieve the postcondition `Q`.  
-Thus, to show the validity of `{P} S {Q}`, we show that `P` implies
+`S` to achieve the postcondition `Q`. Thus, to show the validity of `{P} S {Q}`, we show that `P` implies
 (`=>`) the WP of `S` wrt to `Q`.
 
 
 ### Computing Weakest Preconditions
-The function `wp(S,Q)` returns the weakest precondition (a logical formula) from a given program  `S`, and a formula `Q`. `wp` is defined using the following rules for different kind of (imperative) program statements as shown below.  
+Let's look at weakest preconditions. The function `wp(S,Q)` returns the weakest precondition (a logical formula) from a given program  `S`, and a formula `Q`. `wp` is defined using the following rules for different kind of (imperative) program statements as shown below.  
 
 
   | Statement                                 | `S`                    | `wp(S, Q)`                                 | Comment                                                                  |
@@ -287,12 +286,14 @@ N >= 0 &  (N >= 0  & i >= N)  => i == N  #  the WP of the while loop
     
 Thus, we get different WPs when we use different loop invariants.  As we will see later, this can affect our verification task. That is, if we pick a good or strong invariant, we can prove the program.  But if we pick a weak invariant, we cannot prove the program.  
 
-## Putting Everything Together
+## Verification Condition
 
-Now that we know how to do WP, we can get back to program verification. Recall that to verify that the program `S` satisfies the precondition `P` and postcondition `Q` (i.e., the Hoare triple `{P} S {Q}` is valid), we create the verification condition (VC)  `P => WP(S, Q)` and check its validity, i.e., if the `VC` becomes `True`.  If the `VC` is valid, we have proved the program (i.e., it's correct wrt to the specs); otherwise, we cannot say anything about the program (we don't know if it's correct or not).  
+Now that we know how to do WP, we can continue with verifiation condition.  Recall that to verify that the program `S` satisfies the precondition `P` and postcondition `Q` (i.e., the Hoare triple `{P} S {Q}` is valid), we create the verification condition (VC)  `P => WP(S, Q)` and check its validity, i.e., if the `VC` becomes `True`.  If the `VC` is valid, we have proved the program (i.e., it's correct wrt to the specs); otherwise, we cannot say anything about the program, i.e., we don't know if it's correct or not.  
 
 
 Example:
+
+Consider the following program (the while loop is the same as the example shown [above](#loop)).  
 
 ``` c
 // {N >= 0} 
@@ -305,9 +306,16 @@ while(True){
 // {i = N} // post condition
 ```
 
-This program has several loop invariants at `[I]` including
-`N >= 0, i>=0, i <= N`. Also, the program can be written as
-`S: i := 0; while[i<=N] i < N do i:= N]`, with precondition `P: N >= 0`
+
+Let's prove that it is correct wrt to the given specs. Thus we first will compute the `wp` of the program wrt to the postcondition `Q`
+However, because this program contains a loop, so we need to provide a loop invariant. As with other loops, this loop has many invariant at  at `[I]`, e.g.,  `N >= 0, i>=0, i <= N`.       
+
+
+
+`wp(i := 0; while[i<=N] i < N do i:= N], i == N)`
+
+. Also, the program can be written as
+`, with precondition `P: N >= 0`
 and postcondition `Q: i==N`.
 
 1.  Example: using a *sufficiently* strong invariant
