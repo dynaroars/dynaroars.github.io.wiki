@@ -288,7 +288,7 @@ Thus, we get different WPs when we use different loop invariants.  As we will se
 
 ## Verification Condition
 
-Now that we know how to do WP, we can continue with verifiation condition.  Recall that to verify that the program `S` satisfies the precondition `P` and postcondition `Q` (i.e., the Hoare triple `{P} S {Q}` is valid), we create the verification condition (VC)  `P => WP(S, Q)` and check its validity, i.e., if the `VC` becomes `True`.  If the `VC` is valid, we have proved the program (i.e., it's correct wrt to the specs); otherwise, we cannot say anything about the program, i.e., we don't know if it's correct or not.  
+Now that we know how to do WP, we can continue with verifiation condition (VC).  Recall that to verify that the program `S` satisfies the precondition `P` and postcondition `Q` (i.e., the Hoare triple `{P} S {Q}` is valid), we create the VC  `P => WP(S, Q)` and check its validity, i.e., if the `VC` becomes `True`.  If the `VC` is valid, we have proved the program (i.e., it's correct wrt to the specs); otherwise, we cannot say anything about the program, i.e., we don't know if it's correct or not.  
 
 
 Example:
@@ -303,12 +303,46 @@ while(True){
   if(!i < N) break;
   i := N;
 }
-// {i = N} // post condition
+// {i == N} // post condition
 ```
 
 
-Let's prove that it is correct wrt to the given specs. Thus we first will compute the `wp` of the program wrt to the postcondition `Q`
-However, because this program contains a loop, so we need to provide a loop invariant. As with other loops, this loop has many invariant at  at `[I]`, e.g.,  `N >= 0, i>=0, i <= N`.       
+Let's prove that it is correct wrt to the given specs. 
+
+```
+P => WP(S, Q)
+(N >= 0) => WP([i:=0, while(...)], i == N)
+(N >= 0) => WP(i:=0, wp(while(...), i == N))  # wp rule for assignment
+```  
+
+
+We need to compute the WP the loop, which has many invariant at `[I]`, e.g.,  `N >= 0, i>=0, i <= N`. 
+
+1. Let's use the loop invariant `i <= N` and as shown [here](#loop), we get the WP of the loop as `i <= N`. We continue contructing the `VC` 
+
+```
+(N >= 0) => WP(i:=0, wp(while[i<= N](...), i == N))  # wp rule for assignment
+(N >= 0) => WP(i:=0, i <= N)  # wp of while becomes i <= N as shown above
+(N >= 0) => (0 <= N)  # wp for assignment
+True
+```  
+The `VC` becomes True and thus we were able to prove the program is correct wrt to the given specification.  
+
+
+
+Thus we first will compute the `wp` of the program wrt to the postcondition `Q`
+However, because this program contains a loop, so we need to provide a loop invariant. 
+
+
+2. What if we use a different loop invariant `N >= 0`.  The WP of the while loop using this loop invariant, as shown [above](#loop), will be `N >= 0 &  (N >= 0  & i >= N)  => i == N `.  We now use it to construct the `VC`:
+
+```
+(N >= 0) => WP(i:=0, wp(while[i<= N](...), i == N))  # wp rule for assignment
+(N >= 0) => WP(i:=0, N >= 0 &  (N >= 0  & i >= N)  => (i == N)  # wp of while as shown above
+(N >= 0) => (N >= 0 & (N >= 0 & 0 >= N) => 0 == N)  # wp for assignment
+(N >= 0) => (N >= 0 & True)  # wp for assignment
+True
+```  
 
 
 
