@@ -12,7 +12,7 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
    > I did my Ph.D. in CS in the University of New Mexico-Albuquerque.  I started wanting to work on evolutionary computing, and then gradually changed to software engineering and programming languages.  You can see my bio and CV on my [homepage](https://dynaroars.github.io).
    
 1. What have previous lab members done after getting their PhD? [Gone to industry?/Post-doc?/Professor?]
-   > So far I have only graduated one Ph.D. student: Guolong Zheng (2022) joined A10Networks.
+   > So far I have only graduated one Ph.D. student: Guolong Zheng (2022) joined A10Networks.  I also graduated an MS student, who now works at Oracle, and an undergrad, who works at Jump Trading.
    
 1. What is the lab structure? [how collaborative/disjointed are lab members' projects?]
    > Each Ph.D. student has projects that they lead. Lab members are encouraged to collaborate if there is a match. On average, you will likely work on one primary project (that you lead). You can also collaborate with other lab members. In weekly lab meetings, you will also hear about the progress of other projects.
