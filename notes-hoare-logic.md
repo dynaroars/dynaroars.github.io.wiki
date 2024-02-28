@@ -348,7 +348,7 @@ We need to compute the WP of the loop, which has many invariants at `[I]`, e.g.,
 1. Let's now use `N >= 0` as the loop invariant and as shown [here](#loop), we get the WP of the loop as `N >= 0 &  (N >= 0  & i >= N)  => i == N`.
 
     ```
-    (N >= 0) => WP(i := 0, wp(while[i <= N](...), i == N))  # wp rule for list of statements
+    (N >= 0) => WP(i := 0, wp(while[N >= 0](...), i == N))  # wp rule for list of statements
     (N >= 0) => WP(i := 0, N >= 0 &  ((N >= 0  & i >= N)  => (i == N))  # wp of while becomes i <= N as shown above
     (N >= 0) =>  (N >= 0 &  ((N >= 0  & 0 >= N)  => (0 == N)) # wp for assignment
     (N >= 0) =>  (N >= 0 &  0 == N  => 0 == N) # 
@@ -358,15 +358,21 @@ We need to compute the WP of the loop, which has many invariants at `[I]`, e.g.,
     ```  
     The `VC` is also `True` and **once again have proved the program is correct wrt to the given specification**.
 
-1. What if we use `True`.  The WP of the while loop using this loop invariant, as shown [above](#loop), will be `i >= N  => i == N`.  We now use it to construct the `VC`:
+1. What if we use `True`?  The WP of the while loop using this loop invariant, as shown [above](#loop), will be `i >= N  => i == N`.  We now use it to construct the `VC`:
 
 ```
 (N >= 0) => WP(i:=0, wp(while[i<= N](...), i == N))  # wp rule for assignment
 (N >= 0) => WP(i:=0, i >= N  => i == N)  # wp of while
-(N >= 0) =>  0 >= N  => 0 == N # wp for assignment
-(N >= 0) => (N >= 0 & True)  # wp for assignment
+(N >= 0) =>  (0 >= N  => 0 == N) # wp for assignment
 True
 ```  
+
+The `VC` is also `True` and **once again have proved the program is correct wrt to the given specification**.
+
+
+
+
+####################
 
 Thus we first will compute the `wp` of the program wrt to the postcondition `Q`
 However, because this program contains a loop, so we need to provide a loop invariant. 
