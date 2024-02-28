@@ -1,6 +1,6 @@
 # Hoare logic
 
-Method by [Tony Hoare](https://en.wikipedia.org/wiki/Tony_Hoare) to
+> Method by [Tony Hoare](https://en.wikipedia.org/wiki/Tony_Hoare) to
 verify that an imperative program is correct with respect to a given
 specification, i.e., reasoning about program correctness using *pre* and
 *post* conditions.
@@ -101,7 +101,7 @@ Fill in `P,S,Q` to make the following Hoare tripples valid.
 
 ## (Partial Correctness) Verification using Hoare Logic
 
-We can automatically verify (partial) program correctness using HoareT
+We can automatically verify (partial) program correctness using Hoare
 triples and weakest preconditions. To prove `{P} S {Q}` is valid, i.e.,
 to prove the program `S` is correct wrt to the precondition `P` and
 postcondition `Q`, we form a **verification condition** `P => wp(S, Q)` and check that it is valid. Here, the
@@ -222,15 +222,15 @@ As can be seen, the WP for loop consists of 3 conjuncts:
 Example:
 
 Let's consider the while loop
-```
+```python
 while(i < N){
   i:=N
 }
 
-note that this is equivalent to 
+# note that this is equivalent to 
 
 while(True){
-  // [I]: loop invariants here
+  # [I]: loop invariants here
   if(!i < N) break;
   i := N;
 }
@@ -239,22 +239,23 @@ while(True){
 Assume that we have found two loop invariants at `[I]` for this loop
 - `i <= N`
 - `N >= 0`
+- `True` # and yes, `True` is always a loop invariant (though very weak and likely useless)
 
 Let's compute the WP of this loop using these loop invariants; also let's use `i == N` as `Q`
 ```
 # Using loop invariant i <= N
-WP(while[i<=N] (i < N ) i := N, i == N)    
-=  i<=N & (i <= N & i < N) => WP(i:= N, i<=N) & (i<=N & !(i<N))  => i == N)
+WP(while[i <= N] (i < N ) i := N, i == N)
+=  i <= N & (i <= N & i < N) => WP(i := N, i <= N) & (i <= N & !(i < N))  => i == N)
 # let's deal these 3 conjuncts one by one, easier that way
 
 1. i <= N
 
-2. (i <= N & i < N) => WP(i:= N, i<=N)
+2. (i <= N & i < N) => WP(i := N, i <= N)
    = i < N          =>  N <= N
-   = i < N          =>  True
+   = i < N          =>   True
    =        True
 
-3. (i<=N & !(i<N))  => i == N)
+3. (i <= N & !(i < N))  => i == N)
    = (i <= N  & i >= N)  => i == N
    =     i == N   =>  i == N
    =          True
@@ -267,68 +268,105 @@ i <= N  & True  & True
 
 # Using loop invariant N >= 0
 WP(while[N >= 0] (i < N ) i := N, i == N)    
-=  N >= 0 & (N >= 0 & i < N) => WP(i:= N, N >= 0) & (N >= 0 & !(i<N))  => i == N)
+=  N >= 0 & (N >= 0 & i < N) => WP(i:= N, N >= 0) & (N >= 0 & !(i < N))  => i == N)
 # let's deal these 3 conjuncts one by one
 
 1. N >= 0
 
 2. (N >= 0 & i < N) => WP(i:= N, N >= 0)
    = (N >= 0 & i < N) =>  N >= 0
-   =    True     # because a & b = > a    is True
+   =    True     # because a & b = > a  is True
 
-3. (N >= 0 & !(i<N))  => i == N)
+3. (N >= 0 & !(i < N))  => i == N)
    = (N >= 0  & i >= N)  => i == N   # can't simplify much further, so just leave as is
  
    
 # so these 3 conjuncts become
 N >= 0 &  (N >= 0  & i >= N)  => i == N  #  the WP of the while loop
+
+# Using loop invariant True
+WP(while[True] (i < N ) i := N, i == N)    
+=  True & (True & i < N) => WP(i:= N, True) & (True & !(i < N))  => i == N)
+
+1. True
+
+2. (True & i < N) => WP(i:= N, True)
+   = True & i < N =>  True   
+   =   True 
+
+3. (True & !(i < N))  => i == N)
+   = (i >= N)  => i == N   # can't simplify much further, so just leave as is
+ 
+   
+# so these 3 conjuncts become
+i >= N  => i == N  #  the WP of the while loop
 ```
     
-Thus, we get different WPs when we use different loop invariants.  As we will see later, this can affect our verification task. That is, if we pick a good or strong invariant, we can prove the program.  But if we pick a weak invariant, we cannot prove the program.  
+Thus, we get different WPs when we use different loop invariants. As we will see later, this can affect our verification task. That is, if we pick a good or strong invariant, we can prove the program.  But if we pick a weak one, we might not be able to prove the program.
 
 ## Verification Condition
 
-Now that we know how to do WP, we can continue with verifiation condition (VC).  Recall that to verify that the program `S` satisfies the precondition `P` and postcondition `Q` (i.e., the Hoare triple `{P} S {Q}` is valid), we create the VC  `P => WP(S, Q)` and check its validity, i.e., if the `VC` becomes `True`.  If the `VC` is valid, we have proved the program (i.e., it's correct wrt to the specs); otherwise, we cannot say anything about the program, i.e., we don't know if it's correct or not.  
+Now that we know how to do WP, we can continue with **verifiation condition** (VC).  Recall that to verify that the program `S` satisfies the precondition `P` and postcondition `Q` (i.e., the Hoare triple `{P} S {Q}` is valid), we create the VC  `P => WP(S, Q)` and check its validity, i.e., if the `VC` becomes `True`.  If the `VC` is valid, we have proved the program (i.e., it's correct wrt to the specs); otherwise, we cannot say anything about the program, i.e., we don't know if it's correct or not.  
 
 
 Example:
 
-Consider the following program (the while loop is the same as the example shown [above](#loop)).  
+Consider the following program (note: this `while` loop is the same as the example in the [LOOP](#loop) section).
 
-``` c
-// {N >= 0} 
+``` python
+# {N >= 0} precondition 
 i := 0;
 while(True){
-  // [I]: loop invariants here
+  # [I]: loop invariants here
   if(!i < N) break;
   i := N;
 }
-// {i == N} // post condition
+# {i == N}  post condition
 ```
 
 
 Let's prove that it is correct wrt to the given specs. 
 
 ```
-P => WP(S, Q)
+P => WP(S, Q)   # create VC
 (N >= 0) => WP([i:=0, while(...)], i == N)
-(N >= 0) => WP(i:=0, wp(while(...), i == N))  # wp rule for assignment
+(N >= 0) => WP(i:=0, wp(while(...), i == N))  # wp rule for list of statements
 ```  
 
-
-We need to compute the WP the loop, which has many invariant at `[I]`, e.g.,  `N >= 0, i>=0, i <= N`. 
+We need to compute the WP of the loop, which has many invariants at `[I]`, e.g.,  `N >= 0, i>=0, i <= N, True`. 
 
 1. Let's use the loop invariant `i <= N` and as shown [here](#loop), we get the WP of the loop as `i <= N`. We continue contructing the `VC` 
 
+    ```
+    (N >= 0) => WP(i := 0, wp(while[i <= N](...), i == N))  # wp rule for list of statements
+    (N >= 0) => WP(i := 0, i <= N)  # wp of while becomes i <= N as shown above
+    (N >= 0) => (0 <= N)  # wp for assignment
+    True
+    ```  
+    The `VC` becomes `True` and **thus we were able to prove the program is correct wrt to the given specification**.
+
+1. Let's now use `N >= 0` as the loop invariant and as shown [here](#loop), we get the WP of the loop as `N >= 0 &  (N >= 0  & i >= N)  => i == N`.
+
+    ```
+    (N >= 0) => WP(i := 0, wp(while[i <= N](...), i == N))  # wp rule for list of statements
+    (N >= 0) => WP(i := 0, N >= 0 &  ((N >= 0  & i >= N)  => (i == N))  # wp of while becomes i <= N as shown above
+    (N >= 0) =>  (N >= 0 &  ((N >= 0  & 0 >= N)  => (0 == N)) # wp for assignment
+    (N >= 0) =>  (N >= 0 &  0 == N  => 0 == N) # 
+    (N >= 0) =>  (N >= 0 &    True) 
+    (N >= 0) =>  (N >= 0)
+    True
+    ```  
+    The `VC` is also `True` and **once again have proved the program is correct wrt to the given specification**.
+
+1. What if we use `True`.  The WP of the while loop using this loop invariant, as shown [above](#loop), will be `i >= N  => i == N`.  We now use it to construct the `VC`:
+
 ```
 (N >= 0) => WP(i:=0, wp(while[i<= N](...), i == N))  # wp rule for assignment
-(N >= 0) => WP(i:=0, i <= N)  # wp of while becomes i <= N as shown above
-(N >= 0) => (0 <= N)  # wp for assignment
+(N >= 0) => WP(i:=0, i >= N  => i == N)  # wp of while
+(N >= 0) =>  0 >= N  => 0 == N # wp for assignment
+(N >= 0) => (N >= 0 & True)  # wp for assignment
 True
 ```  
-The `VC` becomes True and thus we were able to prove the program is correct wrt to the given specification.  
-
-
 
 Thus we first will compute the `wp` of the program wrt to the postcondition `Q`
 However, because this program contains a loop, so we need to provide a loop invariant. 
@@ -361,21 +399,21 @@ and postcondition `Q: i==N`.
     1.  Apply the WP to the program, which is a list of statements.
 
             WP([i := 0; while[i<=N] i < N do i:= N], i = N) 
-            = WP(i := 0; WP(while[i<=N] i < N do i:=N], i = N)  //WP rule for list of statements
+            = WP(i := 0; WP(while[i<=N] i < N do i:=N], i = N)  #WP rule for list of statements
 
     2.  Apply the WP to `while`
 
-            // Let's first compute WP(while[i<=N] i < N do i:=N, {i = N}). According to the WP rule for LOOP, we will have 3 conjuncts 
+            # Let's first compute WP(while[i<=N] i < N do i:=N, {i = N}). According to the WP rule for LOOP, we will have 3 conjuncts 
             1. i <= N
 
             2. (i <= N & i < N) => WP(i:=N, {i<=N})
                = i < N          =>  N <= N 
                = i < N          =>  True   
-               = True     // because !(i<N) or True  is true (anything or with true is true)
+               = True     # because !(i<N) or True  is true (anything or with true is true)
 
             3. (i <= N & !(i<N)) => i = N
                = i = N           => i = N
-               = True     // because !(i=N) | i = n  is True (a or !a is True)
+               = True     # because !(i=N) | i = n  is True (a or !a is True)
 
             =  i <= N & True & True
             =  i <= N
@@ -383,15 +421,15 @@ and postcondition `Q: i==N`.
     3.  After obtaining the WP `i<=N` for `while`, we continue with
         `WP(i:=0, i<=N)`
 
-            // WP([i := 0; while[i<=N] i < N do i:= N], i = N) = WP(i := 0, i<=N)
+            # WP([i := 0; while[i<=N] i < N do i:= N], i = N) = WP(i := 0, i<=N)
             WP(i := 0, i<=N)
-            = 0<=N  //WP rule for assignment
+            = 0<=N  #WP rule for assignment
 
     4.  Now we construct a *verification condition* (`vc`) to check that
         the given precondition `P: N >= 0` implies the WP `0<=N`
 
             P => WP([i := 0; while[i<=N] i < N do i:= N], {i = N}) 
-            = N>=0 =>  0<=N   // N>=0 is the given precondition and 0 <= N is the WP we obtain above for the program
+            = N>=0 =>  0<=N   # N>=0 is the given precondition and 0 <= N is the WP we obtain above for the program
             = True
 
         Because te given precondition `N>=0` implies `0<=N`, the Hoare
@@ -412,23 +450,23 @@ and postcondition `Q: i==N`.
             =
               1. N >= 0
               2. (N >=0 & i < N) => WP(i := N, N >= 0) = 
-                 (N >=0 & i < N) => i >= 0   // we can't simplify much, so just leave as is
+                 (N >=0 & i < N) => i >= 0   # we can't simplify much, so just leave as is
 
               3. N >=0 & !(i<N) => i =N
                  (N >= 0 & i >= N) => i = N
-                 i>= 0  => i = N  // we can't simplify much, so just leave as is
+                 i>= 0  => i = N  # we can't simplify much, so just leave as is
 
               =  N >=0 & (N >=0 & i < N) => i >= 0 & (i>= 0  => i = N)
 
             WP(i:=0; {N >=0 & (N >=0 & i < N) => i >= 0 & (i>= 0  => i = N)})
-              = (0 >= 0) & (0 >= 0 & 0 < N => 0 >= 0) & (0>=0 => 0 = N)  //apply WP for assignment and simplify
+              = (0 >= 0) & (0 >= 0 & 0 < N => 0 >= 0) & (0>=0 => 0 = N)  #apply WP for assignment and simplify
               =  TRUE    &      TRUE                  & 0 = N
               = 0 = N
 
     2.  Obtain the `vc`
 
-            P => 0 = N  // the given precondition implies 0 = N
-            (N >= 0) => 0 = N  // This is not valid, e.g., counterexample N=3
+            P => 0 = N  # the given precondition implies 0 = N
+            (N >= 0) => 0 = N  # This is not valid, e.g., counterexample N=3
 
         The `vc` is not valid and thus we were not able to prove the
         Hoare triple and hence do not know whether the program is
@@ -458,16 +496,16 @@ is preserved after the loop body is executed.  `I` is also called an **inductive
 If you have a loop that looks like
 
     while (b){
-      //loop body
+      #loop body
     }
 
 It is useful to transform it to this equivalent form
 
-``` c
+``` python
 while (True){
-  // [I] : loop invariant I is right here
+  # [I] : loop invariant I is right here
   if (!b) break
-  //loop body
+  #loop body
 }
 ```
 
@@ -477,10 +515,10 @@ indicated by `[I]` in the code above.
 Note that `I` is **not** located **after** the guard condition `b` is
 satisfied, e.g.,
 
-``` c
+``` python
 while (b){
-  //[I]  : incorrect location for loop invariant
-  //loop body
+  #[I]  : incorrect location for loop invariant
+  #loop body
 }
 ```
 
@@ -489,27 +527,27 @@ while (b){
 We will use an example to demonstrate loop invariants. Consider a simple
 program
 
-``` c
-// {N >= 0}  // pre condition
+``` python
+# {N >= 0}  # pre condition
 i := 0;
 while(i < N){
   i := N;
 }
-// {i = N} // post condition
+# {i = N} # post condition
 ```
 
 To make it easier to see where loop invariants are, we first transform
 this program into an equivalent one:
 
-``` c
-// {N >= 0} // pre condition
+``` python
+# {N >= 0} pre condition
 i := 0;
 while(True){
-  // [I]: loop invariants here
+  # [I]: loop invariants here
   if(!i < N) break;
   i := N;
 }
-// {i = N} // post condition
+# {i = N} post condition
 ```
 
 The `while` loop in this program has many possible loop invariants (any
