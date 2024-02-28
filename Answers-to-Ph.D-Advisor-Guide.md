@@ -86,7 +86,7 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
 ## Funding / Obligations
 
 1. Where does their funding primarily come from? [If military / industry-focused funding bothers you, figure this out]
-   > Most of my funding sources are from NSF and some are from the industry (e.g., unrestricted gifts from Amazon and Facebook).  All of my funded projects are on basic/fundamental scientific research.
+   > Most of my funding sources are from NSF and some are from the industry (e.g., gifts from Amazon and Facebook).  All of my funded projects are on basic/fundamental scientific research.
      
 1. What are their constraints from their funding source? [Some restrict research topic and change final deliverables. Some add work — writing progress reports, traveling, preparing presentations for the funding source or engineering overhead for integration]
    > Since my funding source are mainly from NSF or unrestricted from industry, our work has few constraints. Ocasstionally, I may need your assistance on progress reports and presentations if you are funded through specific grants.
@@ -102,7 +102,7 @@ excited doing that work? [Useful for choosing between advisors]
    > The department has a [very specific guideline](https://cs.gmu.edu/current-students/doctoral-students/comprehensive-exam-new/) that students need to follow for the comprehensive exam. In short, it's quite straightforward and the student needs to write a paper describing the research area and problem they want to work on and present that paper.
      
 1. Is there a TA requirement? / How often would I be expected to TA?
-   > There is no TA requirement from the university or the department. Nevertheless, I strongly recommend doing a TA in your first or second year, before you start focusing on research. Teaching is a great way to learn the fundamentals.  More practically, in some cases not having to support your GRA during the Spring/Fall semesters would allow me to support you more during the Summers.
+   > There is no TA requirement from the university or the department. Nevertheless, I strongly recommend doing a TA at least once or twice during your PhD. TA is a great way to get introduced to teaching, and can really help if you're interested in an academic career.  More practically, in some cases not having to support your GRA during the Spring/Fall semesters would allow me to support you during the Summers.
 
 ## Student-Advisor Fit / Placement
 
@@ -118,16 +118,16 @@ excited doing that work? [Useful for choosing between advisors]
 1. How do you anticipate your funding to change during my time as a student?
    > Your study will be *fully funded* either by a research or a teaching assistantship.
     
-- Do you think our research interests are a good match?
+1. Do you think our research interests are a good match?
   > Depends, take a look at my [[https://dynaroars.github.io][research lab]] and let me know.
     
-- Are there other students in my cohort that you're interested in working with? (If so, are you taking more than one student?)
-  > I do not know yet. I plan to recruit 2-4 Ph.D. students this year.
+1. Are there other students in my cohort that you're interested in working with? (If so, are you taking more than one student?)
+  > I do not know yet. I plan to recruit 2 Ph.D. students this year.
     
-- I'm interested in working with you. Do you think I'd have a good chance of working with you if I come to your university?
+1. I'm interested in working with you. Do you think I'd have a good chance of working with you if I come to your university?
   > If you come to GMU and want to work with me, let's chat.  We can start on a small project and see if it fits you. In the meantime, feel free to reach out to other faculty and explore different opportunities.
     
-- Are there other faculty you think I'd be a good match for?
+1. Are there other faculty you think I'd be a good match for?
   > Yes! Check out the list of [faculty members](https://cs.gmu.edu/directory/by-category/faculty/). Areas that overlap with mine include AI/ML/Security.
 
 ## Co-advising
@@ -138,19 +138,23 @@ excited doing that work? [Useful for choosing between advisors]
    > I do co-advise with other faculty. Typcially we share the same interest area (e.g., software analysis).
     
 ## Lab Culture
-1. How often do grad students get to attend conferences? [Pace + What constraints]
-   > If you have a full paper at a conference, even not as first author, I will support your travel to the conference to present it. I also encourage (and pay for) you and other lab members to go to local conferences or workshops (e.g., PL meetings at school in the Northeast region such as Stevens, Princeton, UPenn).
+   
+1. What equipments are provided to students?
+   > Depends on what you need.  But I purchase computers and electronics for my students (e.g., computers, laptops, monitors, headsets, kb, mouse, etc).
    
 1. Do students mostly work with senior students or directly with professor?
    >  Mostly they work directly with me, but are also encouraged to work with senior students with similar interests.
-     
+
+1. How often do grad students get to attend conferences? [Pace + What constraints]
+   > If you have a **full** paper at a conference, even not as first author, I will support your travel to the conference to present it. I also encourage you and other lab members to go to local conferences or workshops (e.g., PL meetings at school in the Northeast region such as Stevens, Princeton, UPenn). I also send my students to the annual Formal Techniques Summer School in CA every year.  
+   
 1. How many conferences are students expected to target a year? [remember pubs $\neq$ submissions]
    > One first author paper *submission* for a *major* conference each year (e.g., ICSE, FSE, ASE, ISSTA, PLDI, OOPSLA). Essentially I expect you get some results to present after a full year of research.
    
-1. How often do students take time off? Are there lab / department outings/events?
+1. How often do students take time off? Are there lab / department outings / events?
    > Time off: Whenever you feel like you need it (seriously!).
    > Lab dinner/gathering: Usually twice a semester (e.g., party at my house at the beginning and the end of a semester and during Thanksgiving).  We also go out to lunch often (typically after paper submission deadlines).
-   > Department outings/events: ther are many fun events throughout the semester in both the SWE group and the department. I highly encourage my students to attend these.   
+   > Department outings/events: ther are many fun events throughout the semester in both the SWE group and the department. I highly encourage my students to attend these.
 
 1. Are there snacks in the lab?
    > There are some snacks in the lab (shared with other SWE students).
