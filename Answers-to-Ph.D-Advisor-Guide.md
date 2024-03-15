@@ -6,6 +6,7 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
 ## Advisor Style & Expectations
 1. Does the professor have tenure yet? [engagement level, PhD might get interrupted]
    > No, not yet. I am an Assistant Prof., but applying for tenure this Spring'23 semester.
+
    > Note that when I moved to GMU in 2021, 2 of my Ph.D. students moved with me and one stayed at UNL to graduate the next semester. So no interruptions occured during the move.
 
 1. What is the professor’s formal training / background / PhD? [helps contextualize problems/approaches]
@@ -16,42 +17,52 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
    
 1. What is the lab structure? [how collaborative/disjointed are lab members' projects?]
    > Each Ph.D. student has projects that they lead. Lab members are encouraged to collaborate if there is a match. On average, you will likely work on one primary project (that you lead). You can also collaborate with other lab members. In weekly lab meetings, you will also hear about the progress of other projects.
+
    > As examples, Didier works on Complex analysis. KimHao on analyzing build systems.  Hai works on DNN verification.  Linhan works on DNN testing.  Hai and Linhan collaborate as their projects involve neural networks. 
 
 1. Does the advisor consider themselves a "hands-on" or "hands-off" advisor?
    > Usually I am more hands-on for junior students and help iron out many low-level details to the best extent possible. As students become more senior/mature, I would gradually transition to a hands-off advisor.
-   > That's typical scenario. Though if newly joined members are highly capable and indecent, then I become a hands-off advisor.
+
+   > However, if newly joined members are highly capable and independent, then I become a hands-off advisor.
 
 1. How does the advisor give feedback on papers/what is their feedback style?
    > for the students' first papers, I would ask for drafts and revise the draft iteratively with the students (e.g., through Overleaf). In many cases I would rewrite most of the students' drafts, especially the Intro and Evaluation, for their first papers.  This helps the students see how papers are written.  Same thing with paper rebuttals, I will work with the students and revise the writing directly.
+
    > As the students have more experiences, I will let go more and more and by the time the students can write the paper completely by themselves without much revision and editing from me.  Typically this happens by the 4th paper or 5th paper.  When this happens, you know you're about to graduate!
 
 1. How often does the advisor meet with their students? [1:1 or all together? Daily guidance by PI or post-doc?]
-   > we have weekly meeting where we read papers and talk about students' progress (typically 3-4 mins each students).  Students often talk to me about their projects for longer sessions whenever they need (and during paper deadlines, we often meet several times a day).
-   > **Inspired by Jia-Bin's approach**, many of my students work late and night and so do I (after kids gone to bed!). So lately I've been making myself available to work with my students at night whenever they need (often 10:00 PM - 11:30).
+   > we have weekly meeting where we report status (typically 3-4 mins each students) and then a student will talk in depth about their work (e.g., a problem they are working on, some work they just read about etc).  Students often talk to me about their projects for longer sessions whenever they need (and during paper deadlines, we often meet several times a day).
+
+   > Many of my students work late and night and so do I (after kids gone to bed!). So I've been making myself available to work with my students at night whenever they need (often 10:00 PM - 11:30). Not only with my grad students, but also with my undergrads.  We are all becoming night owls!
    
 1. Are there lab meetings? What are other meetings you will see your advisor in a group with other people?
-   > *Group meetings*: Lab-wise matter discussions. Everyone talks about what they have been doing in the past week and what they will do next week.
+   > *Dynaroars Group meetings*: Yes, weekly, in person in the CS dept.  Everyone talks about what they have been doing in the past week and what they will do next week.
+
    > *GMU Software Engineering Group meetings/seminars*: The SWE@GMU meetings is a place for presenting/discussing exciting papers in the field. We often invite faculty and speakers from various fields to talk about their work. This is an excellent opportunity to meet people outside of Dynaroars and your field.
 
 1. What does a group/lab meeting look like? [Or other relevant meetings]
-   > Each week we will read a paper (chosen by the students). We will actually spend 1-1.5 hrs reading that paper during the meeting.  Then we discuss the reading.
-   > Before reading the paper, we talk about our progress, e.g., each person talks about their work for about 2-4 mins. This is inspired by the [SCRUM](https://mwhicks1.github.io/papers/score.pdf) method used in the PLUM Lab at UMD.
+
+   > We start talking about our status, e.g., each person talks about their work for about 2-4 mins. This is inspired by the [SCRUM](https://mwhicks1.github.io/papers/score.pdf) method used in the PLUM Lab at UMD.
+
+   > Then we go in depth in some topic, e.g., a student might talk about some problem they are working on, show their computation on the board or results on their computer.  Sometimes we read papers or look at some existing tools/techniques.  We plan to use about an hr for this but usually it goes beyond an hr (I usually have to go pick up my kids at that time, but the students want to continue and so they keep going).  
 
 1. How many students are in the group? [Number of undergrad/masters/phd/post doc]
-    > Check out the [Dynaroars People section](https://dynaroars.github.io/#people). We are expanding and recruiting highly motivated students at all levels (PhD/MS/undergrad)! We have yet to have a postdoc, but I would be interested in hosting one if there is a good match.
+    > Check out the [Dynaroars People section](https://dynaroars.github.io/#people). Right now we have 5 PhD students (official + unofficial) and several undergrads! We have yet to have a postdoc, but I would be interested in hosting one if there is a good match.
 
 1. What progress does the advisor generally expect from a student in the course of a semester? [Submission/Publication pace]
    > I expect the student complete and **submit** a paper to one of the top conferences each year. It does not have to be accepted because the reviewing could be noisy, but it is curicial to complete a paper and submit it.
 
 1. What other expectations does the advisor have for their students: time/vacation/paper/project/experiment wise etc.
-   > I want you to *have FUN* with your research. 
-   > You will have *freedom to work on what you want* (of course it should be something related to my interest, but I am very opened to cross-disciplinary research).
-   > You have the *freedom to work wherever you want*.  I usually on campus so it is easier to find me for in-person meetings if you're in the lab.  
+   > I want you to *have FUN* with your research.
+
+   > You will have *freedom to work on what you want* (of course it should be something related to my interest, but I am very opened to your ideas).
+
+   > You have the *freedom to work wherever you want*.  But I usually on campus so it is easier to find me for in-person meetings if you're in the lab.  
+
    > For the project where you lead, you will *be in charge*, i.e., stay on top of the projects you and communicate well with all the collaborators involved.
 
 1. When have you given a letter of concern? Why?
-   > When a student does not meet the expectation (not completing and submitting work in a year) and needs to be on track. Here is the expected progress for a CS Ph.D. student. By the end of the second year, you should publish at least a second-author paper. You are doing well if you publish a first-author paper at that time. By the end of the third year, you are considered behind if you do not publish a first-author paper and are seriously behind if no good submissions were made. A typical student will have 4-5 publications.
+   > When a student does not meet the expectation (not completing and submitting work in a year) and needs to be on track. Here is the expected progress for a CS Ph.D. student. By the end of the second year, you should publish at least a second-author paper. You are doing well if you publish a first-author paper at that time. By the end of the third year, you are considered behind if you do not publish a first-author paper and are seriously behind if no good submissions were made. A typical student in SE/PL will have 4-5 publications.
 
 1. What do you do when students are struggling?
    > First, identify the problems, e.g., motivation, external obligations, implementation/technical skills, and communication issues. Then, talk with the student to develop strategies to address the problems.
@@ -153,11 +164,13 @@ excited doing that work? [Useful for choosing between advisors]
    
 1. How often do students take time off? Are there lab / department outings / events?
    > Time off: Whenever you feel like you need it (seriously!).
+
    > Lab dinner/gathering: Usually twice a semester (e.g., party at my house at the beginning and the end of a semester and during Thanksgiving).  We also go out to lunch often (typically after paper submission deadlines).
-   > Department outings/events: ther are many fun events throughout the semester in both the SWE group and the department. I highly encourage my students to attend these.
+
+   > Department outings/events: there are many fun events throughout the semester in both the SWE group and the department. I highly encourage my students to attend these.
 
 1. Are there snacks in the lab?
-   > There are some snacks in the lab (shared with other SWE students).
+   > I don't know.  There are might be snacks in the lab (shared with other SWE students).  When I was a grad student, I often steal pizza and food from other labs. 
      
 1. Is the professor in an 80/20 with a company? Are student’s research projects tied to industry funding?
    > No, but I actively collaborate with researchers from the industry (e.g., Facebook) and have industrial grants/awards (e.g., Amazon).  Some students’ projects are to solve industrial problems (and they get to do internships at cool companies)
@@ -172,4 +185,4 @@ excited doing that work? [Useful for choosing between advisors]
    > Mostly before the conference deadline, but many students like to work late. I also stay up quite late to chat with students if they need.
 
 1. How often are students expected to be contactable by their advisor. [Email, slack, hangouts. Online around the cl
-   > Unless I know you're completely off (e.g., vacation) or you're busy with finals or other obligations, I expect that you will be contactable in a day via Slack or email.
+   > Unless I know you're completely off (e.g., vacation) or you're busy with finals or other obligations, I expect that you will be contactable in a day via Discord or email.
