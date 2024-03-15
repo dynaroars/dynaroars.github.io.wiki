@@ -6,7 +6,7 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
 ## Advisor Style & Expectations
 1. Does the professor have tenure yet? [engagement level, PhD might get interrupted]
    > No, not yet. I am an Assistant Prof., but applying for tenure this Spring'23 semester.
-   > Note that when I moved to GMU in 2021, 2 of my Ph.D. students moved with me and the last one stayed at UNL and graduate the next semester. So no interruptions occured during the move.
+   > Note that when I moved to GMU in 2021, 2 of my Ph.D. students moved with me and one stayed at UNL to graduate the next semester. So no interruptions occured during the move.
 
 1. What is the professor’s formal training / background / PhD? [helps contextualize problems/approaches]
    > I did my Ph.D. in CS in the University of New Mexico-Albuquerque.  I started wanting to work on evolutionary computing, and then gradually changed to software engineering and programming languages.  You can see my bio and CV on my [homepage](https://dynaroars.github.io).
