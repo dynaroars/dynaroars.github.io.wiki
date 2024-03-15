@@ -9,7 +9,7 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
    > Note that when I moved to GMU in 2021, 2 of my Ph.D. students moved with me and one stayed at UNL to graduate the next semester. So no interruptions occured during the move.
 
 1. What is the professor’s formal training / background / PhD? [helps contextualize problems/approaches]
-   > I did my Ph.D. in CS in the University of New Mexico-Albuquerque.  I started wanting to work on evolutionary computing, and then gradually changed to software engineering and programming languages.  You can see my bio and CV on my [homepage](https://dynaroars.github.io).
+   > I did my Ph.D. in CS in the University of New Mexico-Albuquerque and then a postdoc at the University of Maryland.  I started wanting to work on evolutionary computing, and then gradually changed to software engineering and programming languages.  You can see my bio and CV on my [homepage](https://dynaroars.github.io).
    
 1. What have previous lab members done after getting their PhD? [Gone to industry?/Post-doc?/Professor?]
    > So far I have only graduated one Ph.D. student: Guolong Zheng (2022) joined A10Networks.  I also graduated an MS student, who now works at Oracle, and an undergrad, who works at Jump Trading.
