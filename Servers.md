@@ -2,7 +2,7 @@
 
 ## Servers Specs
 
-Our [lab](https://dynaroars.github.io) has **three** servers ([pictures](#pictures)). They will **always** run
+Our [lab](https://dynaroars.github.io) has **three** servers ([pictures](#pictures)). They run the latest version 
 GNU/Linux [Debian](https://www.debian.org) **Stable**.
 
 
@@ -39,7 +39,7 @@ sources list). You can download and install anything in your home (local) direct
 
 - To get an account on the server, send us a request and your **SSH public key** (for _password-less_ log in)
 - After your account is created, we will send you information to log in.
-  This includes your username USERNAME and instructions to log in
+  This includes your username `USERNAME` and instructions to log in
 
 ## Log in
 
@@ -48,26 +48,26 @@ sources list). You can download and install anything in your home (local) direct
     should automatically log in
   - Or, you can add the following to your `~/.ssh/config` file
 
-``` txt
-Host SomeName
-    Hostname HOSTNAME
-    Port PORTNUMBER
-    User USERNAME
-```
+    ``` txt
+    Host SomeName
+        Hostname HOSTNAME
+        Port PORTNUMBER
+        User USERNAME
+    ```
 
-After this, you can type `ssh SomeName` from the command line to automatically log in (you should not get asked to enter password).
+    - After this, you can type `ssh SomeName` from the command line to automatically log in (you should not get asked to enter password).
 
-Here's a concrete example
+    - Here's a concrete example
 
-``` txt
-Host DYNAROARS
-     HostName lli-debu.me
-     Port 5022
-     User guestz
-     # IdentityFile ~/.ssh/NAMEKEY    # Optional, specify specific private key (if you sent us a non-default public key)
-```
+        ``` txt
+        Host SUSHI
+            HostName lli-debu.me
+            Port 5022
+            User USERNAME
+            # IdentityFile ~/.ssh/NAMEKEY   # Optional, use a specific private key (if you sent us a non-default public key)
+        ```
 
-Now you can type `ssh DYNAROARS` to log in. Note in this example we use `IdentifyFile` to specify a specific ssh public key.  This is useful if you have lots of public keys.
+        Now you can type `ssh SUSHI` to log in. Note in this example we use `IdentifyFile` to specify a specific `ssh` public key.  This is useful if you have lots of public keys.
 
 ## Useful stuff
 
@@ -76,7 +76,7 @@ Now you can type `ssh DYNAROARS` to log in. Note in this example we use `Identif
 If you have added the server to your ssh config as above, then you can simply use the following command to copy stuff to your home directory:
 
 ``` sh
-scp <local_file> DYNAROARS:~
+scp <local_file> SUSHI:~
 ```
 
 If you do not wish to add the server to your ssh config, use the command below (the ```-P``` flag is **case-sensitive**!):
@@ -97,12 +97,16 @@ scp -P <port_number>  <local_file> <you_username>@lli-debu.me
 1. Do take advantage of the multicores these machine have. Most
   programming languages support multiprocessing (e.g., `Python`) and can
   significantly reduce program runtime.
-1. Periodically check `/var/tmp` or `/tmp/` to make sure **you** are not taking too much space there.  
+1. Periodically check `top` and `htop` to make sure **you** are not taking too much CPU or memory.
+1. Periodically check `/var/tmp` or `/tmp/` to make sure **you** are not taking too much space there.
 
 
 ## Pictures
 |![DYNAROARS](files/dynaroars.jpeg)|
 |:--:|
-|:sushi: **SushiRoll**|
+|:sushi: **Sushi**|
+|![DYNAROARS](files/sushi-fan.jpg)|
+|:--:|
+|:sushi: **Sushi Cooling System**|
 |![PIZZABOX](files/pizzabox.jpg)|
-|:pizza: **PizzaBox**|
+|:pizza: **Pizza**|
