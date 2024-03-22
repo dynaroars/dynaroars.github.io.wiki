@@ -36,7 +36,7 @@
   [Hung Manh La](https://ara.cse.unr.edu/)                                                                      |University of Nevada-Reno                    |Robotics; Mobile
   [Hung Le](https://hunglvosu.github.io/)                                                                       |University of Massachusetts-Amherst          |Theory
   [Ngan Le](https://www.nganle.net)                                                                             |University of Arkansas                       |CV
-  [Thai Le](https://cs.olemiss.edu/faculty/le/)                                                                 |University of Mississippi| ML
+  [Thai Le](https://cs.olemiss.edu/faculty/le/)                                                                 |University of Mississippi                    | ML
   [Tuan Le](https://sites.google.com/site/vmtuanle)                                                             |New Mexico State                             |Data Mining; Mobile
   [Khoa Luu](http://csce.uark.edu/~khoaluu/)                                                                    |University of Arkansas                       |CV
   [Truong Nghiem](https://scholar.google.com/citations?user=ELMp9FMAAAAJ)                                       |Northern Arizona State                       |CPS
@@ -46,6 +46,7 @@
   [Huy Le Nguyen](https://www.ccs.neu.edu/home/hlnguyen/)                                                       |Northeastern University                      |Theory
   [Khanh Nguyen](https://khanhtn.engr.tamu.edu/)                                                                |Texas A&M                                    |Systems
   [LanAnh Nguyen](http://mnslab.org/anhnguyen/)                                                                 |University of Montana                        |Mobile
+  [Long Nguyen](https://litpuvn.github.io/index.html)                                                           |University of Louisville (Kentucky)          |Data Mining
   [Luan V. Nguyen](https://luanvietnguyen.github.io/)                                                           |University of Dayton                         |Logic; FM
   [Minh-Hoai Nguyen](https://www3.cs.stonybrook.edu/~minhhoai/)                                                 |Stonybrook                                   |CV
   [Nam Nguyen](https://tigerweb.towson.edu/npnguyen/)                                                           |Towson University                            |Data Mining; Security
