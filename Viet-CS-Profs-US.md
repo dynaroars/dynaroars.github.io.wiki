@@ -4,9 +4,8 @@
     Science under the guidance of a Vietnamese professor. Here's a
     [document](https://nguyenthanhvuh.github.io/phd-cs-us/demystify.pdf)
     that can help _demystify the PhD Admission process in the US_.
--   **Inclusion Criteria**: Vietnamese, full-time
-    (tenured/tenure-track), and can **solely advise** Ph.D. students in
-    Computer Science. Similar to the [inclusion
+-   **Inclusion Criteria**: Vietnamese; full-time; tenure line
+    (tenured/tenure-track); and can **solely advise Ph.D. students in Computer Science**. Similar to the [inclusion
     criteria](https://csrankings.org/faq.html) at
     [CSRankings.org](https://csrankings.org)
 -   To **add/modify** people or details, please create a [Github
@@ -69,10 +68,10 @@
   [Tu Vu](https://tuvllms.github.io)                                                                            |Virginia Tech                                | NLP; ML
 
 
-
-# Non-CS Professors with CS Interests
-> Quite incomplete. Create a [Github issue](https://github.com/dynaroars/dynaroars.github.io/issues) to add more.
-    
+# STEM Faculty with CS Research Interests
+- Quite incomplete. Create a [Github issue](https://github.com/dynaroars/dynaroars.github.io/issues) to add more.
+- Faculty not in the CS department but have CS background or research interests in CS-related areas
+- **Criteria**: Vietnamese; full time; tenure line; can solely advise Ph.D. students in their field
    
 | Name                                        |University                                  | Dept | Research Areas
 | --------------------------------------------|--------------------------------------------|------|--------------
