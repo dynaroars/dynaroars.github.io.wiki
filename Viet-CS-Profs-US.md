@@ -29,7 +29,6 @@
   [AnHai Doan](https://pages.cs.wisc.edu/~anhai/)                                                               |University of Wisconsin-Madison              |Data Management
   [Tri Dao](https://tridao.me/)                                                                                 |Princeton                                   | AI/ML
   [Thang N. Dinh](http://www.people.vcu.edu/~tndinh/)                                                           |Virginia Commonwealth University             |Data Mining; Security
-  [Quoc Tran Dinh](https://quoctd.web.unc.edu/)                                                                 |University of North Carolina                 |ML
   [Viet Tung Hoang](http://www.cs.fsu.edu/~tvhoang)                                                             |Florida State University                     |Cryptography
   [Thang Hoang](https://thanghoang.github.io/)                                                                  |Virginia Tech                                |Security
   [D. T. Huynh](http://www.utdallas.edu/~huynh)                                                                 |University of Texas-Dallas                   |Wireless Networks
@@ -50,7 +49,6 @@
   [Luan V. Nguyen](https://luanvietnguyen.github.io/)                                                           |University of Dayton                         |Logic; FM
   [Minh-Hoai Nguyen](https://www3.cs.stonybrook.edu/~minhhoai/)                                                 |Stonybrook                                   |CV
   [Nam Nguyen](https://tigerweb.towson.edu/npnguyen/)                                                           |Towson University                            |Data Mining; Security
-  [Quan Nguyen](https://viterbi.usc.edu/directory/faculty/Nguyen/Quan)                                          |University of Southern California            |Robotics
   [Tam Nguyen](https://sites.google.com/site/vantam/)                                                           |University of Dayton                         |CV; ML
   [Thanh Hong Nguyen](https://ix.cs.uoregon.edu/~thanhhng/)                                                     |University of Oregon                         |AI
   [ThanhVu Nguyen](https://nguyenthanhvuh.github.io/)                                                           |George Mason University                      |SE; PL; FM
@@ -61,7 +59,6 @@
   [Tin Nguyen](https://tinnguyen-lab.com//home/)                                                                |Auburn University                            |Bioinformatics
   [Tu Nguyen](https://ksuweb.kennesaw.edu/~tnguy360/)                                                           |Kennesaw State University                    |Quantum Networking & Computing
   [VP (Phuc) Nguyen](http://wsslab.org/vpnguyen/)                                                               |University of Massachusetts-Amherst          |Wireless Networks
-  [XuanLong Nguyen](http://dept.stat.lsa.umich.edu/~xuanlong)                                                   |University of Michigan                       |Statistics
   [Linh Phan](https://www.cis.upenn.edu/~linhphan/)                                                             |University of Pennsylvania                   |Embedded System
   [Phu Phung](https://academic.udayton.edu/PhuPhung/)                                                           |University of Dayton                         |Security
   [My Thai](https://www.cise.ufl.edu/~mythai/)                                                                  |University of Florida                        |Data Mining; ML
@@ -70,3 +67,17 @@
   [Son Tran](http://www.cs.nmsu.edu/~tson)                                                                      |New Mexico State                             |Multi-Agent Systems
   [Ni Trieu](https://nitrieu.github.io/)                                                                        |Arizona State University                     |Security
   [Tu Vu](https://tuvllms.github.io)                                                                            |Virginia Tech                                | NLP; ML
+
+
+
+# Non-CS Professors with CS Interests
+> Quite incomplete. Create a [Github issue](https://github.com/dynaroars/dynaroars.github.io/issues) to add more.
+    
+   
+| Name                                        |University                                  | Dept | Research Areas
+| --------------------------------------------|--------------------------------------------|------|--------------
+[Quoc Tran Dinh](https://quoctd.web.unc.edu/) |University of North   Carolina              | Statistic| ML 
+[Phung Lai](https://www.iphunglai.com)        |SUNY-Albany                                 | Cybersecurity      | AI;ML
+[Quan Nguyen](https://sites.usc.edu/quann/)   |University of Southern California  |  Aerospace and Mechanical Engineering     |Robotics
+[XuanLong Nguyen](http://dept.stat.lsa.umich.edu/~xuanlong)            |University of Michigan                       |Statistics | Statistics
+[Hai Phan](https://sites.google.com/site/ihaiphan/) | New Jersey Institute of Technology   |  Data Science | AI; ML
