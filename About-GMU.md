@@ -50,7 +50,7 @@
   
 - Others
   - largest dept in the [College of Engineering and Computing](https://cec.gmu.edu)
-  - TT track faculty, before tenure, can get a study leave semester (i.e., no teaching) 
+  - TT track faculty, before tenure, can get a study leave semester (i.e., no teaching or services for a semester) 
 
 # GMU in general
   - [R1 ](https://en.wikipedia.org/wiki/List_of_research_universities_in_the_United_States): Doctoral Universities – Very high research activity 
