@@ -25,7 +25,7 @@
 
 # GMU Computer Science
 - *CS Rankings*: [32](https://www.csrankings.org) overall (highest in Virginia)
-   - top [30](https://csrankings.org/#/fromyear/2019/toyear/2023/index?all&us) in the last 5 years
+   - top [30](https://csrankings.org/#/fromyear/2020/toyear/2024/index?all&us) in the last 5 years
    - 10 in SE,  20 in graphics, 21 in mobile computing, 25 in security, 26 in robotics, 29 in AI
    - [news](https://cs.gmu.edu/blog/csmason-now-ranked-36-in-influential-rankings-of-computer-science-departments/) about our growth
 - *Faculty*: 78 total (36 tenured, 21 tenure-track, 21 term)
