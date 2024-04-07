@@ -5,7 +5,8 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
 
 ## Advisor Style & Expectations
 1. Does the professor have tenure yet? [engagement level, PhD might get interrupted]
-   >  I will have tenure in August '24.  
+   >  Not officially yet, but I will have tenure in August'24.
+
    > Note that when I moved to GMU in 2021, 2 of my Ph.D. students moved with me and one stayed at UNL to graduate the next semester. So no interruptions occurred during the move.
 
 1. What is the professor’s formal training / background / PhD? [helps contextualize problems/approaches]
@@ -106,7 +107,7 @@ excited doing that work? [Useful for choosing between advisors]
    > It is extremely unlikely that you have to work on something you're not interested in.
 
 1. If you run out of your primary funding for a student how do you expect the student to handle that" [advisor’s responsibility / you’ll have to write a grant with me / dept will cover the student / you have to find their own funding]
-   > One main responsibility of a professor is finding funding to support their students, and I have been quite luckly to have sufficient funding to support all of my students (including summer).   However, as a fallback, the department can also cover the student with TA-ship.  CS@GMU is *very good* at providing Ph.D. students TA-ships.
+   > One main responsibility of a professor is finding funding to support their students, and I have been quite lucky to have sufficient funding to support all of my students (including summer).   However, as a fallback, the department can also cover the student with TA-ship.  CS@GMU is *very good* at providing Ph.D. students TA-ships.
 
 1. What does the quals process look like?
    > The department has a [very specific guideline](https://cs.gmu.edu/current-students/doctoral-students/comprehensive-exam-new/) that students need to follow for the comprehensive exam. In short, it's quite straightforward and the student needs to write a paper describing the research area and problem they want to work on and present that paper.
@@ -129,7 +130,7 @@ excited doing that work? [Useful for choosing between advisors]
    > Your study will be *fully funded* either by a research or a teaching assistantship.
     
 1. Do you think our research interests are a good match?
-   > Depends, take a look at my [[https://dynaroars.github.io][research lab]] and let me know.
+   > Depends, take a look at my [research lab](https://dynaroars.github.io) and let me know.
     
 1. Are there other students in my cohort that you're interested in working with? (If so, are you taking more than one student?)
    > I do not know yet. I plan to recruit 2 Ph.D. students this year.
@@ -183,5 +184,5 @@ excited doing that work? [Useful for choosing between advisors]
 1. Do students often work late? [Often / only before conference deadlines.]
    > Mostly before the conference deadline, but many students like to work late. I also stay up quite late to chat with students if they need.
 
-1. How often are students expected to be contactable by their advisor. [Email, slack, hangouts. Online around the cl
+1. How often are students expected to be contactable by their advisor. 
    > Unless I know you're completely off (e.g., vacation) or you're busy with finals or other obligations, I expect that you will be contactable in a day via Discord or email.
