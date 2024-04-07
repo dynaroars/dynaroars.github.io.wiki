@@ -5,9 +5,8 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
 
 ## Advisor Style & Expectations
 1. Does the professor have tenure yet? [engagement level, PhD might get interrupted]
-   > No, not yet. I am an Assistant Prof., but applying for tenure this Spring'23 semester.
-
-   > Note that when I moved to GMU in 2021, 2 of my Ph.D. students moved with me and one stayed at UNL to graduate the next semester. So no interruptions occured during the move.
+   >  I will have tenure in August '24.  
+   > Note that when I moved to GMU in 2021, 2 of my Ph.D. students moved with me and one stayed at UNL to graduate the next semester. So no interruptions occurred during the move.
 
 1. What is the professor’s formal training / background / PhD? [helps contextualize problems/approaches]
    > I did my Ph.D. in CS in the University of New Mexico-Albuquerque and then a postdoc at the University of Maryland.  I started wanting to work on evolutionary computing, and then gradually changed to software engineering and programming languages.  You can see my bio and CV on my [homepage](https://dynaroars.github.io).
@@ -130,23 +129,23 @@ excited doing that work? [Useful for choosing between advisors]
    > Your study will be *fully funded* either by a research or a teaching assistantship.
     
 1. Do you think our research interests are a good match?
-  > Depends, take a look at my [[https://dynaroars.github.io][research lab]] and let me know.
+   > Depends, take a look at my [[https://dynaroars.github.io][research lab]] and let me know.
     
 1. Are there other students in my cohort that you're interested in working with? (If so, are you taking more than one student?)
-  > I do not know yet. I plan to recruit 2 Ph.D. students this year.
+   > I do not know yet. I plan to recruit 2 Ph.D. students this year.
     
 1. I'm interested in working with you. Do you think I'd have a good chance of working with you if I come to your university?
-  > If you come to GMU and want to work with me, let's chat.  We can start on a small project and see if it fits you. In the meantime, feel free to reach out to other faculty and explore different opportunities.
+   > If you come to GMU and want to work with me, let's chat.  We can start on a small project and see if it fits you. In the meantime, feel free to reach out to other faculty and explore different opportunities.
     
 1. Are there other faculty you think I'd be a good match for?
-  > Yes! Check out the list of [faculty members](https://cs.gmu.edu/directory/by-category/faculty/). Areas that overlap with mine include AI/ML/Security.
+   > Yes! Check out the list of [faculty members](https://cs.gmu.edu/directory/by-category/faculty/). Areas that overlap with mine include AI/ML/Security.
 
 ## Co-advising
 1. How much overlap would they have in research?
    > Depends. Ask me if you're interested in having co-advising.
      
 1. Have these advisors co-advised in the past? Or worked together in the past?
-   > I do co-advise with other faculty. Typcially we share the same interest area (e.g., software analysis).
+   > I do co-advise with other faculty. Typically we share the same interest area (e.g., software analysis).
     
 ## Lab Culture
    
