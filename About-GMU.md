@@ -8,9 +8,8 @@
 
 # Why CS@GMU ?
 
-## For Faculty Candidates
 - Reputation, quality, size steadily increase
-  - CSRankings: 70 before 2020,  60 in '21, 50 in '22, 32 in '23,'24
+  - [CSRankings](https://www.csrankings.org): 70 before 2020, 60 in '21, 50 in '22, 32 in '23--'24
   - Faculty: double in size in past 3 years (78 total, 38 were new '20--'22)
   - Generous Ph.D. stipend: help recruit top students!
 - [Close to](#Places) funding agencies NSF, DoD, NIH and industries
@@ -34,7 +33,7 @@
     - cybersecurity, cryptography, systems and networks, machine learning and data mining, artificial intelligence, robotics, mobile computing, natural language processing, theory, databases, bioinformatics, computer graphics, computer vision, HCI, and software engineering 
   - [Awards](https://cs.gmu.edu/about/faculty-awards/)
     - 8 Fellows (ACM, IEEE, etc)
-    - 26 NSF CAREER and Young Investigator Awards
+    - 27 NSF CAREER and Young Investigator Awards
   - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
 
@@ -72,6 +71,7 @@
 - *GTA* 
   - Full Tuition / Health Insurance / other benefits typical for R1 universities
 - *GRA*: depending on advisor but at a minimum as good as GTA (usually better)
+  - For example, I pay my students about $40K/year (including summer)
   - Overhead/Indirect: 58.9% (of MTDC). In short, about $70K budget per Ph.D. student
 
 # PhD Application Info
