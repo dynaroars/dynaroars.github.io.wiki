@@ -1,19 +1,21 @@
 # Answers to Ph.D. Advisor Guide
 
 
-My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf), inspired by [Jia-Bin Huang's answers](https://jbhuang0604.github.io/advisor_guide.html)
+> Specific answers to questions about my lab.  Adapted from [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf), inspired by [Jia-Bin Huang's answers](https://jbhuang0604.github.io/advisor_guide.html)
+
+> More general PhD admission advice can be found in [this guideline](https://nguyenthanhvuh.github.io/phd-cs-us/demystify.pdf).
 
 ## Advisor Style & Expectations
 1. Does the professor have tenure yet? [engagement level, PhD might get interrupted]
    >  Not officially yet, but I should have tenure in August'24.
 
-   > Note that when I moved to GMU in 2021, 2 of my Ph.D. students moved with me and one stayed at UNL to graduate the next semester. So no interruptions occurred during the move.
+   > Note that when I moved to GMU in 2021 from UNL, 2 of my Ph.D. students moved with me and one stayed at UNL to graduate the next semester. So no interruptions occurred during the move.
 
 1. What is the professor’s formal training / background / PhD? [helps contextualize problems/approaches]
-   > I did my Ph.D. in CS in the University of New Mexico-Albuquerque and then a postdoc at the University of Maryland.  I started wanting to work on evolutionary computing, and then gradually changed to software engineering and programming languages.  You can see my bio and CV on my [homepage](https://dynaroars.github.io).
+   > I did my Ph.D. in CS in the University of New Mexico-Albuquerque and then a postdoc at the University of Maryland (in [PLUM lab](https://plum-umd.github.io)).  I started wanting to work on evolutionary computing, and then gradually changed to software engineering, programming languages, and formal methods.  You can see my bio and CV on my [homepage](https://dynaroars.github.io).
    
 1. What have previous lab members done after getting their PhD? [Gone to industry?/Post-doc?/Professor?]
-   > So far I have only graduated one Ph.D. student: Guolong Zheng (2022) joined A10Networks.  I also graduated an MS student, who now works at Oracle, and an undergrad, who works at Jump Trading.
+   > So far I have only graduated one Ph.D. student: Guolong Zheng (2022, joined A10Networks).  Didier plans to graduate in Dec'24.  I also graduated an MS student, who now works at Oracle, and an undergrad, who works at Jump Trading.
    
 1. What is the lab structure? [how collaborative/disjointed are lab members' projects?]
    > Each Ph.D. student has projects that they lead. Lab members are encouraged to collaborate if there is a match. On average, you will likely work on one primary project (that you lead). You can also collaborate with other lab members. In weekly lab meetings, you will also hear about the progress of other projects.
@@ -26,14 +28,10 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
    > However, if newly joined members are highly capable and independent, then I become a hands-off advisor.
 
 1. How does the advisor give feedback on papers/what is their feedback style?
-   > for the students' first papers, I would ask for drafts and revise the draft iteratively with the students (e.g., through Overleaf). In many cases I would rewrite most of the students' drafts, especially the Intro and Evaluation, for their first papers.  This helps the students see how papers are written.  Same thing with paper rebuttals, I will work with the students and revise the writing directly.
+   > For the students' first papers, I would ask for drafts and revise the draft iteratively with the students (e.g., through Overleaf). In many cases I would rewrite most of the students' drafts, especially the Intro and Evaluation, for their first papers.  This helps the students see how papers are written.  Same thing with paper rebuttals, I will work with the students and revise the writing directly.
 
    > As the students have more experiences, I will let go more and more and by the time the students can write the paper completely by themselves without much revision and editing from me.  Typically this happens by the 4th paper or 5th paper.  When this happens, you know you're about to graduate!
 
-1. How often does the advisor meet with their students? [1:1 or all together? Daily guidance by PI or post-doc?]
-   > we have weekly meeting where we report status (typically 3-4 mins each students) and then a student will talk in depth about their work (e.g., a problem they are working on, some work they just read about etc).  Students often talk to me about their projects for longer sessions whenever they need (and during paper deadlines, we often meet several times a day).
-
-   > Many of my students work late and night and so do I (after kids gone to bed!). So I've been making myself available to work with my students at night whenever they need (often 10:00 PM - 11:30). Not only with my grad students, but also with my undergrads.  We are all becoming night owls!
    
 1. Are there lab meetings? What are other meetings you will see your advisor in a group with other people?
    > *Dynaroars Group meetings*: Yes, weekly, in person in the CS dept.  Everyone talks about what they have been doing in the past week and what they will do next week.
@@ -46,20 +44,31 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
 
    > Then we go in depth in some topic, e.g., a student might talk about some problem they are working on, show their computation on the board or present results.  Sometimes we read papers or look at some existing tools/techniques.  We plan to use about an hr for this but usually it goes beyond an hr. I usually have to go pick up my kids at that time, but the students want to continue and so they keep going.  
 
+   > Sometimes we just relax and watch a movie (e.g., the PhD Movie).  We also have a lab server on Discord where we chat about research and random things.
+
+1. How often does the advisor meet with their students? [1:1 or all together? Daily guidance by PI or post-doc?]
+   > In addition to weekly lab meeting described above, students often talk to me about their projects for longer sessions whenever they need (and during paper deadlines, we often meet several times a day).
+
+   > Many of my students work late and night and so do I (after kids gone to bed!). So I've been making myself available to work with my students at night whenever they need (often 10:00 PM - 11:30). Not only with my grad students, but also with my undergrads.  We are all becoming night owls!   
+
 1. How many students are in the group? [Number of undergrad/masters/phd/post doc]
-    > Check out the [Dynaroars People section](https://dynaroars.github.io/#people). Right now we have 5 PhD students (official + unofficial) and several undergrads! We have yet to have a postdoc, but I would be interested in hosting one if there is a good match.
+    > Check out the [Dynaroars People section](https://dynaroars.github.io/#people). Right now we have 5 PhD students (official + unofficial) and also undergrads! We have yet to have a postdoc, but I would be interested in hosting one if there is a good match.
 
 1. What progress does the advisor generally expect from a student in the course of a semester? [Submission/Publication pace]
-   > I expect the student complete and **submit** a paper to one of the top conferences each year. It does not have to be accepted because the reviewing could be noisy, but it is crucial to complete a paper and submit it.
+    > I expect the student complete and **submit** a paper to one of the top conferences each year. It does not have to be accepted because the reviewing could be noisy, but it is crucial to complete a paper and submit it.
 
 1. What other expectations does the advisor have for their students: time/vacation/paper/project/experiment wise etc.
-   > I want you to *have FUN* with your research.
+    > I want you to *work hard* but also *have FUN* with your research.
 
-   > You will have *freedom to work on what you want* (of course it should be something related to my interest, but I am open to your ideas).
+    > You will have *freedom to choose what you want*. It should be something related to my interest, but I am open to your ideas (but of course if you can't find anything, I have many ideas to try).
 
-   > You have the *freedom to work wherever you want*.  But I am usually on campus so it is easier to find me for in-person meetings if you're in the lab.  
+    > I want you to *ask questions* and *open to learn new things from others* (e.g., your lab mates, whom are probably better resources to learn from than me). 
+   
+    > I want you to listen to me, but also *be independent* and *challenge me*. I am not always right and I want you to tell me when I am wrong.  I want you to be able to defend your ideas and argue with me.  I want you to be able to convince me that your idea is better than mine.  As an example, if I tell you to try `X`, but you think `Y` is better, then you should do both `X` and `Y` (but don't tell) and show me both results. It doesn't matter if `X` or `Y` is better, but that you believe in your idea and can get results.
 
-   > For the project where you lead, you will *be in charge*, i.e., stay on top of the projects you and communicate well with all the collaborators involved.
+
+    > I want you to *be independent* and *take initiative* in your work.  Don't just wait for me to tell you what to do.  If you have an idea, try it out and let's see if it works. 
+
 
 1. When have you given a letter of concern? Why?
    > When a student does not meet the expectation (not completing and submitting work in a year) and needs to be on track. Here is the expected progress for a CS Ph.D. student. By the end of the second year, you should publish at least a second-author paper. You are doing well if you publish a first-author paper at that time. By the end of the third year, you are considered behind if you do not publish a first-author paper and are seriously behind if no good submissions were made. A typical student in SE/PL will have 4-5 publications.
@@ -73,7 +82,7 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
    > Most of the future technical skills in software engineering and programming languages will apply to many (either research or engineering) roles in the industry.
 
 2. What research methods does the lab use? (What 'types' of papers / contributions / conferences targeted)
-   > Our work is often on developing new techniques/algorithms and building tools.  Target conferences are (Software Engineering) ICSE/FSE/ASE/ISSTA; (Programming Languages): PLDI/OOPSLA. For work we wish to extend, we also publish in journals such as IEEE TSE.
+   > Our work is often on developing new techniques/algorithms and building tools.  We target top-tier conferences in the field (e.g., ICSE, FSE, ASE, ISSTA, OOPSLA, PLDI). For work we wish to extend, we also publish in journals such as IEEE TSE.
 
 3. What are some of the projects that you and your students are currently working on?
    > We are working on various software analysis projects, including formalizing and proving mathematical theorems, neural network verification and inference, analysis on highly-configurable software, and program testing, analysis, and repair.
@@ -106,39 +115,42 @@ My answers to [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Adviso
 excited doing  work? [Useful for choosing between advisors]
    > It is extremely unlikely that you have to work on something you're not interested in.
 
-1. If you run out of your primary funding for a student how do you expect the student to handle that" [advisor’s responsibility / you’ll have to write a grant with me / dept will cover the student / you have to find their own funding]
-   > One main responsibility of a professor is finding funding to support their students, and I have been quite lucky to have sufficient funding to support all of my students (including summer).   However, as a fallback, the department can also cover the student with TA-ship.  CS@GMU is *very good* at providing Ph.D. students TA-ships.
+1. If you run out of your primary funding for a student how do you expect the student to handle that? [advisor’s responsibility / you’ll have to write a grant with me / dept will cover the student / you have to find their own funding]
+   > One main responsibility of a professor is finding funding to support their students, and I have been quite lucky to have sufficient funding to support all of my students (including summer). However, as a fallback, the department can also cover the student with TA-ship.  CS@GMU is *very good* at providing Ph.D. students TA-ships.
 
 1. What does the quals process look like?
    > The department has a [very specific guideline](https://cs.gmu.edu/current-students/doctoral-students/comprehensive-exam-new/) that students need to follow for the comprehensive exam. In short, it's quite straightforward and the student needs to write a paper describing the research area and problem they want to work on and present that paper.
      
 1. Is there a TA requirement? / How often would I be expected to TA?
-   > There is no TA requirement from the university or the department. Nevertheless, I strongly recommend doing a TA at least once or twice during your PhD. TA is a great way to get introduced to teaching, and can really help if you're interested in an academic career.  More practically, in some cases not having to support your GRA during the Spring/Fall semesters would allow me to support you during the Summers.
+   > There is no TA requirement from the university or the department. Nevertheless, I strongly recommend doing a TA at least once or twice during your PhD. TA is a great way to get introduced to teaching, and can really help if you're interested in an academic career.  More practically, in some cases not having to support your GRA during the Spring/Fall semesters would allow me to support you during the Summer.
+
+
 
 ## Student-Advisor Fit / Placement
-
-1. [If you are interested] Would the advisor be interested in co-advising?
-   > Yes. Co-advising can help you do research better (I was co-advised, btw). Let me know if you find another faculty at GMU that can help with your work. Even faculty/researchers outside GMU works too. We can reach out and see if there are opportunities for collaboration.
     
 1. Are you taking a student? Do you have funding to take students in this year (or, for which projects)
-   > While I am not recruiting new students at this moment, I am always interested in strong students and can make exceptions.
+   > While I am not recruiting new students at this moment, I am always interested in strong students and can make exceptions. 
     
 1. What factors will affect whether or not you take a student?
    > Research interests, background, and motivation.
     
 1. How do you anticipate your funding to change during my time as a student?
-   > Your study will be *fully funded* either by a research or a teaching assistantship.
+   > Your study will be *fully funded* either by a research (RA) or a teaching assistantship (TA). I have been quite successful in securing funding for my students, so I do not anticipate any changes in funding during your time as a student.
     
 1. Do you think our research interests are a good match?
    > Depends, take a look at my [research lab](https://dynaroars.github.io) and let me know.
     
 1. I'm interested in working with you. Do you think I'd have a good chance of working with you if I come to your university?
-   > If you come to GMU and want to work with me, let's chat.  We can start on a small project and see if it fits you. In the meantime, feel free to reach out to other faculty and explore different opportunities.
+   > If you come to GMU and want to work with me, let's chat.  We can start on a small project and see if it fits you.
     
 1. Are there other faculty you think I'd be a good match for?
-   > Yes! Check out the list of [faculty members](https://cs.gmu.edu/directory/by-category/faculty/). Areas that overlap with mine include AI/ML/Security.
+   > Check out the list of [faculty members](https://cs.gmu.edu/directory/by-category/faculty/). Areas that overlap with mine include AI/ML/Security.
 
 ## Co-advising
+
+1. [If you are interested] Would the advisor be interested in co-advising?
+   > Yes. Co-advising can help you do research better (I was co-advised, btw). Let me know if you find another faculty at GMU that can help with your work. Even faculty/researchers outside GMU works too. We can reach out and see if there are opportunities for collaboration.
+
 1. How much overlap would they have in research?
    > Depends. Ask me if you're interested in having co-advising.
      
@@ -148,29 +160,26 @@ excited doing  work? [Useful for choosing between advisors]
 ## Lab Culture
    
 1. What equipment are provided to students?
-   > Depends on what you need.  But I purchase computers and electronics for my students (e.g., computers, laptops, monitors, headsets, kb, mouse, etc).
+   > Depends on what you need.  But I purchase computers and electronics for my students (e.g., computers, laptops, monitors, headsets, keyboards, etc).  Our lab has several [powerful servers](https://github.com/dynaroars/dynaroars.github.io/wiki/Servers) that are shared among the students.
    
 1. Do students mostly work with senior students or directly with professor?
    >  Mostly they work directly with me, but are also encouraged to work with senior students with similar interests.
 
 1. How often do grad students get to attend conferences? [Pace + What constraints]
-   > If you have a **full** paper at a conference, even not as first author, I will support your travel to the conference to present it. I also encourage you and other lab members to go to local conferences or workshops (e.g., PL meetings at school in the Northeast region such as Stevens, Princeton, UPenn). I also send my students to the annual Formal Techniques Summer School in CA every year.  
+   > If you have a **full** paper at a conference, even not as first author, I will support your travel to the conference to present it. I also encourage you and other lab members to go to local conferences or workshops (e.g., PL meetings at school in the Northeast region such as Stevens, Princeton, UPenn). I often send my students to the annual Formal Techniques Summer School in CA.  
    
 1. How many conferences are students expected to target a year? [remember pubs $\neq$ submissions]
    > One first author paper *submission* for a *major* conference each year (e.g., ICSE, FSE, ASE, ISSTA, PLDI, OOPSLA). Essentially I expect you get some results to present after a full year of research.
    
 1. How often do students take time off? Are there lab / department outings / events?
-   > Time off: Whenever they need it (seriously!).  I expect my students to be in the lab at least 3 times a day but if they need to take time off (e.g., personal/family events), they can always tell me and take sometime off. 
+   > Time off: Whenever they need it (seriously!).  I expect my students to be in the lab at least 3 times a day but if they need to take time off (e.g., health appointments, personal/family events), they can always tell me and take sometime off.
 
-   > Lab dinner/gathering: Usually twice a semester (e.g., party at my house at the beginning and the end of a semester and during Thanksgiving).  We also go out to lunch often (typically after paper submission deadlines).
+   > Lab dinner/gathering: Usually twice a semester (e.g., [party at my house](https://photos.google.com/share/AF1QipNMHIvnSmq5bjer6I6r1Ddb4yiBt3jgq4yrA7q5lSmo4ePHfmiXhXqhk8IhKf47lA?key=SkJhMjZtYmoyT1Q2aW1ERGpRa2VTclZrbzJVLUpR)  at the beginning and the end of a semester and during Thanksgiving).  We also go out to lunch (typically after paper submission deadlines).
 
    > Department outings/events: there are many fun events throughout the semester in both the SWE group and the department. I highly encourage my students to attend these.
 
-1. Are there snacks in the lab?
-   > Not sure, sometimes I see some snacks. When I was a grad student, I often steal pizza and food from other labs. 
-     
 1. Is the professor in an 80/20 with a company? Are student’s research projects tied to industry funding?
-   > No, but I actively collaborate with researchers from the industry (e.g., Facebook) and have industrial grants/awards (e.g., Amazon).  Some students’ projects are to solve industrial problems (and they get to do internships at cool companies)
+   > No, but I collaborate with researchers from the industry (e.g., Facebook) and have industrial grants/awards (e.g., Amazon).  Some students’ projects are to solve industrial problems (and they get to do internships at cool companies)
    
 1. Will it be acceptable/encouraged to intern at a company during the summer? [Does this change with seniority?]
    > Definitely, in fact I encourage you to do that.  E.g., KimHao works at Facebook (twice) during the summer.
@@ -183,3 +192,23 @@ excited doing  work? [Useful for choosing between advisors]
 
 1. How often are students expected to be contactable by their advisor. 
    > Unless I know you're completely off (e.g., vacation) or you're busy with finals or other obligations, I expect that you will be contactable in a day via Discord or email.
+
+1. Are there snacks in the lab?
+   > Not sure, sometimes I see some snacks. When I was a grad student, I often steal pizza and food from other labs. 
+     
+<!-- ## Funding/Awards
+> This is my specific guideline for funding and awards. It's a bit detailed so I put it in its own subsection.
+
+- For the Fall and Spring semesters (i.e., 9-month): I use the rate set by the department for GTA, say `X`.
+    - The department sets the rate for GTA, say `X`.  This is the rate that the department pays for your GTA. 
+    - Many faculty, including myself, pay our GRAs the same rate `X` as GTA. 
+
+- For the Summer: more flexible
+    - Funding in the Summer is usually from research grants, which are never guaranteed.  
+        - However, I have been fortunate enough to have funding for my students in the Summer.
+        - My priority is also able to fund my students in the Summer
+    - The recommended rate for the summer (3-months) is `X/3`.
+        - This is the rate that the department pays for 1st-year students in the summer
+        - I pay my students the same rate `X/3`.
+        - However, if you perform well, I will pay you more than `X/3` (e.g., `X/2` or `X`). -->
+    
