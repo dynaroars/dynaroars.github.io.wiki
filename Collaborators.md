@@ -1,6 +1,6 @@
 # Collaborators and Students
 
-> People that I have [published](https://dynaroars.github.io/#publications) at least 2 papers together.
+> People that I have [published](https://dynaroars.github.io/pubs.html) at least 2 papers together.
 
 My Students                            | Affiliations          | #Papers    | Last Paper Together In
 -------------------------------------- | ----------------------| -----------|-----------------------
