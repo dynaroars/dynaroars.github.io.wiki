@@ -5,16 +5,15 @@
 Our [lab](https://dynaroars.github.io) has **three** servers ([pictures](#pictures)). They run the latest version 
 GNU/Linux [Debian](https://www.debian.org) **Stable**.
 
+1. :sushi: **Sushi** (*lli-debu.me, port 5022*)
 
-1. :taco: **TacoBite** (*lli-debu.me, port 7022*)
-
-   - Alienware Aurora
-     - CPU: 16 cores, 24 threads, 5.20GHz (Intel 12th Gen Core i9-12900KF)
-     - Graphic: Nvidia RTX 3080 Ti 12GB RAM
-     - Memory: 64GB RAM
-   > This system is ideal for experiments that need very fast CPU (but not lots of core) and fast GPU.
-
-1. :pizza: **PizzaBox** (*lli-debu.me, port 6022*)
+   - Lenovo ThinkStation P620
+     - CPU: 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX)
+     - Graphic: Nvidia RTX 4090 RTX 24GB RAM
+     - Memory: 128GB RAM
+   > This system is ideal for projects that can leverage many cores and specialized GPU.   
+   
+1. :pizza: **Pizza** (*lli-debu.me, port 6022*)
 
    - Custom built
      - CPU: 32 cores, 64 threads, 3.6GHz (AMD Ryzen Threadripper PRO 5975WX)
@@ -22,14 +21,13 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
      - Memory: 128GB RAM
    > This system is ideal for projects that can leverage many cores and specialized GPU.   
 
-1. :sushi: **SushiRoll** (*lli-debu.me, port 5022*)
+1. :taco: **Taco** (*lli-debu.me, port 7022*)
 
-   - Lenovo ThinkStation P620
-     - CPU: 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX)
-     - Graphic: Nvidia RTX 4090 RTX 24GB RAM
-     - Memory: 128GB RAM
-   > This system is ideal for projects that can leverage many cores and specialized GPU.   
-
+   - Alienware Aurora
+     - CPU: 16 cores, 24 threads, 5.20GHz (Intel 12th Gen Core i9-12900KF)
+     - Graphic: Nvidia RTX 3080 Ti 12GB RAM
+     - Memory: 64GB RAM
+   > This system is ideal for experiments that need very fast CPU (but not lots of core) and fast GPU.
 ## ⚠️ IMPORTANT
 
 >  🛑 **DO NOT** install any thing other than Debian stable packages to these computers (e.g., **do not mix unstable or new repositories** to `apt`
