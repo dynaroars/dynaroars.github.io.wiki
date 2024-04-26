@@ -10,9 +10,6 @@
     [CSRankings.org](https://csrankings.org)
 -   To **add/modify** people or details, please create a [Github
     issue](https://github.com/dynaroars/dynaroars.github.io/issues).
--   **New**: [Facebook
-    group](https://www.facebook.com/groups/845525936551339) for CS Viet
-    Profs.  Another [Facebook group](https://www.facebook.com/groups/vietphdcs) for Vietnamese doing CS.
 
 -   **Research Areas**
     -   SE: Software Engineering
