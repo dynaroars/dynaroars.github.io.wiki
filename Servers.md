@@ -104,7 +104,6 @@ scp -P <port_number>  <local_file> <you_username>@lli-debu.me
 |:--:|
 |:sushi: **Sushi**|
 |![DYNAROARS](files/sushi-fan.jpg)|
-|:--:|
 |:sushi: **Sushi Cooling System**|
 |![PIZZABOX](files/pizzabox.jpg)|
 |:pizza: **Pizza**|
