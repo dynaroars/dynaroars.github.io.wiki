@@ -2,6 +2,14 @@
 
 > People that I have [published](https://dynaroars.github.io/#publications) at least 2 papers together.
 
+My Students                            | Affiliations          | #Papers    | Last Paper Together In
+-------------------------------------- | ----------------------| -----------|-----------------------
+Hai Duong (PhD)                        |   GMU                 |   2        |    2024 
+KimHao Nguyen (undergrad)              |   Jump Trading        |   8        |    2023
+Dr. Guolong Zheng (PhD)                |   A1Network           |   7        |    2022
+Didier Ishimwe (PhD)                   |   GMU                 |   2        |    2022
+
+
 Collaborators                           |Affiliations                              |#Papers  | Last Paper Together In
 ----------------------------------------|------------------------------------------|---------|------------------------
 Prof. Matt Dwyer                        |   UVA                                    |3        |2024
@@ -20,13 +28,4 @@ Prof. West Weimer                       |   University of Michigan              
 Prof. Stephanie Forrest (PhD advisor)   |   Arizona State                          |9        |2017
 Prof. Thang Bui (MS advisor)            |   PSU                                    |3        |2009
 Dr. James F. Smith III                  |   Naval Research Laboratory              |12       |2007
-                                                                                             
-                                                                                             
-My Students                            | Affiliations          | #Papers    | Last Paper Together In
--------------------------------------- | ----------------------| -----------|-----------------------
-Hai Duong (PhD)                        |   GMU                 |   2        |    2024 
-KimHao Nguyen (undergrad)              |   Jump Trading        |   8        |    2023
-Dr. Guolong Zheng (PhD)                |   A1Network           |   7        |    2022
-Didier Ishimwe (PhD)                   |   GMU                 |   2        |    2022
-
-
+              
