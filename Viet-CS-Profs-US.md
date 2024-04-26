@@ -68,15 +68,4 @@
   [Tu Vu](https://tuvllms.github.io)                                                                            |Virginia Tech                                | NLP; ML
 
 
-# STEM Faculty with CS Research Interests
-- Quite incomplete. Create a [Github issue](https://github.com/dynaroars/dynaroars.github.io/issues) to add more.
-- Faculty not in the CS department but have CS background or research interests in CS-related areas
-- **Criteria**: Vietnamese; full time; tenure line; can solely advise Ph.D. students in their field
-   
-| Name                                        |University                                  | Dept | Research Areas
-| --------------------------------------------|--------------------------------------------|------|--------------
-[Quoc Tran Dinh](https://quoctd.web.unc.edu/) |University of North   Carolina              | Statistic| ML 
-[Phung Lai](https://www.iphunglai.com)        |SUNY-Albany                                 | Cybersecurity      | AI;ML
-[Quan Nguyen](https://sites.usc.edu/quann/)   |University of Southern California  |  Aerospace and Mechanical Engineering     |Robotics
-[XuanLong Nguyen](http://dept.stat.lsa.umich.edu/~xuanlong)            |University of Michigan                       |Statistics | Statistics
-[Hai Phan](https://sites.google.com/site/ihaiphan/) | New Jersey Institute of Technology   |  Data Science | AI; ML
+
