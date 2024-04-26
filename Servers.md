@@ -1,6 +1,6 @@
 # 🖥️ Servers for Dynaroars Lab
 
-## Servers Specs
+## Server Specs
 
 Our [lab](https://dynaroars.github.io) has **three** servers ([pictures](#pictures)). They run the latest version 
 GNU/Linux [Debian](https://www.debian.org) **Stable**.
@@ -28,6 +28,7 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
      - Graphic: Nvidia RTX 3080 Ti 12GB RAM
      - Memory: 64GB RAM
    > This system is ideal for experiments that need very fast CPU (but not lots of core) and fast GPU.
+
 ## ⚠️ IMPORTANT
 
 >  🛑 **DO NOT** install any thing other than Debian stable packages to these computers (e.g., **do not mix unstable or new repositories** to `apt`
@@ -84,7 +85,8 @@ scp -P <port_number>  <local_file> <you_username>@lli-debu.me
 ```
 
 ### Others
-1. If you already have an account (with password), you can add new SSH public key to your account by running:
+
+1. Once you have an account and password, you can add a new SSH public key to your account by running:
     ```
     cat ~/.ssh/id_rsa.pub | ssh username@host 'cat >> ~/.ssh/authorized_keys' 
     ```
@@ -100,6 +102,7 @@ scp -P <port_number>  <local_file> <you_username>@lli-debu.me
 
 
 ## Pictures
+
 |![DYNAROARS](files/dynaroars.jpeg)|
 |:--:|
 |:sushi: **Sushi**|
