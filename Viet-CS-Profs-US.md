@@ -16,6 +16,7 @@
     -   PL: Programming Languages
     -   FM: Formal Methods
     -   CV: Computer Vision
+    -   CPS: Cyber-physical Systems
 
   Name                                                                                                          | University                                  |Research Areas
   --------------------------------------------------------------------------------------------------------------| --------------------------------------------|--------------------
