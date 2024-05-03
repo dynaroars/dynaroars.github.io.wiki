@@ -9,7 +9,7 @@
 # Why CS@GMU ?
 
 - Reputation, quality, size steadily increase
-  - [CSRankings](https://www.csrankings.org): 70 before 2020, 60 in '21, 50 in '22, 32 in '23--'24
+  - [CSRankings](https://www.csrankings.org): **32** in '23--'24, 32 in '23--'24, 32 in '23--'24, 70 before 2020 
   - Faculty: double in size in past 3 years (78 total, 38 were new '20--'22)
   - Generous Ph.D. stipend: help recruit top students!
 - [Close to](#Places) funding agencies NSF, DoD, NIH and industries
