@@ -7,7 +7,7 @@
 
 ## Advisor Style & Expectations
 1. Does the professor have tenure yet? [engagement level, PhD might get interrupted]
-   >  Not officially yet, but I should have tenure in August'24.
+   >  I am granted tenure in August'24.
 
    > Note that when I moved to GMU in 2021 from UNL, 2 of my Ph.D. students moved with me and one stayed at UNL to graduate the next semester. So no interruptions occurred during the move.
 
