@@ -138,7 +138,7 @@ excited doing  work? [Useful for choosing between advisors]
    > Your study will be *fully funded* either by a research (RA) or a teaching assistantship (TA). I have been quite successful in securing funding for my students, so I do not anticipate any changes in funding during your time as a student.
     
 1. Do you think our research interests are a good match?
-   > Depends, take a look at my [research lab](https://dynaroars.github.io) and let me know.
+   > Take a look at my [research lab](https://dynaroars.github.io) and let me know.
     
 1. I'm interested in working with you. Do you think I'd have a good chance of working with you if I come to your university?
    > If you come to GMU and want to work with me, let's chat.  We can start on a small project and see if it fits you.
@@ -172,14 +172,14 @@ excited doing  work? [Useful for choosing between advisors]
    > One first author paper *submission* for a *major* conference each year (e.g., ICSE, FSE, ASE, ISSTA, PLDI, OOPSLA). Essentially I expect you get some results to present after a full year of research.
    
 1. How often do students take time off? Are there lab / department outings / events?
-   > Time off: Whenever they need it (seriously!).  I expect my students to be in the lab at least 3 times a day but if they need to take time off (e.g., health appointments, personal/family events), they can always tell me and take sometime off.
+   > Time off: Whenever they need it (seriously!).  I expect my students to be in the lab at least 3 days a week but if they need to take time off (e.g., health appointments, personal/family events), they can always tell me and take sometime off.
 
    > Lab dinner/gathering: Usually twice a semester (e.g., [party at my house](https://photos.google.com/share/AF1QipNMHIvnSmq5bjer6I6r1Ddb4yiBt3jgq4yrA7q5lSmo4ePHfmiXhXqhk8IhKf47lA?key=SkJhMjZtYmoyT1Q2aW1ERGpRa2VTclZrbzJVLUpR)  at the beginning and the end of a semester and during Thanksgiving).  We also go out to lunch (typically after paper submission deadlines).
 
    > Department outings/events: there are many fun events throughout the semester in both the SWE group and the department. I highly encourage my students to attend these.
 
 1. Is the professor in an 80/20 with a company? Are student’s research projects tied to industry funding?
-   > No, but I collaborate with researchers from the industry (e.g., Facebook) and have industrial grants/awards (e.g., Amazon).  Some students’ projects are to solve industrial problems (and they get to do internships at cool companies)
+   > No, but I collaborate with researchers from the industry (e.g., Facebook) and have industrial grants/awards (e.g., Amazon).  Some students’ projects are to solve industrial problems (and they get opportunities to do internships at cool companies)
    
 1. Will it be acceptable/encouraged to intern at a company during the summer? [Does this change with seniority?]
    > Definitely, in fact I encourage you to do that.  E.g., KimHao works at Facebook (twice) during the summer.
@@ -194,7 +194,10 @@ excited doing  work? [Useful for choosing between advisors]
    > Unless I know you're completely off (e.g., vacation) or you're busy with finals or other obligations, I expect that you will be contactable in a day via Discord or email.
 
 1. Are there snacks in the lab?
-   > Not sure, sometimes I see some snacks. When I was a grad student, I often steal pizza and food from other labs. 
+   > Not sure, sometimes I see some snacks. When I was a grad student, I often steal pizza and food from other labs. I often email my students when I see free food announcements. 
+
+   > More generally, we work hard but also have [lots of fun](https://photos.google.com/share/AF1QipNMHIvnSmq5bjer6I6r1Ddb4yiBt3jgq4yrA7q5lSmo4ePHfmiXhXqhk8IhKf47lA?key=SkJhMjZtYmoyT1Q2aW1ERGpRa2VTclZrbzJVLUpR), many of which involve eating!
+   
      
 <!-- ## Funding/Awards
 > This is my specific guideline for funding and awards. It's a bit detailed so I put it in its own subsection.
