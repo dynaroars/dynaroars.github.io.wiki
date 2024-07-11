@@ -4,7 +4,7 @@
     Science (CS) under the guidance of a Vietnamese professor. Here's a
     [document](https://nguyenthanhvuh.github.io/phd-cs-us/demystify.pdf)
     that can help _demystify the PhD Admission process in the US_.
--   **Inclusion Criteria**: Vietnamese; full-time faculty at a US university with a PhD program in CS; tenure line
+-   **Inclusion Criteria**: Vietnamese; full-time faculty at a US university with a CS PhD program; tenure line
     (tenured/tenure-track); and can **solely advise Ph.D. students in CS**. Similar to the [inclusion
     criteria](https://csrankings.org/faq.html) at
     [CSRankings.org](https://csrankings.org)
