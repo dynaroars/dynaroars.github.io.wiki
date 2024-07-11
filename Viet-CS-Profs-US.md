@@ -5,7 +5,7 @@
     [document](https://nguyenthanhvuh.github.io/phd-cs-us/demystify.pdf)
     that can help _demystify the PhD Admission process in the US_.
 -   **Inclusion Criteria**: Vietnamese; full-time; tenure line
-    (tenured/tenure-track); and can **solely advise Ph.D. students in Computer Science**. Similar to the [inclusion
+    (tenured/tenure-track); at a US university; and can **solely advise Ph.D. students in Computer Science**. Similar to the [inclusion
     criteria](https://csrankings.org/faq.html) at
     [CSRankings.org](https://csrankings.org)
 -   To **add/modify** people or details, please create a [Github
