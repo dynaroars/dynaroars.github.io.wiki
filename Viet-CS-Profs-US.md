@@ -29,10 +29,11 @@
   [Viet Tung Hoang](http://www.cs.fsu.edu/~tvhoang)                              |Florida State University                     |Cryptography
   [Thang Hoang](https://thanghoang.github.io/)                                   |Virginia Tech                                |Security
   [D. T. Huynh](http://www.utdallas.edu/~huynh)                                  |University of Texas-Dallas                   |Wireless Networks
+  [Truong Son Hy](https://scholar.google.com/citations?user=xEXxSN4AAAAJ&hl=en&oi=ao)[University of Alabama-Birmingham]                   |AI/ML
   [Hung Manh La](https://ara.cse.unr.edu/)                                       |University of Nevada-Reno                    |Robotics; Mobile
   [Hung Le](https://hunglvosu.github.io/)                                        |University of Massachusetts-Amherst          |Theory
   [Ngan Le](https://www.nganle.net)                                              |University of Arkansas                       |CV
-  [Thai Le](https://cs.olemiss.edu/faculty/le/)                                  |University of Mississippi                    | ML
+  [Thai Le](https://cs.olemiss.edu/faculty/le/)                                  |University of Mississippi                    |ML
   [Tuan Le](https://sites.google.com/site/vmtuanle)                              |New Mexico State                             |Data Mining; Mobile
   [Khoa Luu](http://csce.uark.edu/~khoaluu/)                                     |University of Arkansas                       |CV
   [Truong Nghiem](https://scholar.google.com/citations?user=ELMp9FMAAAAJ)        |Northern Arizona State                       |CPS
