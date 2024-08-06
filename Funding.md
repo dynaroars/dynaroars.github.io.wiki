@@ -72,7 +72,7 @@
 | Award                              | Date (Deadline or Avail On) | Note                                                                                   |
 |------------------------------------|-----------------------------|----------------------------------------------------------------------------------------|
 | Adobe Data Science research awards |                             | https://research.adobe.com/data-science-research-awards/                               |
-| Amazon                             | Year round (Fall call usually Sept)                        |  https://www.amazon.science/research-awards/call-for-proposals                                                                                      |
+| Amazon                             | Year round                  |  https://www.amazon.science/research-awards/call-for-proposals                                                                                      |
 | Bell Lab Prize                     | Aprile                      | https://www.bell-labs.com/collaboration-opportunities/prize/                           |
 | Cisco                              | Year round                  | https://research.cisco.com/open-rfps                                                   |
 | Comcast Innovative Research        |                             |                                                                                        |
@@ -90,7 +90,7 @@
 | NVIDIA                             |                             | https://mynvidia.force.com/HardwareGrant/s/Application                                 |
 | Norton/Symantec                    |                             | https://www.nortonlifelock.com/us/en/careers/graduate-fellowship/                      |
 | Qualcomm                           |                             | https://www.qualcomm.com/research/university-relations                                 |
-| Samsung                            |                             | https://www.sait.samsung.co.kr/saithome/about/collabo_overview.do                      |
+| Samsung GRO                        | August (abstract)           | https://www.sait.samsung.co.kr/saithome/about/collabo_overview.do                      |
 | Sony                               | Sep                         | https://www.sony.com/en/SonyInfo/research-award-program/                               |
 | VMWare                             |                             | https://www.vmware.com/company/research/faculty-programs.html                          |
 
