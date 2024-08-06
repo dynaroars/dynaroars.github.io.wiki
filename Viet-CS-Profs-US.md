@@ -21,24 +21,24 @@
   Name                                                                           | University                                  |Research Areas
   -------------------------------------------------------------------------------| --------------------------------------------|--------------------
   [Hieu Bui](https://scholar.google.com/citations?user=WnLT-rcAAAAJ)             |Catholic University of America               |Molecular Computing
-  [Tommy Dang](http://www.myweb.ttu.edu/tnhondan/index.html)                     |Texas Tech University                        |Visual
-  [Minh N. Do](https://minhdo.ece.illinois.edu/)                                 |University of Illinois at Urbana-Champaign   |Graphics/Signal Processing/AI
-  [AnHai Doan](https://pages.cs.wisc.edu/~anhai/)                                |University of Wisconsin-Madison              |Data Management
-  [Tri Dao](https://scholar.google.com/citations?user=NQRw0bQAAAAJ&hl=en)                                                  |Princeton                                   | AI/ML
-  [Thang N. Dinh](http://www.people.vcu.edu/~tndinh/)                            |Virginia Commonwealth University             |Data Mining; Security
-  [Viet Tung Hoang](http://www.cs.fsu.edu/~tvhoang)                              |Florida State University                     |Cryptography
-  [Thang Hoang](https://thanghoang.github.io/)                                   |Virginia Tech                                |Security
-  [D. T. Huynh](http://www.utdallas.edu/~huynh)                                  |University of Texas-Dallas                   |Wireless Networks
+  [Tommy Dang](https://scholar.google.com/citations?user=B1b-yVAAAAAJ)                     |Texas Tech University                        |Visual
+  [Minh N. Do](https://scholar.google.com/citations?user=RIeAomMAAAAJ)                                 |University of Illinois at Urbana-Champaign   |Graphics/Signal Processing/AI
+  [AnHai Doan](https://scholar.google.com/citations?user=Qa_TAw4AAAAJ)                                |University of Wisconsin-Madison              |Data Management
+  [Tri Dao](https://scholar.google.com/citations?user=NQRw0bQAAAAJ)                                                  |Princeton                                   | AI/ML
+  [Thang N. Dinh](https://scholar.google.com/citations?user=M5W9tuUAAAAJ)                            |Virginia Commonwealth University             |Data Mining; Security
+  [Viet Tung Hoang](https://scholar.google.com/citations?user=ggcCMuIAAAAJ)                              |Florida State University                     |Cryptography
+  [Thang Hoang](https://scholar.google.com/citations?user=VCjqqogAAAAJ)                                   |Virginia Tech                                |Security
+  [Dung T. Huynh](https://scholar.google.com/citations?user=Phk4kUwAAAAJ)                                  |University of Texas-Dallas                   |Wireless Networks
   [Truong Son Hy](https://scholar.google.com/citations?user=xEXxSN4AAAAJ&hl=en&oi=ao) | University of Alabama-Birmingham                   |AI/ML
-  [Hung Manh La](https://ara.cse.unr.edu/)                                       |University of Nevada-Reno                    |Robotics; Mobile
-  [Hung Le](https://hunglvosu.github.io/)                                        |University of Massachusetts-Amherst          |Theory
-  [Ngan Le](https://www.nganle.net)                                              |University of Arkansas                       |CV
-  [Thai Le](https://cs.olemiss.edu/faculty/le/)                                  |University of Mississippi                    |ML
-  [Tuan Le](https://sites.google.com/site/vmtuanle)                              |New Mexico State                             |Data Mining; Mobile
-  [Khoa Luu](http://csce.uark.edu/~khoaluu/)                                     |University of Arkansas                       |CV
+  [Hung Manh La](https://scholar.google.com/citations?user=uG-wAt0AAAAJ)                                       |University of Nevada-Reno                    |Robotics; Mobile
+  [Hung Le](https://scholar.google.com/citations?user=D8Vbc48AAAAJ)                                        |University of Massachusetts-Amherst          |Theory
+  [Ngan Hoang Le](https://scholar.google.com/citations?user=8ck0k_UAAAAJ)                                              |University of Arkansas                       |CV
+  [Thai Le](https://scholar.google.com/citations?user=Fd8K7kAAAAAJ)                                  |Indiana University-Bloomington                   |ML
+  [Tuan Le](https://scholar.google.com/citations?user=dkt80HIAAAAJ)                              |New Mexico State                             |Data Mining; Mobile
+  [Khoa Luu](https://scholar.google.com/citations?user=JPAl8-gAAAAJ)                                     |University of Arkansas                       |CV
   [Truong Nghiem](https://scholar.google.com/citations?user=ELMp9FMAAAAJ)        |Northern Arizona State                       |CPS
-  [Hung Quang Ngo](http://hung-q-ngo.github.io/)                                 |University of Buffalo                        |Theory
-  [Anh Nguyen](https://anhnguyen.me/research/)                                   |Auburn University                            |AI/ML
+  [Hung Quang Ngo](https://scholar.google.com/citations?user=srP2ANoAAAAJ)                                 |University of Buffalo                        |Theory
+  [Anh Totti Nguyen](https://scholar.google.com/citations?user=EQw8d9AAAAAJ)                                   |Auburn University                            |AI/ML
   [Duong Nguyen](https://duongnn.github.io/)                                     |University of Wyoming                        |Systems
   [Huy Le Nguyen](https://www.ccs.neu.edu/home/hlnguyen/)                        |Northeastern University                      |Theory
   [Khanh Nguyen](https://khanhtn.engr.tamu.edu/)                                 |Texas A&M                                    |Systems
@@ -49,7 +49,7 @@
   [Nam Nguyen](https://tigerweb.towson.edu/npnguyen/)                            |Towson University                            |Data Mining; Security
   [Tam Nguyen](https://sites.google.com/site/vantam/)                            |University of Dayton                         |CV; ML
   [Thanh Hong Nguyen](https://ix.cs.uoregon.edu/~thanhhng/)                      |University of Oregon                         |AI
-  [ThanhVu Nguyen](https://nguyenthanhvuh.github.io/)                            |George Mason University                      |SE; PL; FM
+  [ThanhVu Nguyen](https://scholar.google.com/citations?user=TLcVQ-MAAAAJ)                            |George Mason University                      |SE; PL; FM
   [Thien Huu Nguyen](https://ix.cs.uoregon.edu/~thien/)                          |University of Oregon                         |ML; NLP
   [Thinh Nguyen](https://web.engr.oregonstate.edu/~thinhq)                       |Oregon State University                      |Systems
   [Thu Duc Nguyen](https://thu-d-nguyen.cs.rutgers.edu/)                         |Rutgers University                           |Computer Architecture
@@ -65,6 +65,3 @@
   [Son Tran](http://www.cs.nmsu.edu/~tson)                                       |New Mexico State                             |Multi-Agent Systems
   [Ni Trieu](https://nitrieu.github.io/)                                         |Arizona State University                     |Security
   [Tu Vu](https://tuvllms.github.io)                                             |Virginia Tech                                | NLP; ML
-
-
-
