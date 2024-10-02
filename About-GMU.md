@@ -113,22 +113,23 @@
   - National Oceanic and Atmospheric Administration (NOAA) (Silver Spring MD, 40 mins)
 
 - Industry
+  - Accenture Federal Services
   - Amazon
     - AWS (Herdon VA, 30 mins)
     - [Amazon HQ2](https://www.amazon.jobs/en/locations/arlington) (Arlington VA, 30 mins)
       - is [now opened](https://www.cnbc.com/2023/06/19/why-amazon-built-hq2-and-how-covid-pandemic-reshaped-it.html)
   - [Upcoming Boeing HQ](https://www.washingtonpost.com/dc-md-va/2022/05/14/boeing-headquarters-move-arlington-chicago/) (Arlington VA, 30 mins)
-  - Capital One
-  - MITRE
-  - Northrop Grumman
-  - Lockheed Martin
-  - Micron
-  - Raytheon Technologies
   - Booz Allen Hamilton
-  - Accenture Federal Services
+  - Capital One
+  - Facebook (DC office)
   - General Dynamics Information Technology
-  - Science Applications International Corporation (SAIC)
   - Leidos
+  - Lockheed Martin
+  - MITRE
+  - Micron
+  - Northrop Grumman
+  - Raytheon Technologies
+  - Science Applications International Corporation (SAIC)
   - and [a lot more](https://en.wikipedia.org/wiki/List_of_companies_headquartered_in_Northern_Virginia)
     
 - Cities 
