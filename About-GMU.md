@@ -143,8 +143,11 @@
   - Thomas Jefferson High School (Alexandria VA, 20 mins)
     - [#1](https://www.usnews.com/education/best-high-schools/national-rankings) HS in the US
     - Many faculty mentor TJHS students
+  - American Univ. (30 mins)
+  - Howard Univ. (30 mins)
   - Georgetown University (30 mins)
-  - Univ of Maryland-College Park (1 hr)
+  - George Washington Univ. (30 mins)
+  - Univ of Maryland-College Park (45 mins)
   - John Hopkins (1:45 hrs)
   - Univ of Virginia (2 hrs)
   - Virginia Commonwealth University (1.5 hrs)
@@ -216,8 +219,6 @@
 ## Useful Links
   - [GMU Stats and Figures](https://oiep.gmu.edu/resources/fast-facts/mason-facts-and-figures-2022-2023/)
   - [GMU CS Fast Facts](https://cs.gmu.edu/about/fast-facts/)
-  - [2022 recruit from Xiaokuan](https://mainarke.github.io/ad/Fall22English.html)
-
 
 
 ## Standard Tests Waiver-Eligible Countries

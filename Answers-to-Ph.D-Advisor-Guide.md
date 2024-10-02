@@ -158,7 +158,7 @@ excited doing  work? [Useful for choosing between advisors]
 ## Lab Culture
    
 1. What equipment are provided to students?
-   > Depends on what you need.  But I purchase computers and electronics for my students (e.g., computers, laptops, monitors, headsets, keyboards, etc).  Our lab has several [powerful servers](https://github.com/dynaroars/dynaroars.github.io/wiki/Servers) that are shared among the students.
+   > I purchase computers and electronics for my students (e.g., computers, laptops, monitors, hardrive, memory, headsets, keyboards, etc).  Our lab has several [powerful servers](https://github.com/dynaroars/dynaroars.github.io/wiki/Servers) that are shared among the students.
    
 1. Do students mostly work with senior students or directly with professor?
    >  Mostly they work directly with me, but are also encouraged to work with senior students with similar interests.
