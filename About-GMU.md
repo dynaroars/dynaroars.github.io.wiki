@@ -32,19 +32,19 @@
   - Research in a [wide range of areas](https://cs.gmu.edu/research/research-areas/)
     - cybersecurity, cryptography, systems and networks, machine learning and data mining, artificial intelligence, robotics, mobile computing, natural language processing, theory, databases, bioinformatics, computer graphics, computer vision, HCI, and software engineering 
   - [Awards](https://cs.gmu.edu/about/faculty-awards/)
-    - 8 Fellows (ACM, IEEE, etc)
-    - 27 NSF CAREER and Young Investigator Awards
+    - 9 Fellows (ACM, IEEE, etc)
+    - 29 NSF CAREER and Young Investigator Awards
   - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
 
 - *Students*
   - ~200 Ph.D.
-  - ~1000 M.S. (this is quite big compared to most other schools)
+  - ~1100 M.S. (this is quite big compared to most other schools)
   - ~2200 undergraduate
 
 - *Degrees* 
   - Ph.D. in CS
-  - MS in CS, Information Systems, Information Security Assurance, and Software Engineering
+  - MS in CS, MS in Software Engineering, MS in Information System 
   - BS in CS and Applied CS
   
 - Others
