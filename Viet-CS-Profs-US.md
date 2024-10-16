@@ -41,27 +41,27 @@
   [Anh Totti Nguyen](https://scholar.google.com/citations?user=EQw8d9AAAAAJ)                                   |Auburn University                            |AI/ML
   [Duong Nguyen](https://scholar.google.com/citations?hl=en&user=WJMRKcwAAAAJ)                                     |University of Wyoming                        |Systems
   [Huy Le Nguyen](https://scholar.google.com/citations?hl=en&user=MDCu0WEAAAAJ)                        |Northeastern University                      |Theory
-  [Khanh Nguyen](https://khanhtn.engr.tamu.edu/)                                 |Texas A&M                                    |Systems
-  [LanAnh Nguyen](http://mnslab.org/anhnguyen/)                                  |University of Montana                        |Mobile
-  [Long Nguyen](https://litpuvn.github.io/index.html)                            |University of Louisville (Kentucky)          |Data Mining
-  [Luan V. Nguyen](https://luanvietnguyen.github.io/)                            |University of Dayton                         |Logic; FM
-  [Minh-Hoai Nguyen](https://www3.cs.stonybrook.edu/~minhhoai/)                  |Stonybrook                                   |CV
-  [Nam Nguyen](https://tigerweb.towson.edu/npnguyen/)                            |Towson University                            |Data Mining; Security
-  [Tam Nguyen](https://sites.google.com/site/vantam/)                            |University of Dayton                         |CV; ML
-  [Thanh Hong Nguyen](https://ix.cs.uoregon.edu/~thanhhng/)                      |University of Oregon                         |AI
+  [Khanh Nguyen](https://scholar.google.com/citations?user=FTw60d4AAAAJ)                                 |Texas A&M                                    |Systems
+  [LanAnh Nguyen](https://scholar.google.com/citations?user=RpnrDmYAAAAJ)                                  |University of Montana                        |Mobile
+  [Long Nguyen](https://scholar.google.com/citations?user=hNcIoVYAAAAJ)                            |University of Louisville (Kentucky)          |Data Mining
+  [Luan V. Nguyen](https://scholar.google.com/citations?user=eRp5fMgAAAAJ)                            |University of Dayton                         |Logic; FM
+  [Minh-Hoai Nguyen](https://scholar.google.com/citations?user=rJZjvXEAAAAJ)                  |Stonybrook                                   |CV
+  [Nam Nguyen](https://scholar.google.com/citations?user=0NiAVlMAAAAJ)                            |Towson University                            |Data Mining; Security
+  [Tam Nguyen](https://scholar.google.com/citations?user=4RtMIZcAAAAJ)                            |University of Dayton                         |CV; ML
+  [Thanh Hong Nguyen](https://scholar.google.com/citations?user=1cB5BNEAAAAJ)                      |University of Oregon                         |AI
   [ThanhVu Nguyen](https://scholar.google.com/citations?user=TLcVQ-MAAAAJ)                            |George Mason University                      |SE; PL; FM
-  [Thien Huu Nguyen](https://ix.cs.uoregon.edu/~thien/)                          |University of Oregon                         |ML; NLP
-  [Thinh Nguyen](https://web.engr.oregonstate.edu/~thinhq)                       |Oregon State University                      |Systems
-  [Thu Duc Nguyen](https://thu-d-nguyen.cs.rutgers.edu/)                         |Rutgers University                           |Computer Architecture
-  [Tien Nguyen](https://personal.utdallas.edu/~tien.n.nguyen/index.html)         |University of Texas-Dallas                   |SE
-  [Tin Nguyen](https://tinnguyen-lab.com//home/)                                 |Auburn University                            |Bioinformatics
-  [Tu Nguyen](https://ksuweb.kennesaw.edu/~tnguy360/)                            |Kennesaw State University                    |Quantum Networking & Computing
-  [VP (Phuc) Nguyen](http://wsslab.org/vpnguyen/)                                |University of Massachusetts-Amherst          |Wireless Networks
-  [Linh Phan](https://www.cis.upenn.edu/~linhphan/)                              |University of Pennsylvania                   |Embedded System
+  [Thien Huu Nguyen](https://scholar.google.com/citations?user=Kk6PlGQAAAAJ)                          |University of Oregon                         |ML; NLP
+  [Thinh Nguyen](https://scholar.google.com/citations?user=8rNSdPIAAAAJ)                       |Oregon State University                      |Systems
+  [Thu Duc Nguyen](https://scholar.google.com/citations?user=f-3SYkAAAAAJ)                         |Rutgers University                           |Computer Architecture
+  [Tien Nguyen](https://scholar.google.com/citations?user=NsJaqHgAAAAJ)         |University of Texas-Dallas                   |SE
+  [Tin Nguyen](https://scholar.google.com/citations?user=GQ9ydv4AAAAJ)                                 |Auburn University                            |Bioinformatics
+  [Tu Nguyen](https://scholar.google.com/citations?user=pH5zQ_wAAAAJ)                            |Kennesaw State University                    |Quantum Networking & Computing
+  [VP (Phuc) Nguyen](https://scholar.google.com/citations?user=cY27AnEAAAAJ)                                |University of Massachusetts-Amherst          |Wireless Networks
+  [Linh Phan](https://scholar.google.com/citations?user=ESptBZAAAAAJ)                              |University of Pennsylvania                   |Embedded System
   [Phu Phung](https://scholar.google.com/citations?user=3VspJzMAAAAJ)            |University of Dayton                         |Security
-  [My Thai](https://www.cise.ufl.edu/~mythai/)                                   |University of Florida                        |Data Mining; ML
-  [Duc (David) Tran](https://www.cs.umb.edu/~duc/www/)                           |University of Massachusetts-Boston           |Networking
-  [Dung H. Tran](https://sites.google.com/view/v2a2/about)                       |University of Nebraska-Lincoln               |Logic; FM
-  [Son Tran](http://www.cs.nmsu.edu/~tson)                                       |New Mexico State                             |Multi-Agent Systems
-  [Ni Trieu](https://nitrieu.github.io/)                                         |Arizona State University                     |Security
-  [Tu Vu](https://tuvllms.github.io)                                             |Virginia Tech                                | NLP; ML
+  [My Thai](https://scholar.google.com/citations?user=82X2xAEAAAAJ)                                   |University of Florida                        |Data Mining; ML
+  [Duc (David) Tran](https://scholar.google.com/citations?user=whtsR8cAAAAJ)                           |University of Massachusetts-Boston           |Networking
+  [Dung H. Tran](https://scholar.google.com/citations?user=ZTpe4FcAAAAJ)                       |University of Nebraska-Lincoln               |Logic; FM
+  [Son Tran](https://scholar.google.com/citations?user=aKYoLSAAAAAJ)                                       |New Mexico State                             |Multi-Agent Systems
+  [Ni Trieu](https://scholar.google.com/citations?user=K6bxM8wAAAAJ)                                         |Arizona State University                     |Security
+  [Tu Vu](https://scholar.google.com/citations?user=vMAgAEsAAAAJ)   |Virginia Tech                                | NLP; ML
