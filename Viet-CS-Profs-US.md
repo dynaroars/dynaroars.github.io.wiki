@@ -39,8 +39,8 @@
   [Truong Nghiem](https://scholar.google.com/citations?user=ELMp9FMAAAAJ)        |Northern Arizona State                       |CPS
   [Hung Quang Ngo](https://scholar.google.com/citations?user=srP2ANoAAAAJ)                                 |University of Buffalo                        |Theory
   [Anh Totti Nguyen](https://scholar.google.com/citations?user=EQw8d9AAAAAJ)                                   |Auburn University                            |AI/ML
-  [Duong Nguyen](https://duongnn.github.io/)                                     |University of Wyoming                        |Systems
-  [Huy Le Nguyen](https://www.ccs.neu.edu/home/hlnguyen/)                        |Northeastern University                      |Theory
+  [Duong Nguyen](https://scholar.google.com/citations?hl=en&user=WJMRKcwAAAAJ)                                     |University of Wyoming                        |Systems
+  [Huy Le Nguyen](https://scholar.google.com/citations?hl=en&user=MDCu0WEAAAAJ)                        |Northeastern University                      |Theory
   [Khanh Nguyen](https://khanhtn.engr.tamu.edu/)                                 |Texas A&M                                    |Systems
   [LanAnh Nguyen](http://mnslab.org/anhnguyen/)                                  |University of Montana                        |Mobile
   [Long Nguyen](https://litpuvn.github.io/index.html)                            |University of Louisville (Kentucky)          |Data Mining
