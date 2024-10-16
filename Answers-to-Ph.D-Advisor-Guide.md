@@ -1,7 +1,7 @@
 # Answers to Ph.D. Advisor Guide
 
 
-> Specific answers to questions about my lab.  Adapted from [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf), inspired by [Jia-Bin Huang's answers](https://jbhuang0604.github.io/advisor_guide.html)
+> Specific answers to questions about my [lab](https://dynaroars.github.io).  Adapted from [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf), inspired by [Jia-Bin Huang's answers](https://jbhuang0604.github.io/advisor_guide.html)
 
 > More general PhD admission advice can be found in [this guideline](https://nguyenthanhvuh.github.io/phd-cs-us/demystify.pdf).
 
@@ -34,13 +34,13 @@
 1. Are there lab meetings? What are other meetings you will see your advisor in a group with other people?
    > *Dynaroars Group meetings*: Yes, weekly, in person in the CS dept.  Everyone talks about what they have been doing in the past week and what they will do next week.
 
-   > *GMU Software Engineering Group meetings/seminars*: The SWE@GMU meetings is a place for presenting/discussing exciting papers in the field. We often invite faculty and speakers from various fields to talk about their work. This is an excellent opportunity to meet people outside of Dynaroars and your field.
+   > *GMU Software Engineering Group meetings/seminars*: The SWE@GMU meetings is a place for presenting/discussing exciting papers in the field. We often invite faculty and speakers from various fields to talk about their work. This is an excellent opportunity to meet people outside Dynaroars and your field.
 
 1. What does a group/lab meeting look like? [Or other relevant meetings]
 
    > We start talking about our status, e.g., each person talks about their work for about 2-4 mins. This is inspired by the [SCRUM](https://mwhicks1.github.io/papers/score.pdf) method used in the PLUM Lab at UMD.
 
-   > Then we go in depth in some topic, e.g., a student might talk about some problem they are working on, show their computation on the board or present results.  Sometimes we read papers or look at some existing tools/techniques.  We plan to use about an hr for this but usually it goes beyond an hr. I usually have to go pick up my kids at that time, but the students want to continue and so they keep going.  
+   > Then we go in depth in some topic, e.g., a student might talk about some problem they are working on, show their computation on the board or present results.  Sometimes we read papers or look at some existing tools/techniques.  We plan to use about an hour for this but usually it goes beyond that. I usually have to go pick up my kids at that time, but the students want to continue and they keep going.  
 
    > Sometimes we just relax and watch a movie (e.g., the PhD Movie).  We also have a lab server on Discord where we chat about research and random things.
 
@@ -50,7 +50,7 @@
    > Many of my students work late and night and so do I (after kids gone to bed!). So I've been making myself available to work with my students at night whenever they need (often 10:00 PM - 11:30). Not only with my grad students, but also with my undergrads.  We are all becoming night owls!   
 
 1. How many students are in the group? [Number of undergrad/masters/phd/post doc]
-    > Check out the [Dynaroars People section](https://dynaroars.github.io/#people). Right now we have 5 PhD students (official + unofficial) and also undergrads! We have yet to have a postdoc, but I would be interested in hosting one if there is a good match.
+    > Check out the [Dynaroars People section](https://dynaroars.github.io/#people). Right now we have 5 PhD students and also undergrads! We have yet to have a postdoc, but I would be interested in hosting one if there is a good match.
 
 1. What progress does the advisor generally expect from a student in the course of a semester? [Submission/Publication pace]
     > I expect the student complete and **submit** a paper to one of the top conferences each year. It does not have to be accepted because the reviewing could be noisy, but it is crucial to complete a paper and submit it.
