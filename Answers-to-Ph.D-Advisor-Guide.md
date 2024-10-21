@@ -13,26 +13,25 @@
    > I did my Ph.D. in CS in the University of New Mexico-Albuquerque and then a postdoc at the University of Maryland (in [PLUM lab](https://plum-umd.github.io)).  I started wanting to work on evolutionary computing, and then gradually changed to software engineering, programming languages, and formal methods.  You can see my bio and CV on my [homepage](https://dynaroars.github.io).
    
 1. What have previous lab members done after getting their PhD? [Gone to industry?/Post-doc?/Professor?]
-   > So far I have only graduated one Ph.D. student: Guolong Zheng (2022, joined A10Networks).  Didier plans to graduate in Dec'24.  I also graduated an MS student, who now works at Oracle, and an undergrad, who works at Jump Trading.
+   > So far I have only graduated one Ph.D. student: Guolong Zheng (2022, joined A10Networks).  Didier plans to graduate in May'25.  I also graduated an MS student, who now works at Oracle, and an undergrad, who works at Jump Trading.
    
 1. What is the lab structure? [how collaborative/disjointed are lab members' projects?]
-   > Each Ph.D. student has projects that they lead. Lab members are encouraged to collaborate if there is a match. On average, you will likely work on one primary project (that you lead). You can also collaborate with other lab members. In weekly lab meetings, you will also hear about the progress of other projects.
+   > Each Ph.D. student has projects that they lead. Lab members are encouraged to collaborate on similar topics. In weekly lab meetings, you will hear about the progress of other projects and can contribute ideas or help with problems.  We also have a lab server on Discord where we chat about research and other random things.
 
    > As examples, Didier works on Complexity analysis. KimHao on analyzing build systems.  Hai works on DNN verification.  Linhan works on DNN testing.  Hai and Linhan collaborate as their projects involve neural networks. 
 
 1. Does the advisor consider themselves a "hands-on" or "hands-off" advisor?
-   > Usually I am more hands-on for junior students and help iron out many low-level details to the best extent possible. As students become more senior/mature, I would gradually transition to a hands-off advisor.
-
+   > Usually I am more hands-on for new and junior students (e.g., especially with writing). As students become more senior/mature, I would gradually transition to a hands-off advisor. 
+   
    > However, if newly joined members are highly capable and independent, then I become a hands-off advisor.
 
 1. How does the advisor give feedback on papers/what is their feedback style?
    > For the students' first papers, I would ask for drafts and revise the draft iteratively with the students (e.g., through Overleaf). In many cases I would rewrite most of the students' drafts, especially the Intro and Evaluation, for their first papers.  This helps the students see how papers are written.  Same thing with paper rebuttals, I will work with the students and revise the writing directly.
 
-   > As the students have more experiences, I will let go more and more and by the time the students can write the paper completely by themselves without much revision and editing from me.  Typically this happens by the 4th paper or 5th paper.  When this happens, you know you're about to graduate!
-
+   > As the students have more experiences, I will let go more and more. By the time the students can write the paper completely by themselves without much revision and editing from me (e.g., the 3rd or 4th paper), then I know they are ready to graduate.
    
 1. Are there lab meetings? What are other meetings you will see your advisor in a group with other people?
-   > *Dynaroars Group meetings*: Yes, weekly, in person in the CS dept.  Everyone talks about what they have been doing in the past week and what they will do next week.
+   > *Dynaroars Group meetings*: Yes, weekly, in person in the CS dept.  Everyone talks about what they have been doing in the past week and what they will do next week. Often after status updates a student will present their work in depth.  
 
    > *GMU Software Engineering Group meetings/seminars*: The SWE@GMU meetings is a place for presenting/discussing exciting papers in the field. We often invite faculty and speakers from various fields to talk about their work. This is an excellent opportunity to meet people outside Dynaroars and your field.
 
@@ -50,7 +49,7 @@
    > Many of my students work late and night and so do I (after kids gone to bed!). So I've been making myself available to work with my students at night whenever they need (often 10:00 PM - 11:30). Not only with my grad students, but also with my undergrads.  We are all becoming night owls!   
 
 1. How many students are in the group? [Number of undergrad/masters/phd/post doc]
-    > Check out the [Dynaroars People section](https://dynaroars.github.io/#people). Right now we have 5 PhD students and also undergrads! We have yet to have a postdoc, but I would be interested in hosting one if there is a good match.
+    > Check out the [Dynaroars People section](https://dynaroars.github.io/#people). Currently we have 6 PhD students and also undergrads! We have yet to have a postdoc, but I would be interested in hosting one if there is a good match.
 
 1. What progress does the advisor generally expect from a student in the course of a semester? [Submission/Publication pace]
     > I expect the student complete and **submit** a paper to one of the top conferences each year. It does not have to be accepted because the reviewing could be noisy, but it is crucial to complete a paper and submit it.
@@ -58,18 +57,18 @@
 1. What other expectations does the advisor have for their students: time/vacation/paper/project/experiment wise etc.
     > I want you to *work hard* but also *have FUN* with your research.
 
-    > You will have *freedom to choose what you want*. It should be something related to my interest, but I am open to your ideas (but of course if you can't find anything, I have many ideas to try).
+    > I want you to *be independent* and *take initiative* in your work.  Don't just wait for me to tell you what to do.  If you have an idea, try it out and let's see if it works. 
+
+    > You will have *freedom to choose what you want*. It needs to be related to my interest, but I am open to your ideas (but of course if you can't find anything, I have many ideas to try).
 
     > I want you to *ask questions* and *open to learn new things from others* (e.g., your lab mates, whom are probably better resources to learn from than me). 
    
-    > I want you to listen to me, but also *be independent* and *challenge me*. I am not always right and I want you to tell me when I am wrong.  I want you to be able to defend your ideas and argue with me.  I want you to be able to convince me that your idea is better than mine.  As an example, if I tell you to try `X`, but you think `Y` is better, then you should do both `X` and `Y` (but don't tell) and show me both results. It doesn't matter if `X` or `Y` is better, but that you believe in your idea and can get results.
-
-
-    > I want you to *be independent* and *take initiative* in your work.  Don't just wait for me to tell you what to do.  If you have an idea, try it out and let's see if it works. 
-
+    > I want you to listen to me, but also *be independent* and *challenge me*. I am not always right and I want you to tell me when I am wrong. I want you to be able to defend your ideas and work when being challenged by me or others.  I want you to be able to convince me that your idea is better than mine.  As an example, if I tell you to try `X`, but you think `Y` is better, then you should do both `X` and `Y` and show me both results. It doesn't matter if `X` or `Y` is better, but that you believe in your idea and can get results to support it.
 
 1. When have you given a letter of concern? Why?
-   > When a student does not meet the expectation (not completing and submitting work in a year) and needs to be on track. Here is the expected progress for a CS Ph.D. student. By the end of the second year, you should publish at least a second-author paper. You are doing well if you publish a first-author paper at that time. By the end of the third year, you are considered behind if you do not publish a first-author paper and are seriously behind if no good submissions were made. A typical student in SE/PL will have 4-5 publications.
+   > I haven't given a letter of concern yet, and I hope I never have to.
+    
+    > However, I would give such a letter When a student does not meet the expectation (not completing and submitting work in a year) and needs to be on track. Here is the expected progress for a CS Ph.D. student. By the end of the second year, you should publish at least a second-author paper. You are doing well if you publish a first-author paper at that time. By the end of the third year, you are considered behind if you do not publish a first-author paper and are seriously behind if no good submissions were made. A typical student in SE/PL will have 4-5 publications.
 
 1. What do you do when students are struggling?
    > First, identify the problems, e.g., motivation, external obligations, implementation/technical skills, and communication issues. Then, talk with the student to develop strategies to address the problems.
