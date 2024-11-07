@@ -193,7 +193,7 @@ excited doing  work? [Useful for choosing between advisors]
 1. Are there snacks in the lab?
    > Not sure, sometimes I see some snacks. When I was a grad student, I often steal pizza and food from other labs. I often email my students when I see free food announcements. 
 
-   > More generally, we work hard but also have [lots of fun](https://photos.google.com/share/AF1QipNMHIvnSmq5bjer6I6r1Ddb4yiBt3jgq4yrA7q5lSmo4ePHfmiXhXqhk8IhKf47lA?key=SkJhMjZtYmoyT1Q2aW1ERGpRa2VTclZrbzJVLUpR), many of which involve eating!
+   > More generally, we work hard but also have [lots of fun](https://photos.google.com/share/AF1QipNMHIvnSmq5bjer6I6r1Ddb4yiBt3jgq4yrA7q5lSmo4ePHfmiXhXqhk8IhKf47lA?key=SkJhMjZtYmoyT1Q2aW1ERGpRa2VTclZrbzJVLUpR), many of which involve eating and gathering.
    
      
 <!-- ## Funding/Awards
