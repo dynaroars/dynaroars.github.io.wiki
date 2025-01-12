@@ -1,28 +1,19 @@
-# Vietnamese Professors in the US
+# Vietnamese Professors In Computer Science in the US
 
--   **Goal**: for students interested in pursuing a Ph.D. under the guidance of a Vietnamese professor.
 
--   **Inclusion Criteria**: *Vietnamese*; *full-time* faculty at a US university with a PhD program in their field; *tenure line*
-    (tenured/tenure-track); and can **solely advise Ph.D. students in their field**. Similar to the [inclusion
+-   **Goal**: for students interested in pursuing a Ph.D. in Computer
+    Science (CS) under the guidance of a Vietnamese professor. Here's a
+    [document](https://nguyenthanhvuh.github.io/phd-cs-us/demystify.pdf)
+    that can help *demystify the PhD Admission process in the US*.
+
+-   **Inclusion Criteria**: Vietnamese; full-time faculty at a US university with a CS PhD program; tenure line
+    (tenured/tenure-track); and can **solely advise Ph.D. students in CS**. Similar to the [inclusion
     criteria](https://csrankings.org/faq.html) at
     [CSRankings.org](https://csrankings.org)
 
 -   To **add/modify** people or details, please create a [Github
     issue](https://github.com/dynaroars/dynaroars.github.io/issues).
 
-
-
-
-## Computer Science (relatively complete)
-
--   **Goal**: for students interested in pursuing a Ph.D. in Computer
-    Science (CS) under the guidance of a Vietnamese professor. Here's a
-    [document](https://nguyenthanhvuh.github.io/phd-cs-us/demystify.pdf)
-    that can help *demystify the PhD Admission process in the US*.
--   **Inclusion Criteria**: Vietnamese; full-time faculty at a US university with a CS PhD program; tenure line
-    (tenured/tenure-track); and can **solely advise Ph.D. students in CS**. Similar to the [inclusion
-    criteria](https://csrankings.org/faq.html) at
-    [CSRankings.org](https://csrankings.org)
 
 
 -   **Research Areas**
@@ -82,9 +73,4 @@
   [Tu Vu](https://scholar.google.com/citations?user=vMAgAEsAAAAJ)   |Virginia Tech                                | NLP; ML
 
 
-## Mathematics (Incomplete, please help by creating a Github issue)
-
-## Other Engineering Disciplines (Incomplete, please help by creating a Github issue)
-
-## Other Disciplines (Incomplete, please help by creating a Github issue)
 
