@@ -1,15 +1,29 @@
-# Vietnamese Professors in Computer Science in the US
+# Vietnamese Professors in the US
+
+-   **Goal**: for students interested in pursuing a Ph.D. under the guidance of a Vietnamese professor.
+
+-   **Inclusion Criteria**: *Vietnamese*; *full-time* faculty at a US university with a PhD program in their field; *tenure line*
+    (tenured/tenure-track); and can **solely advise Ph.D. students in their field**. Similar to the [inclusion
+    criteria](https://csrankings.org/faq.html) at
+    [CSRankings.org](https://csrankings.org)
+
+-   To **add/modify** people or details, please create a [Github
+    issue](https://github.com/dynaroars/dynaroars.github.io/issues).
+
+
+
+
+## Computer Science (relatively complete)
 
 -   **Goal**: for students interested in pursuing a Ph.D. in Computer
     Science (CS) under the guidance of a Vietnamese professor. Here's a
     [document](https://nguyenthanhvuh.github.io/phd-cs-us/demystify.pdf)
-    that can help _demystify the PhD Admission process in the US_.
+    that can help *demystify the PhD Admission process in the US*.
 -   **Inclusion Criteria**: Vietnamese; full-time faculty at a US university with a CS PhD program; tenure line
     (tenured/tenure-track); and can **solely advise Ph.D. students in CS**. Similar to the [inclusion
     criteria](https://csrankings.org/faq.html) at
     [CSRankings.org](https://csrankings.org)
--   To **add/modify** people or details, please create a [Github
-    issue](https://github.com/dynaroars/dynaroars.github.io/issues).
+
 
 -   **Research Areas**
     -   SE: Software Engineering
@@ -18,18 +32,18 @@
     -   CV: Computer Vision
     -   CPS: Cyber-physical Systems
 
-  Name                                                                           | University                                  |Research Areas
-  -------------------------------------------------------------------------------| --------------------------------------------|--------------------
-  [Hieu Bui](https://scholar.google.com/citations?user=WnLT-rcAAAAJ)             |Catholic University of America               |Molecular Computing
-  [Tommy Dang](https://scholar.google.com/citations?user=B1b-yVAAAAAJ)                     |Texas Tech University                        |Visual
-  [Minh N. Do](https://scholar.google.com/citations?user=RIeAomMAAAAJ)                                 |University of Illinois at Urbana-Champaign   |Graphics/Signal Processing/AI
-  [AnHai Doan](https://scholar.google.com/citations?user=Qa_TAw4AAAAJ)                                |University of Wisconsin-Madison              |Data Management
-  [Tri Dao](https://scholar.google.com/citations?user=NQRw0bQAAAAJ)                                                  |Princeton                                   | AI/ML
+  Name                                                                            | University                                  |Research Areas
+  --------------------------------------------------------------------------------| --------------------------------------------|--------------------
+  [Hieu Bui](https://scholar.google.com/citations?user=WnLT-rcAAAAJ)              |Catholic University of America               |Molecular Computing
+  [Tommy Dang](https://scholar.google.com/citations?user=B1b-yVAAAAAJ)            |Texas Tech University                        |Visual
+  [Minh N. Do](https://scholar.google.com/citations?user=RIeAomMAAAAJ)            |University of Illinois at Urbana-Champaign   |Graphics/Signal Processing/AI
+  [AnHai Doan](https://scholar.google.com/citations?user=Qa_TAw4AAAAJ)            |University of Wisconsin-Madison              |Data Management
+  [Tri Dao](https://scholar.google.com/citations?user=NQRw0bQAAAAJ)               |Princeton                                   | AI/ML
   [Thang N. Dinh](https://scholar.google.com/citations?user=M5W9tuUAAAAJ)                            |Virginia Commonwealth University             |Data Mining; Security
   [Viet Tung Hoang](https://scholar.google.com/citations?user=ggcCMuIAAAAJ)                              |Florida State University                     |Cryptography
   [Thang Hoang](https://scholar.google.com/citations?user=VCjqqogAAAAJ)                                   |Virginia Tech                                |Security
   [Dung T. Huynh](https://scholar.google.com/citations?user=Phk4kUwAAAAJ)                                  |University of Texas-Dallas                   |Wireless Networks
-  [Truong Son Hy](https://scholar.google.com/citations?user=xEXxSN4AAAAJ&hl=en&oi=ao) | University of Alabama-Birmingham                   |AI/ML
+  [Truong Son Hy](https://scholar.google.com/citations?user=xEXxSN4AAAAJ) | University of Alabama-Birmingham                   |AI/ML
   [Hung Manh La](https://scholar.google.com/citations?user=uG-wAt0AAAAJ)                                       |University of Nevada-Reno                    |Robotics; Mobile
   [Hung Le](https://scholar.google.com/citations?user=D8Vbc48AAAAJ)                                        |University of Massachusetts-Amherst          |Theory
   [Ngan Hoang Le](https://scholar.google.com/citations?user=8ck0k_UAAAAJ)                                              |University of Arkansas                       |CV
@@ -39,8 +53,8 @@
   [Truong Nghiem](https://scholar.google.com/citations?user=ELMp9FMAAAAJ)        |Northern Arizona State                       |CPS
   [Hung Quang Ngo](https://scholar.google.com/citations?user=srP2ANoAAAAJ)                                 |University of Buffalo                        |Theory
   [Anh Totti Nguyen](https://scholar.google.com/citations?user=EQw8d9AAAAAJ)                                   |Auburn University                            |AI/ML
-  [Duong Nguyen](https://scholar.google.com/citations?hl=en&user=WJMRKcwAAAAJ)                                     |University of Wyoming                        |Systems
-  [Huy Le Nguyen](https://scholar.google.com/citations?hl=en&user=MDCu0WEAAAAJ)                        |Northeastern University                      |Theory
+  [Duong Nguyen](https://scholar.google.com/citations?user=WJMRKcwAAAAJ)                                     |University of Wyoming                        |Systems
+  [Huy Le Nguyen](https://scholar.google.com/citations?user=MDCu0WEAAAAJ)                        |Northeastern University                      |Theory
   [Khanh Nguyen](https://scholar.google.com/citations?user=FTw60d4AAAAJ)                                 |Texas A&M                                    |Systems
   [LanAnh Nguyen](https://scholar.google.com/citations?user=RpnrDmYAAAAJ)                                  |University of Montana                        |Mobile
   [Long Nguyen](https://scholar.google.com/citations?user=hNcIoVYAAAAJ)                            |University of Louisville (Kentucky)          |Data Mining
@@ -48,7 +62,7 @@
   [Minh-Hoai Nguyen](https://scholar.google.com/citations?user=rJZjvXEAAAAJ)                  |Stonybrook                                   |CV
   [Nam Nguyen](https://scholar.google.com/citations?user=0NiAVlMAAAAJ)                            |Towson University                            |Data Mining; Security
   [Tam Nguyen](https://scholar.google.com/citations?user=4RtMIZcAAAAJ)                            |University of Dayton                         |CV; ML
-  [Thanh Hong Nguyen](https://scholar.google.com/citations?user=1cB5BNEAAAAJ)                      |University of Oregon                         |AI
+  [Thanh Hong Nguyen](https://scholar.google.com/citations?user=6fpZnQIAAAAJ)                      |University of Oregon                         |AI
   [ThanhVu Nguyen](https://scholar.google.com/citations?user=TLcVQ-MAAAAJ)                            |George Mason University                      |SE; PL; FM
   [Thien Huu Nguyen](https://scholar.google.com/citations?user=Kk6PlGQAAAAJ)                          |University of Oregon                         |ML; NLP
   [Thinh Nguyen](https://scholar.google.com/citations?user=8rNSdPIAAAAJ)                       |Oregon State University                      |Systems
@@ -66,3 +80,11 @@
   [Ni Trieu](https://scholar.google.com/citations?user=K6bxM8wAAAAJ)                                         |Arizona State University                     |Security
   [Tam Vu](https://scholar.google.com/citations?user=ptStzsoAAAAJ&hl=en&oi=ao)  |  Darmouth College | Mobile; Wearable System
   [Tu Vu](https://scholar.google.com/citations?user=vMAgAEsAAAAJ)   |Virginia Tech                                | NLP; ML
+
+
+## Mathematics (Incomplete, please help by creating a Github issue)
+
+## Other Engineering Disciplines (Incomplete, please help by creating a Github issue)
+
+## Other Disciplines (Incomplete, please help by creating a Github issue)
+

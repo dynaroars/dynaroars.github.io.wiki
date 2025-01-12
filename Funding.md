@@ -72,14 +72,14 @@
 | Award                              | Date (Deadline or Avail On) | Note                                                                                   |
 |------------------------------------|-----------------------------|----------------------------------------------------------------------------------------|
 | Adobe Data Science research awards |                             | https://research.adobe.com/data-science-research-awards/                               |
-| Amazon                             | Year round                  |  https://www.amazon.science/research-awards/call-for-proposals                                                                                      |
-| Bell Lab Prize                     | Aprile                      | https://www.bell-labs.com/collaboration-opportunities/prize/                           |
+| Amazon                             | Year round                  | https://www.amazon.science/research-awards/call-for-proposals                                                                                      |
+| Bell Lab Prize                     | April (only selected univs) | https://www.bell-labs.com/collaboration-opportunities/prize/                           |
 | Cisco                              | Year round                  | https://research.cisco.com/open-rfps                                                   |
 | Comcast Innovative Research        |                             |                                                                                        |
 | Consumer Report Digital Lab Fellow | Also for Student            | https://digital-lab.consumerreports.org                                                |
 | Facebook                           |                             | https://research.facebook.com/research-awards/                                         |
 | Google                             | Nov-Dec                     | https://research.google/outreach/research-scholar-program/                             |
-| JPMorgan                           |                             | https://www.jpmorgan.com/technology/artificial-intelligence/research-awards            |
+| JPMorgan                           | (only selected univs)       | https://www.jpmorgan.com/technology/artificial-intelligence/research-awards            |
 | IBM                                |                             |                                                                                        |
 | Intel                              |                             | https://www.intel.com/content/www/us/en/research/overview.html                         |
 | Latticex                           |                             | https://latticex.foundation/grants                                                     |
