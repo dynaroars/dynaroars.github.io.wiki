@@ -9,11 +9,11 @@
 # Why CS@GMU ?
 
 - Reputation, quality, size steadily increase
-  - [CSRankings](https://www.csrankings.org): **32** in '23--'24, 50 in '22, 60 in '21, 70 before 2020.
+  - [CSRankings](https://www.csrankings.org): **32** in '23--'25, 50 in '22, 60 in '21, 70 before 2020.
   - Faculty: double in size in past 3 years (78 total, 38 were new '20--'22)
   - Generous Ph.D. stipend: help recruit top students!
 - [Close to](#Places) funding agencies NSF, DoD, NIH and industries
-  - internships and opportunies for your students (or even yourself, e.g., Amazon Scholar program)
+  - internships and opportunities for your students (or even yourself, e.g., Amazon Scholar program)
 - Many generous internal (e.g., [IDIA](https://idia.gmu.edu)) and in-state grants (e.g., [CCI](https://cyberinitiative.org/))
 - 1-semester study leave before tenure
 - Flexible course scheduling: 2,3 days / week or 1 day / week
@@ -33,7 +33,7 @@
     - cybersecurity, cryptography, systems and networks, machine learning and data mining, artificial intelligence, robotics, mobile computing, natural language processing, theory, databases, bioinformatics, computer graphics, computer vision, HCI, and software engineering 
   - [Awards](https://cs.gmu.edu/about/faculty-awards/)
     - 9 Fellows (ACM, IEEE, etc)
-    - 29 NSF CAREER and Young Investigator Awards
+    - 30 NSF CAREER and Young Investigator Awards
   - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
 
