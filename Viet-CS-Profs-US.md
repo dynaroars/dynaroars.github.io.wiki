@@ -70,7 +70,7 @@
   [Son Tran](https://scholar.google.com/citations?user=aKYoLSAAAAAJ)                                       |New Mexico State                             |Multi-Agent Systems
   [Ni Trieu](https://scholar.google.com/citations?user=K6bxM8wAAAAJ)                                         |Arizona State University                     |Security
   [Tam Vu](https://scholar.google.com/citations?user=ptStzsoAAAAJ&hl=en&oi=ao)  |  Darmouth College | Mobile; Wearable System
-  [Tu Vu](https://scholar.google.com/citations?user=vMAgAEsAAAAJ)   |Virginia Tech                                | NLP; ML
+  [Tu Vu](https://scholar.google.com/citations?user=tOevwEEAAAAJ)   |Virginia Tech                                | NLP; ML
 
 
 
