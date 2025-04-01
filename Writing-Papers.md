@@ -1,3 +1,10 @@
+## LaTeX Writing 
+- Use `autoref` ,  e.g., `In~\autoref{fig:ex}, ...`
+- Use `~\cite{..}` and `~\ref{...}`
+
+
+
+
 ## Managing Git repo and File structures
 1. Git repo for each paper
   - Name the repo `paper_name`, e.g., `paper_gentree` where `gentree` is the name of the work.
