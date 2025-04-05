@@ -9,8 +9,8 @@
 # Why CS@GMU ?
 
 - Reputation, quality, size steadily increase
-  - [CSRankings](https://www.csrankings.org): **32** in '23--'25, 50 in '22, 60 in '21, 70 before 2020.
-  - Faculty: double in size in past 3 years (78 total, 38 were new '20--'22)
+  - [CSRankings](https://www.csrankings.org): **33** in '25, 32 in '23--'24, 50 in '22, 60 in '21, 70 before 2020.
+  - Faculty: double in size in past 3 years (80+ total, 38 were new '20--'22)
   - Generous Ph.D. stipend: help recruit top students!
 - [Close to](#Places) funding agencies NSF, DoD, NIH and industries
   - internships and opportunities for your students (or even yourself, e.g., Amazon Scholar program)
@@ -23,7 +23,7 @@
   - interested in Industrial funding?  Our faculty win Amazon/Google/Meta awards every year (see [Awards](https://cs.gmu.edu/about/faculty-awards/))
 
 # GMU Computer Science
-- *CS Rankings*: [32](https://www.csrankings.org) overall (highest in Virginia)
+- *CS Rankings*: [33](https://www.csrankings.org) overall (highest in Virginia)
    - top [30](https://csrankings.org/#/fromyear/2020/toyear/2024/index?all&us) in the last 5 years
    - 10 in SE,  20 in graphics, 21 in mobile computing, 25 in security, 26 in robotics, 29 in AI
    - [news](https://cs.gmu.edu/blog/csmason-now-ranked-36-in-influential-rankings-of-computer-science-departments/) about our growth
@@ -33,13 +33,13 @@
     - cybersecurity, cryptography, systems and networks, machine learning and data mining, artificial intelligence, robotics, mobile computing, natural language processing, theory, databases, bioinformatics, computer graphics, computer vision, HCI, and software engineering 
   - [Awards](https://cs.gmu.edu/about/faculty-awards/)
     - 9 Fellows (ACM, IEEE, etc)
-    - 30 NSF CAREER and Young Investigator Awards
+    - 32 NSF CAREER and Young Investigator Awards
   - Many [affiliated faculty](https://cs.gmu.edu/directory/by-category/affiliated-faculty/) from non-CS departments
   - Always [expanding](https://cs.gmu.edu/employment-opportunities/faculty/)
 
 - *Students*
   - ~200 Ph.D.
-  - ~1100 M.S. (this is quite big compared to most other schools)
+  - ~800 M.S. (this is quite big compared to most other schools, 200 of them are in Software Engineering)
   - ~2200 undergraduate
 
 - *Degrees* 
