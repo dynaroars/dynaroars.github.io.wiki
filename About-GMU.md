@@ -192,7 +192,7 @@
 
 
 # Interesting Things 
-   - GMU Fairfax is the first campus in the country that adopts the [Starship Robots](https://starship.co/) for deliveries (in 2019)
+   - GMU Fairfax is the first campus in the country that adopts the [Starship Robots](https://en.wikipedia.org/wiki/Starship_Technologies) for deliveries (in 2019)
      - ~60 robots
      - completed 335,489+ orders
        - 39,828 coffees delivered.

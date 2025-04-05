@@ -1,3 +1,10 @@
+## LaTeX Writing 
+- Use `autoref` ,  e.g., `In~\autoref{fig:ex}, ...`
+- Use `~\cite{..}` and `~\ref{...}`
+
+
+
+
 ## Managing Git repo and File structures
 
 ### Seperate Github Repo for Each Project 
