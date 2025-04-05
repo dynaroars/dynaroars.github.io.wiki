@@ -1,15 +1,19 @@
 ## Managing Git repo and File structures
-1. Git repo for each paper
-  - Name the repo `paper_name`, e.g., `paper_gentree` where `gentree` is the name of the work.
-  - I do not put conference name as part of the repo name because it might end up not being in that conference. Instead I use `git tag` ([shown below](#after-submission)) to identify submission to conference.
 
-2. File structures
-  - 1 directory per paper (which is a clone of a Github repo), e.g., `paper_gentree`
-   - Within the directory, I use very few files (`paper.tex`) and no sub directories
-     - `paper.tex`: I use a **single** `TeX` file for the entire paper.
-      > Others might prefer using multiple files / directories (e.g., `intro.tex`, `eval.txt`, `sections/related.txt`). But I find it easier to just use a single file. Even when sharing or collaborating with others, in which conflict edits can arise, a single file still works well because git is pretty good at resolving conflict issues.
-     - `paper.bib`: I use a single `BIB` file for bibs. My collaborators sometimes put in their own bib files.
-     - `arch.(pdf|png)` (optional): a diagram describing the architecture of the framework or tool
+### Seperate Github Repo for Each Project 
+  
+  - Name the repo `paper_projectname`, e.g., `paper_gentree` where `gentree` is the name of the work.
+  - I do not put conference name as part of the repo name because it might end up not being in that conference. Instead I use `filename` and (optionally)`git tag` ([shown below](#after-submission)) to identify submission to conference.
+
+### File structures
+
+1 directory per paper (which is a clone of a Github repo), e.g., `paper_gentree`
+ - Within the directory, I use very few files (`paper.tex`) and no subdirectories (or at most one for figures).
+    - `paper.tex`: I use a **single** `TeX` file for the entire paper.
+      > Others might prefer using multiple files / directories (e.g., `intro.tex`, `eval.txt`, `sections/related.txt`). But I find it easier to just use a single file because I can easily search and replace for things and I don't have to switch between files.
+    -  Even when sharing or collaborating with others, in which conflict edits can arise, a single file still works well because `Git` is pretty good at resolving conflict issues.  I have been using this approach for the last 10+ years and rarely have unresolved conflicts. Note that I do have conflicts with this approach, but they also happen with multiple files.
+    - `paper.bib`: I use a single `bib` file for bibs. My collaborators sometimes put in their own bib files.
+    - `arch.(pdf|png)` (optional): a diagram describing the architecture of the framework or tool
 
 ## After submission
 
