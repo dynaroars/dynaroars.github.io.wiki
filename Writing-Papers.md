@@ -1,6 +1,14 @@
 ## LaTeX Writing 
-- Use `autoref` ,  e.g., `In~\autoref{fig:ex}, ...`
-- Use `~\cite{..}` and `~\ref{...}`
+- Use `~\cite{..}` and `~\ref{...}`: this ensures that the reference and figure numbers are not separated by a line break.
+- Use `\autoref` for figures, tables, sections, equations, etc.  This will automatically add the correct prefix (e.g., "Fig.", "Table", "Section", "Eq.") to the reference. E.g., `In~\autoref{fig:ex}, ...` gives `In Fig. 1, ...`
+
+
+## Data Availability
+- We will *always* make the data available. So make sure prototypes, tools, results, etc are avail on Github.
+- Github repo:
+    - README.md: include a description of the project, how to install and use the tool.
+    - For tools submitted to conferences, include scripts to generate the data and run the experiments.
+
 
 
 
@@ -38,7 +46,7 @@ After submitting a paper, I save a copy of the submitted pdf file and create a t
     git show icse2020submit
     ````
 
-## After rebuttal
+### After rebuttal
 
 After submitting a rebuttal, save a copy of the reviews and rebuttal as a plain `text` file
 
@@ -47,7 +55,7 @@ git add pldi2023-reviews.txt
 git commit -am "reviews and rebuttal"
 ````
 
-## Miscs
+### Miscs
 - Prefer high-level description than technical one
   - People will not be interested in reading the rest if they can't understand (or get excited about) Intro
   - Start technical sections with something high level, e.g., an overview picture or algorithm.  Don't go directly into formulae and theorems.  
