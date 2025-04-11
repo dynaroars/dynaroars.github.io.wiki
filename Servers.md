@@ -5,7 +5,7 @@
 Our [lab](https://dynaroars.github.io) has **three** servers ([pictures](#pictures)). They run the latest version 
 GNU/Linux [Debian](https://www.debian.org) **Stable**.
 
-1. :sushi: **Sushi** (*lli-debu.me, port 5022*)
+1. :sushi: **Sushi**
 
    - Lenovo ThinkStation P620
      - CPU: 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX)
@@ -13,7 +13,7 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
      - Memory: 128GB RAM
    > This system is ideal for projects that can leverage many cores and specialized GPU.   
    
-1. :pizza: **Pizza** (*lli-debu.me, port 6022*)
+1. :pizza: **Pizza**
 
    - Custom built
      - CPU: 32 cores, 64 threads, 3.6GHz (AMD Ryzen Threadripper PRO 5975WX)
@@ -21,7 +21,7 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
      - Memory: 128GB RAM
    > This system is ideal for projects that can leverage many cores and specialized GPU.   
 
-1. :taco: **Taco** (*lli-debu.me, port 7022*)
+1. :taco: **Taco**
 
    - Alienware Aurora
      - CPU: 16 cores, 24 threads, 5.20GHz (Intel 12th Gen Core i9-12900KF)
@@ -36,9 +36,8 @@ sources list). You can download and install anything in your home (local) direct
 
 ## Getting an account
 
-- To get an account on the server, send us a request and your **SSH public key** (for _password-less_ log in)
-- After your account is created, we will send you information to log in.
-  This includes your username `USERNAME` and instructions to log in
+- To get an account on the server, send a request and your **SSH public key** (for _password-less_ log in)
+
 
 ## Log in
 
@@ -56,12 +55,12 @@ sources list). You can download and install anything in your home (local) direct
 
     - After this, you can type `ssh SomeName` from the command line to automatically log in (you should not get asked to enter password).
 
-    - Here's a concrete example
+    - Here's an example
 
         ``` txt
         Host SUSHI
-            HostName lli-debu.me
-            Port 5022
+            HostName HOSTNAME
+            Port PORTNUMBER
             User USERNAME
             # IdentityFile ~/.ssh/NAMEKEY   # Optional, use a specific private key (if you sent us a non-default public key)
         ```
