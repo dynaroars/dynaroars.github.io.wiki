@@ -59,17 +59,17 @@
   [Thinh Nguyen](https://scholar.google.com/citations?user=8rNSdPIAAAAJ)                       |Oregon State University                      |Systems
   [Thu Duc Nguyen](https://scholar.google.com/citations?user=f-3SYkAAAAAJ)                         |Rutgers University                           |Computer Architecture
   [Tien Nguyen](https://scholar.google.com/citations?user=NsJaqHgAAAAJ)         |University of Texas-Dallas                   |SE
-  [Tin Nguyen](https://scholar.google.com/citations?user=GQ9ydv4AAAAJ)                                 |Auburn University                            |Bioinformatics
-  [Tu Nguyen](https://scholar.google.com/citations?user=pH5zQ_wAAAAJ)                            |Kennesaw State University                    |Quantum Networking & Computing
-  [VP (Phuc) Nguyen](https://scholar.google.com/citations?user=cY27AnEAAAAJ)                                |University of Massachusetts-Amherst          |Wireless Networks
-  [Linh Phan](https://scholar.google.com/citations?user=ESptBZAAAAAJ)                              |University of Pennsylvania                   |Embedded System
+  [Tin Nguyen](https://scholar.google.com/citations?user=aUjOGMEAAAAJ)                                 |Auburn University                            |Bioinformatics
+  [Tu Nguyen](https://scholar.google.com/citations?user=wZ6mimYAAAAJ)                            |Kennesaw State University                    |Quantum Networking & Computing
+  [VP (Phuc) Nguyen](https://scholar.google.com/citations?user=pBf2M3QAAAAJ)                                |University of Massachusetts-Amherst          |Wireless Networks
+  [Linh Phan](https://scholar.google.com/citations?user=ojH7GEgAAAAJ)                              |University of Pennsylvania                   |Embedded System
   [Phu Phung](https://scholar.google.com/citations?user=3VspJzMAAAAJ)            |University of Dayton                         |Security
-  [My Thai](https://scholar.google.com/citations?user=82X2xAEAAAAJ)                                   |University of Florida                        |Data Mining; ML
+  [My Thai](https://scholar.google.com/citations?user=zLLJimcAAAAJ)                                   |University of Florida                        |Data Mining; ML
   [Duc (David) Tran](https://scholar.google.com/citations?user=Wi02UQoAAAAJ)                           |University of Massachusetts-Boston           |Networking
   [Dung H. Tran](https://scholar.google.com/citations?user=_RzS3uMAAAAJ)                       |University of Nebraska-Lincoln               |Logic; FM
   [Son Tran](https://scholar.google.com/citations?user=7jKj_NcAAAAJ)                                       |New Mexico State                             |Multi-Agent Systems
   [Ni Trieu](https://scholar.google.com/citations?user=AZgugwsAAAAJ)                                         |Arizona State University                     |Security
-  [Tam Vu](https://scholar.google.com/citations?user=ptStzsoAAAAJ&hl=en&oi=ao)  |  Darmouth College | Mobile; Wearable System
+  [Tam Vu](https://scholar.google.com/citations?user=ptStzsoAAAAJ&hl)  |  Darmouth College | Mobile; Wearable System
   [Tu Vu](https://scholar.google.com/citations?user=tOevwEEAAAAJ)   |Virginia Tech                                | NLP; ML
 
 
