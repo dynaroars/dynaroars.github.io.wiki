@@ -46,11 +46,10 @@
   [Anh Totti Nguyen](https://scholar.google.com/citations?user=EQw8d9AAAAAJ)                                   |Auburn University                            |AI/ML
   [Duong Nguyen](https://scholar.google.com/citations?user=WJMRKcwAAAAJ)                                     |University of Wyoming                        |Systems
   [Huy Le Nguyen](https://scholar.google.com/citations?user=MDCu0WEAAAAJ)                        |Northeastern University                      |Theory
-  [Khanh Nguyen](https://scholar.google.com/citations?user=FTw60d4AAAAJ)                                 |Texas A&M                                    |Systems
+  [Khanh Nguyen](https://scholar.google.com/citations?user=b5fHpFQAAAAJ)                                 |Texas A&M                                    |Systems
   [LanAnh Nguyen](https://scholar.google.com/citations?user=RpnrDmYAAAAJ)                                  |University of Montana                        |Mobile
-  [Long Nguyen](https://scholar.google.com/citations?user=hNcIoVYAAAAJ)                            |University of Louisville (Kentucky)          |Data Mining
-  [Luan V. Nguyen](https://scholar.google.com/citations?user=eRp5fMgAAAAJ)                            |University of Dayton                         |Logic; FM
-  [Minh-Hoai Nguyen](https://scholar.google.com/citations?user=rJZjvXEAAAAJ)                  |Stonybrook                                   |CV
+  [Long Nguyen](https://scholar.google.com/citations?user=H_BL5agAAAAJ)                            |University of Louisville (Kentucky)          |Data Mining
+  [Luan V. Nguyen](https://scholar.google.com/citations?user=8gSnyGAAAAAJ)                            |University of Dayton                         |Logic; FM
   [Nam Nguyen](https://scholar.google.com/citations?user=aJcBWkgAAAAJ)                            |Towson University                            |Data Mining; Security
   [Tam Nguyen](https://scholar.google.com/citations?user=qIaGn7YAAAAJ)                            |University of Dayton                         |CV; ML
   [Thanh Hong Nguyen](https://scholar.google.com/citations?user=6fpZnQIAAAAJ)                      |University of Oregon                         |AI
