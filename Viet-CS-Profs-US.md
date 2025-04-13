@@ -65,10 +65,10 @@
   [Linh Phan](https://scholar.google.com/citations?user=ESptBZAAAAAJ)                              |University of Pennsylvania                   |Embedded System
   [Phu Phung](https://scholar.google.com/citations?user=3VspJzMAAAAJ)            |University of Dayton                         |Security
   [My Thai](https://scholar.google.com/citations?user=82X2xAEAAAAJ)                                   |University of Florida                        |Data Mining; ML
-  [Duc (David) Tran](https://scholar.google.com/citations?user=whtsR8cAAAAJ)                           |University of Massachusetts-Boston           |Networking
-  [Dung H. Tran](https://scholar.google.com/citations?user=ZTpe4FcAAAAJ)                       |University of Nebraska-Lincoln               |Logic; FM
-  [Son Tran](https://scholar.google.com/citations?user=aKYoLSAAAAAJ)                                       |New Mexico State                             |Multi-Agent Systems
-  [Ni Trieu](https://scholar.google.com/citations?user=K6bxM8wAAAAJ)                                         |Arizona State University                     |Security
+  [Duc (David) Tran](https://scholar.google.com/citations?user=Wi02UQoAAAAJ)                           |University of Massachusetts-Boston           |Networking
+  [Dung H. Tran](https://scholar.google.com/citations?user=RzS3uMAAAAJ)                       |University of Nebraska-Lincoln               |Logic; FM
+  [Son Tran](https://scholar.google.com/citations?user=7jKj_NcAAAAJ)                                       |New Mexico State                             |Multi-Agent Systems
+  [Ni Trieu](https://scholar.google.com/citations?user=AZgugwsAAAAJ)                                         |Arizona State University                     |Security
   [Tam Vu](https://scholar.google.com/citations?user=ptStzsoAAAAJ&hl=en&oi=ao)  |  Darmouth College | Mobile; Wearable System
   [Tu Vu](https://scholar.google.com/citations?user=tOevwEEAAAAJ)   |Virginia Tech                                | NLP; ML
 
