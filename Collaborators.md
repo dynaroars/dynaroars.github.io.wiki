@@ -1,6 +1,8 @@
-# Collaborators and Students
+> People that I have [published](https://roars.dev/) at least 2 papers together.  [Google Scholar](https://scholar.google.com/citations?user=TLcVQ-MAAAAJ&hl=en) has more details.  
 
-> People that I have [published](https://roars.dev/) at least 2 papers together.
+
+# Students
+
 
 My Students                            | Affiliations          | #Papers    | Last Paper Together In
 -------------------------------------- | ----------------------| -----------|-----------------------
@@ -10,6 +12,9 @@ Didier Ishimwe (PhD)                   |   GMU                 |   2        |   
 Linhan Li (PhD)                        |   GMU                 |   1        |    2025 
 KimHao Nguyen (undergrad)              |   Jump Trading        |   8        |    2023
 Dr. Guolong Zheng (PhD)                |   A1Network           |   7        |    2022
+
+
+# Collaborators
 
 Collaborators                           |Affiliations                              |#Papers  | Last Paper Together In
 ----------------------------------------|------------------------------------------|---------|------------------------
