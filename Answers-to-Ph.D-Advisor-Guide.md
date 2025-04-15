@@ -1,6 +1,3 @@
-# Answers to Ph.D. Advisor Guide
-
-
 > Specific answers to questions about my [lab](https://dynaroars.github.io).  Adapted from [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf), inspired by [Jia-Bin Huang's answers](https://jbhuang0604.github.io/advisor_guide.html)
 
 > More general PhD admission advice can be found in [this guideline](https://nguyenthanhvuh.github.io/phd-cs-us/demystify.pdf).
