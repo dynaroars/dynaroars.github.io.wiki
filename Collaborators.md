@@ -6,10 +6,10 @@ My Students                            | Affiliations          | #Papers    | La
 -------------------------------------- | ----------------------| -----------|-----------------------
 Long Doan (PhD)                        |   GMU                 |   1        |    2025
 Hai Duong (PhD)                        |   GMU                 |   3        |    2025
+Didier Ishimwe (PhD)                   |   GMU                 |   2        |    2022
 Linhan Li (PhD)                        |   GMU                 |   1        |    2025 
 KimHao Nguyen (undergrad)              |   Jump Trading        |   8        |    2023
 Dr. Guolong Zheng (PhD)                |   A1Network           |   7        |    2022
-Didier Ishimwe (PhD)                   |   GMU                 |   2        |    2022
 
 Collaborators                           |Affiliations                              |#Papers  | Last Paper Together In
 ----------------------------------------|------------------------------------------|---------|------------------------
