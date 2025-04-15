@@ -1,1 +1,1 @@
-Wiki for [https://dynaroars.github.io](https://dynaroars.github.io)
+Wiki for [https://roars.dev](https://roars.dev)
