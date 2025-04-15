@@ -2,7 +2,7 @@
 
 > More general PhD admission advice can be found in [this guideline](https://nguyenthanhvuh.github.io/phd-cs-us/demystify.pdf).
 
-## Advisor Style & Expectations
+# Advisor Style & Expectations
 1. Does the professor have tenure yet? [engagement level, PhD might get interrupted]
    >  Yes, in 2024
 
@@ -70,7 +70,7 @@
 1. What do you do when students are struggling?
    > First, identify the problems, e.g., motivation, external obligations, implementation/technical skills, and communication issues. Then, talk with the student to develop strategies to address the problems.
 
-## Research Fit & Projects
+# Research Fit & Projects
 
 1. How directly applicable will your future technical skills be to the roles you want after graduating. (If set on industry)
    > Most of the future technical skills in software engineering and programming languages will apply to many (either research or engineering) roles in the industry.
@@ -97,7 +97,7 @@
    > It's up to you. Leading a project yourself is the best way to get you started for learning how to do research. Usually a, student has their line of work and 1-2 projects where they work with others.
 
 
-## Funding / Obligations
+# Funding / Obligations
 
 1. Where does their funding primarily come from? [If military / industry-focused funding bothers you, figure this out]
    > Most of my funding sources are from NSF and some are from the industry (e.g., gifts from Amazon and Facebook).  All of my funded projects are on basic/fundamental scientific research.
@@ -120,7 +120,7 @@ excited doing  work? [Useful for choosing between advisors]
 
 
 
-## Student-Advisor Fit / Placement
+# Student-Advisor Fit / Placement
     
 1. Are you taking a student? Do you have funding to take students in this year (or, for which projects)
    > While I am not recruiting new students at this moment, I am always interested in strong students and can make exceptions. 
@@ -140,7 +140,7 @@ excited doing  work? [Useful for choosing between advisors]
 1. Are there other faculty you think I'd be a good match for?
    > Check out the list of [faculty members](https://cs.gmu.edu/directory/by-category/faculty/). Areas that overlap with mine include AI/ML/Security.
 
-## Co-advising
+# Co-advising
 
 1. [If you are interested] Would the advisor be interested in co-advising?
    > Yes. Co-advising can help you do research better (I was co-advised, btw). Let me know if you find another faculty at GMU that can help with your work. Even faculty/researchers outside GMU works too. We can reach out and see if there are opportunities for collaboration.
@@ -151,7 +151,7 @@ excited doing  work? [Useful for choosing between advisors]
 1. Have these advisors co-advised in the past? Or worked together in the past?
    > I do co-advise with other faculty. Typically we share the same interest area (e.g., software analysis).
     
-## Lab Culture
+# Lab Culture
    
 1. What equipment are provided to students?
    > I purchase computers and electronics for my students (e.g., computers, laptops, monitors, hardrive, memory, headsets, keyboards, etc).  Our lab has several [powerful servers](https://github.com/dynaroars/dynaroars.github.io/wiki/Servers) that are shared among the students.
