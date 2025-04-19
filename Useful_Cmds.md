@@ -195,9 +195,7 @@ gpg --edit-key "Name"  #here you can change passphrase of priv key with passwd
 
         - SSH session disconnected and got stuck: type `Enter ~ .`
 
-5.  Multi-hop ssh e.g., ssh to `user1@host1:port1` and then
-    ssh to `user2@host2:port2` (as
-    `user1@host1`:).
+5.  Multi-hop ssh e.g., ssh to `user1@host1:port1` and then ssh to `user2@host2:port2` (as`user1@host1`:).
 
     ``` shell
     # This method uses ProxyJump
