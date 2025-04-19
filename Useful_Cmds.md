@@ -419,7 +419,7 @@ scp -P port_number username@host:/path/to/file /destination/dir
 -   Run a local server
 
         $ cd /path/to/dir     
-        $ python -m SimpleHTTPServer #optional, can also enter the port e.g., 8080
+        $ python -m http.server #optional, can also enter the port e.g., 8080
 
 ### Table of Contents in Markdown
 
