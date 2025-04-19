@@ -156,7 +156,7 @@ gpg --edit-key "Name"  #here you can change passphrase of priv key with passwd
 
 1.  Generate password-less SSH public key
 
-    1.  In a terminal from your machine `m`, type `ssh-keygen -t rsa`, and hit `Enter` on most questions, **even when it asks for password**, i.e., leave the password blank. This allows to log in another machine from `m` without requiring password.
+    1.  In a terminal from your machine `client`, type `ssh-keygen -t rsa`, and hit `Enter` on most questions, **even when it asks for password**, i.e., leave the password blank. This allows to log in another machine from `client` without requiring password.
 
     2.  The public key is stored at `~/.ssh/id_rsa.pub`
 
@@ -173,12 +173,29 @@ gpg --edit-key "Name"  #here you can change passphrase of priv key with passwd
         $ cat ~/.ssh/id_rsa.pub | ssh username@host 'cat >> ~/.ssh/authorized_keys'
         ```
 
-3.  Miscs:
+3. Disable password login on `host`
 
-    -   SSH session disconnected and got stuck: type
-        `Enter ~ .`
+    1.  To disable password login, edit the `/etc/ssh/sshd_config` file on the server `host` and set the following:
 
-4.  Multi-hop ssh e.g., ssh to `user1@host1:port1` and then
+        ``` shell
+        PasswordAuthentication no
+        PubkeyAuthentication yes
+        PermitRootLogin no
+        ChallengeResponseAuthentication no
+        UsePAM no
+        ```
+
+    2.  Restart the ssh service
+
+        ``` shell
+        $ sudo service ssh restart # or /etc/init.d/ssh restart
+        ```
+
+4.  Miscs:
+
+        - SSH session disconnected and got stuck: type `Enter ~ .`
+
+5.  Multi-hop ssh e.g., ssh to `user1@host1:port1` and then
     ssh to `user2@host2:port2` (as
     `user1@host1`:).
 
@@ -385,6 +402,15 @@ scp -P port_number username@host:/path/to/file /destination/dir
     (`q`) after setting the time.
 
 ### Users
+
+-  Add user
+
+    ``` shell
+    #add user
+    sudo adduser username
+    #add user to group
+    sudo adduser username groupname
+    ```
 
 -   Add user to sudo `shell sudo adduser username sudo`
 
