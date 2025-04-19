@@ -156,36 +156,29 @@ gpg --edit-key "Name"  #here you can change passphrase of priv key with passwd
 
 1.  Generate password-less SSH public key
 
-    1.  From a terminal, type `ssh-keygen -t rsa` and hit
-        `Enter` on most questions, **even when it asks for
-        password**, i.e., leave the password blank. This allows to log
-        in account from your machine without requiring password.
+    1.  In a terminal from your machine `m`, type `ssh-keygen -t rsa`, and hit `Enter` on most questions, **even when it asks for password**, i.e., leave the password blank. This allows to log in another machine from `m` without requiring password.
 
     2.  The public key is stored at `~/.ssh/id_rsa.pub`
 
     3.  **Tips**:
 
-        -   Add you SSH public key to code repo (e.g., Github,
-            Bitbucket). This allows you to modify projects (e.g., push)
+        -   Add you SSH public key to code repo (e.g., Github, Bitbucket). This allows you to modify projects (e.g., push)
             without having to enter username and password.
-        -   You can also use this key to ssh into other machine without
-            having to enter password (see **password-less login** below)
+        -   You can also use this key to ssh into other machine without having to enter password (see **password-less login** below)
 
 2.  Password-less login
 
-    To ssh login the server `host` without having to enter a
-    password:
-
-    ``` shell
-    $ cat ~/.ssh/id_rsa.pub | ssh username@host 'cat >> ~/.ssh/authorized_keys'
-    ```
+    1. To ssh login the server `host` without having to enter a password:
+        ``` shell
+        $ cat ~/.ssh/id_rsa.pub | ssh username@host 'cat >> ~/.ssh/authorized_keys'
+        ```
 
 3.  Miscs:
 
     -   SSH session disconnected and got stuck: type
         `Enter ~ .`
 
-4.  Mmulti-hop ssh e.g., ssh to `user1@host1:port1` and then
+4.  Multi-hop ssh e.g., ssh to `user1@host1:port1` and then
     ssh to `user2@host2:port2` (as
     `user1@host1`:).
 
