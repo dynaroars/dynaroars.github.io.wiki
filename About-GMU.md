@@ -207,13 +207,14 @@
      -  Home to over 75 ships and submarines, and over 130 aircraft, and serves as the headquarters for the Atlantic Fleet of the U.S. Navy
    - Home to the Pentagon, the **[largest office building in the world](https://en.wikipedia.org/wiki/List_of_largest_office_buildings)** (over 6 million square feet of space)
    - #5th in the US for the **wine industry**
-     - 300 wineries and an industry worth over $1.37 billion; known for production of Viognier, Cabernet Franc, and Petit Verdot.
+     - 300 wineries and an industry worth over $1.37 billion; known for production of Virginia, Cabernet Franc, and Petit Verdot.
    - Pocahontas, the famous Native American woman who played a key role in early English settlement in Virginia, was born in what is now modern-day Virginia.
    - Has the longest continuous roadway in the world:  
      - 469-mile-long Blue Ridge Parkway, which winds through Virginia and North Carolina, is the longest continuous roadway in the world that was designed specifically for scenic driving
    - Appomattox, VA is where General Robert Lee surrendered to General Ulysses Grant, and effectively ending the American Civil War
    - In the event of nuclear war, we're close to ground zero (ouch).
-   - GMU started life as a UVA satellite and grew its reputation by being a basketball underdog; some people can't seem to look past the fact (that's OK, being an underdog appears to helps us flourish, e.g., largest university in VA).
+   - GMU started life as a UVA satellite and grew its reputation by being a basketball underdog (that's OK, being an underdog appears to helps us flourish, e.g., largest university in VA).
+   - GMU is the **youngest R1 university** in the US (became R1 in 2016).
 
 # Other stuff
 ## Useful Links
