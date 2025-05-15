@@ -1,6 +1,16 @@
 > Specific answers to questions about my [lab](https://dynaroars.github.io).  Adapted from [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf), inspired by [Jia-Bin Huang's answers](https://jbhuang0604.github.io/advisor_guide.html)
 
-> More general PhD admission advice can be found in [this guideline](https://nguyenthanhvuh.github.io/phd-cs-us/demystify.pdf).
+> More general PhD admission advice can be found in [this guideline](https://roars.dev/phd-cs-us/demystify.pdf).
+
+
+## Table of Contents
+- [Advisor Style & Expectations](#advisor-style--expectations)
+- [Research Fit & Projects](#research-fit--projects)
+- [Funding / Obligations](#funding--obligations)
+- [Student-Advisor Fit / Placement](#student-advisor-fit--placement)
+- [Co-Advising](#co-advising)
+- [Lab Culture](#lab-culture)
+
 
 # Advisor Style & Expectations
 1. Does the professor have tenure yet? [engagement level, PhD might get interrupted]
