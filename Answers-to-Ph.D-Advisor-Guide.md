@@ -14,12 +14,14 @@
 
 # Advisor Style & Expectations
 1. Does the professor have tenure yet? [engagement level, PhD might get interrupted]
-   >  Yes, in 2024. What this means is that I am not going to leave GMU anytime soon. It also means that I am willing to do more risky research and projects and open to new ideas. But this also means that I am not under pressure to publish papers and care more about the quality of the research. I will not push or help you too much  in research --- you're expected to be independent and take initiative in your work. 
+   >  Yes, in 2024. If you are wondering if I will be around for a while, the answer is yes.  I am not going anywhere. Northern Virginia is a great place to live and work. And Mason is on a great trajectory. See more about [GMU CS](https://github.com/dynaroars/dynaroars.github.io/wiki/About-GMU).
+   
+    > Anyway, having tenure allows me to try more risky research and more open to new ideas. It also means that I am not under pressure to publish papers and care more about the quality of the research. 
 
 
 
 1. What is the professor’s formal training / background / PhD? [helps contextualize problems/approaches]
-   > I did my Ph.D. in CS in the University of New Mexico-Albuquerque and then a postdoc at the University of Maryland (in [PLUM lab](https://plum-umd.github.io)).  I started wanting to work on evolutionary computing, and then gradually changed to software engineering, programming languages, and formal methods.  You can see my bio and CV on my [homepage](https://dynaroars.github.io).
+   > I did my Ph.D. in CS in the University of New Mexico-Albuquerque and then a postdoc at the University of Maryland (in [PLUM lab](https://plum-umd.github.io)).  I started wanting to work on evolutionary computing, and then gradually changed to software engineering, programming languages, and formal methods.  You can see my bio and CV on my [homepage](https://tvn.roars.dev).
    
 1. What have previous lab members done after getting their PhD? [Gone to industry?/Post-doc?/Professor?]
    > So far I have only graduated one Ph.D. student: Guolong Zheng (2022, joined A10Networks).  Didier plans to graduate in Dec'25.  I also graduated an MS student, who now works at Oracle, and an undergrad, who works at Jump Trading.
@@ -99,7 +101,7 @@
 2. What research methods does the lab use? (What 'types' of papers / contributions / conferences targeted)
    > Our work is often on developing new techniques/algorithms and building tools.  We target top-tier conferences in the field (e.g., ICSE, FSE, ASE, ISSTA, OOPSLA, PLDI). For work we wish to extend, we also publish in journals such as IEEE TSE.
    
-   > Ok, those are boring answers. The truth is we develop tools that actually work and we don't just publish papers, we also win competitions and awards. Our competitors are the best in the world and we enjoy beating them.  For example, [NeuralSAT](https://git.roars.dev/neuralsat) is often considered the best at DNN verification competition and outperforms the state-of-the-art tools. 
+   > Ok, that was a boring answer. More interesting one is that we develop tools that actually work and we don't just publish papers, we also win competitions and awards. Our competitors are the best in the world and we enjoy beating them.  For example, [NeuralSAT](https://git.roars.dev/neuralsat) is often considered the best at DNN verification competition and outperforms the state-of-the-art tools. 
 
 3. What are some of the projects that you and your students are currently working on?
    > We are working on various software analysis projects, including formalizing and proving mathematical theorems, neural network verification and inference, analysis on highly-configurable software, and program testing, analysis, and repair.
