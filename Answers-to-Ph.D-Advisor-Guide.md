@@ -106,22 +106,23 @@
 3. What are some of the projects that you and your students are currently working on?
    > We are working on various software analysis projects, including formalizing and proving mathematical theorems, neural network verification and inference, analysis on highly-configurable software, and program testing, analysis, and repair.
 
-   >Ok, cross out ~~program repair~~ -- I don't like it.  I won awards for it but I never liked the research direction.  
+   >Ok, cross out ~~program repair~~ -- I don't like it.  I won awards for it but since then lost interest in it.  I am more interested in DNN verification and reasoning and also using LLM-based proof assistant to formalize and prove mathematics. 
 
 4. In general, do you tend to give your students projects or have them select their own?
-   > It depends. I prefer students to develop and pursue their ideas.  However, this could be challenging for junior students. For junior students, I give them smaller projects or have them work with with a more experienced student to learn research skills.
+   >  I prefer students to develop and pursue their ideas *that are related to my research*. However, this could be challenging for junior students. For junior students, I give them smaller projects or have them work with with a more experienced student to learn research skills.
 
 5. Do you have particular projects that you see me working on?
    > It depends on your background and interests, but I do have many ideas to try. However, in recent years, I hae been focusing more on DNN reasoning and verification, so something related to that.  
 
 6. How much freedom do you think I'd have in selecting my own projects?
-   > We need to find projects or research directions that we are both interested in. For example, if you select a project that is outside my interest or expertise, then we can discuss several options, such as switching to a different advisor or finding another faculty with the relevant expertise for co-advising.
+   > We need to find projects or research directions that we are both interested in. If you want to do something that I am not interested in, then I would rather you find another faculty---I think this is better for both of us. 
+
 
 7. Are there other students you are interested in working with? If so, what would they be working on project-wise?
    > May be, I will have to look at their profiles.
 
 8. Would they have their own line of work or contribute to a bigger project/someone else's project?
-   > It's up to you. Leading a project yourself is the best way to get you started for learning how to do research. Usually a, student has their line of work and 1-2 projects where they work with others.
+   > All of my students have their own line of work.  Sometimes they collaborate with other students and in the beginning they may work on smaller projects with other students.  But eventually they will "own" their projects.
 
 
 # Funding / Obligations
