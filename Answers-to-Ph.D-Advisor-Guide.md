@@ -137,7 +137,7 @@
    > It is extremely unlikely that you have to work on something you're not interested in.
 
 1. If you run out of your primary funding for a student how do you expect the student to handle that? [advisor’s responsibility / you’ll have to write a grant with me / dept will cover the student / you have to find their own funding]
-   > One main responsibility of a professor is finding funding to support their students, and I have been quite lucky to have sufficient funding to support my students (including summer). However, as a fallback, the department can also cover the student with TA-ship.  CS@GMU is *very good* at providing Ph.D. students TA-ships.
+   > One of my responsibilities is finding funding to support my students, and I have been quite lucky to have sufficient funding to support my students (including summer). However, as a fallback, the department can also cover the student with TA-ship.  CS@GMU is *very good* at providing Ph.D. students TA-ships.
 
 1. What does the quals process look like?
    > The department has a [very specific guideline](https://cs.gmu.edu/current-students/doctoral-students/comprehensive-exam-new/) that students need to follow for the comprehensive exam. In short, it's quite straightforward and the student needs to write a paper describing the research area and problem they want to work on and present that paper.
