@@ -106,7 +106,7 @@
 3. What are some of the projects that you and your students are currently working on?
    > We are working on various software analysis projects, including formalizing and proving mathematical theorems, neural network verification and inference, analysis on highly-configurable software, and program testing, analysis, and repair.
 
-   >Ok, cross out ~~program repair~~ -- I don't like it.  I won awards for it but since then lost interest in it.  I am more interested in DNN verification and reasoning and also using LLM-based proof assistant to formalize and prove mathematics. 
+   >Ok, cross out ~~program repair~~ -- I no longer work on it.  I am more interested in DNN verification and reasoning and also using LLM-based proof assistant to formalize and prove mathematics. 
 
 4. In general, do you tend to give your students projects or have them select their own?
    >  I prefer students to develop and pursue their ideas *that are related to my research*. However, this could be challenging for junior students. For junior students, I give them smaller projects or have them work with with a more experienced student to learn research skills.
