@@ -1,6 +1,6 @@
 Lab Meeting
 
-* Author Names, "Paper Name", Year.  [Topics]
+* Author Names, "Paper Name" (pdf link), Year.  [Topics]
 
 
 
