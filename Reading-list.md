@@ -1,3 +1,15 @@
+Lab Meeting
+
+* Author Names, "Paper Name", Year.  [Topics]
+
+
+
+
+
+
+***
+
+
 ## Dynamic Invariant Generation
 - [The Daikon system for dynamic detection of likely invariants](https://www.sciencedirect.com/science/article/pii/S016764230700161X)
 - [Using dynamic analysis to discover polynomial and array invariants](https://ieeexplore.ieee.org/abstract/document/6227149/?casa_token=ruziyaAstVAAAAAA:g_j25Sc4E8pnZLdSwduarz6KjBPmiPpTaxIKvZ7oJWd7IHBIGp3nM9Mmfo_0R4uIhb_U5plIFQ)
