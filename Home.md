@@ -4,4 +4,5 @@ Wiki for [https://roars.dev](https://roars.dev)
 * Projects and Code: [code.roars.dev](https://code.roars.dev/)
 * Google Scholar: [scholars.roars.dev](https://scholars.roars.dev/)
 * Photos: [photos.roars.dev](https://photos.roars.dev/)
+* Web Stats: [webstats.roars.dev](https://webstats.roars.dev)
 
