@@ -3,7 +3,7 @@
 
 -   **Goal**: for students interested in pursuing a Ph.D. in Computer
     Science (CS) under the guidance of a Vietnamese professor. Here's a
-    [document](https://nguyenthanhvuh.github.io/phd-cs-us/demystify.pdf)
+    [book](https://github.com/dynaroars/phd-cs-us)
     that can help *demystify the PhD Admission process in the US*.
 
 -   **Inclusion Criteria**: Vietnamese; full-time faculty at a US university with a CS PhD program; tenure line
