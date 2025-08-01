@@ -9,7 +9,7 @@
 # Why CS@GMU ?
 
 - Reputation, quality, size steadily increase
-  - [CSRankings](https://www.csrankings.org): **31** in '25, 32 in '23--'24, 50 in '22, 60 in '21, 70 before 2020.
+  - [CSRankings](https://www.csrankings.org): **34** in '25, 32 in '23--'24, 50 in '22, 60 in '21, 70 before 2020.
   - Faculty: double in size in past 3 years (84 total, 38 were new '20--'22)
   - Generous Ph.D. stipend: help recruit top students!
 - [Close to](#Places) funding agencies NSF, DoD, NIH and industries
@@ -23,7 +23,7 @@
   - interested in Industrial funding?  Our faculty win Amazon/Google/Meta awards every year (see [Awards](https://cs.gmu.edu/about/faculty-awards/))
 
 # GMU Computer Science
-- *CS Rankings*: [31](https://www.csrankings.org) overall (highest in Virginia)
+- *CS Rankings*: [34](https://www.csrankings.org) overall
    - top [30](https://csrankings.org/#/fromyear/2020/toyear/2024/index?all&us) in the last 5 years
      - 10 in SE,  20 in graphics, 21 in mobile computing, 25 in security, 26 in robotics, 29 in AI
    - [news](https://cs.gmu.edu/blog/csmason-now-ranked-36-in-influential-rankings-of-computer-science-departments/) about our growth
