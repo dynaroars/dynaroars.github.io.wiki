@@ -19,7 +19,6 @@
     > Anyway, having tenure allows me to try more risky research and more open to new ideas. It also means that I am not under pressure to publish papers and care more about the quality of the research. 
 
 
-
 1. What is the professor’s formal training / background / PhD? [helps contextualize problems/approaches]
    > I did my Ph.D. in CS in the University of New Mexico-Albuquerque and then a postdoc at the University of Maryland (in [PLUM lab](https://plum-umd.github.io)).  I started wanting to work on evolutionary computing, and then gradually changed to software engineering, programming languages, and formal methods.  You can see my bio and CV on my [homepage](https://tvn.roars.dev).
    
@@ -55,7 +54,7 @@
    > Sometimes we just relax and watch a movie (e.g., the PhD Movie).  We also have a lab server on Discord where we chat about research and random things.
 
 1. How often does the advisor meet with their students? [1:1 or all together? Daily guidance by PI or post-doc?]
-   > In addition to weekly lab meeting described above, students often talk to me about their projects for longer sessions whenever they need (and during paper deadlines, we often meet several times a day).
+   > In addition to weekly lab meeting described above, students often talk to me about their projects for longer sessions whenever they need (and during paper deadlines, we sometimes meet several times a day).
 
    > Many of my students work late and night and so do I (after kids gone to bed!). So I've been making myself available to work with my students at night whenever they need (often 10:00 PM - 11:30). Not only with my grad students, but also with my undergrads.  We are all becoming night owls!   
 
@@ -94,14 +93,14 @@
 # Research Fit & Projects
 
 1. How directly applicable will your future technical skills be to the roles you want after graduating. (If set on industry)
-   > Most of the future technical skills in software engineering and programming languages will apply to many (either research or engineering) roles in the industry.
+   > Most of the future technical skills in software engineering and programming languages will apply to many roles---either research or engineering---in the industry.
 
-   > Actually this question is kind of dumb (it's on the original list).
+   > Actually this question is kind of dumb (but it was on the [original list](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf)).
 
-2. What research methods does the lab use? (What 'types' of papers / contributions / conferences targeted)
-   > Our work is often on developing new techniques/algorithms and building tools.  We target top-tier conferences in the field (e.g., ICSE, FSE, ASE, ISSTA, OOPSLA, PLDI). For work we wish to extend, we also publish in journals such as IEEE TSE.
+2. What research methods does the lab use? (What `types` of papers / contributions / conferences targeted)
+   > Our work is often on developing new techniques/algorithms and building tools.  We target top-tier conferences in the field (e.g., ICSE, FSE, ASE, ISSTA, OOPSLA, PLDI, CAV). For work we wish to extend, we also publish in journals such as IEEE TSE.
    
-   > Ok, that was a boring answer. More interesting one is that we develop tools that actually work and we don't just publish papers, we also win competitions and awards. Our competitors are the best in the world and we enjoy beating them.  For example, [NeuralSAT](https://git.roars.dev/neuralsat) is often considered the best at DNN verification competition and outperforms the state-of-the-art tools. 
+   > Ok, that was a boring answer. More interesting one is that we develop tools that actually work and we don't just publish papers, we also win competitions and awards. Our competitors are the best in the world and we enjoy beating them.  For example, [NeuralSAT](https://git.roars.dev/neuralsat) is often considered one of the best at DNN verification competition and outperforms many other state-of-the-art tools. 
 
 3. What are some of the projects that you and your students are currently working on?
    > We are working on various software analysis projects, including formalizing and proving mathematical theorems, neural network verification and inference, analysis on highly-configurable software, and program testing, analysis, and repair.
@@ -115,7 +114,9 @@
    > It depends on your background and interests, but I do have many ideas to try. However, in recent years, I hae been focusing more on DNN reasoning and verification, so something related to that.  
 
 6. How much freedom do you think I'd have in selecting my own projects?
-   > We need to find projects or research directions that we are both interested in. If you want to do something that I am not interested in, then I would rather you find another faculty---I think this is better for both of us. 
+   > We need to find projects or research directions that we are both interested in.  Once we have agreed on a research direction you will have a lot of freedom to explore and develop your own projects. 
+
+   > However, if you want to do something that I am not interested in, then I would rather you find another faculty---I think this is better for both of us.
 
 
 7. Are there other students you are interested in working with? If so, what would they be working on project-wise?
@@ -172,7 +173,7 @@
 # Co-advising
 
 1. Would the advisor be interested in co-advising?
-   > I was co-advised during my PhD and it worked out, but I prefer to be your main or sole advisor. I think it is better for the student to have one main advisor, and then have other faculty members as collaborators (not co-advisor). This way, you can get more attention from me while still being mentored by other experts. For example, Hai is advised by me but also mentored by Matt Dwyer at UVA through our NeuralSAT project.  It's also easier for me as I don't have to deal the faculty member, e.g., if they want you to do something that I don't want you to do (and vice versa).  
+   > I was co-advised during my PhD and it worked out, but I prefer to be your main or sole advisor. I think it is better for the student to have one main advisor, and then have other faculty members as collaborators (not co-advisor). This way, you can get more attention from me while still being mentored by other experts. For example, Hai is advised by me but also collaborates (and therefore mentored) by Matt Dwyer at UVA through our NeuralSAT project.  It's also easier for me as I don't have to deal with the faculty member, e.g., if they want you to do something that I don't want you to do (and vice versa).  
 
    > If you are interested in something that I am not too interested then I would not want to be your main advisor.  I would rather you find another faculty member who is more interested in your work and can help you with it.  I think this is a better fit for both of us.
 
@@ -180,7 +181,7 @@
 # Lab Culture
    
 1. What equipment are provided to students?
-   > I purchase computers and electronics for my students (e.g., computers, laptops, monitors, hardrive, memory, headsets, keyboards, etc).  Our lab has several [powerful servers](https://github.com/dynaroars/dynaroars.github.io/wiki/Servers) that are shared among the students.
+   > I purchase computers and electronics for my students (e.g., computers, laptops, monitors, hard drive, memory, headsets, keyboards, etc).  Our lab has several [powerful servers](https://github.com/dynaroars/dynaroars.github.io/wiki/Servers) that are shared among the students.
 
    > Let me put it this way: our lab machines are much better than most other labs and our experiments get done much faster than other groups.  
    
@@ -188,7 +189,7 @@
    >  They work directly with me, but I also encouraged new lab members to work with senior students with similar interests.
 
 1. How often do grad students get to attend conferences? [Pace + What constraints]
-   > If you have a **full** paper at a conference, even not as first author, I will support your travel to the conference to present it. I also encourage you and other lab members to go to local conferences or workshops (e.g., PL meetings at school in the Northeast region such as Stevens, Princeton, UPenn). I often send my students to the annual Formal Techniques Summer School in San Francisco (CA).  
+   > If you have a **full** paper at a conference, even not as first author, I will support your travel to the conference to present it. I also encourage you and other lab members to go to local conferences or workshops (e.g., PL meetings at school in the Northeast region such as Stevens, Princeton, UPenn). I often send my students to the annual, week-long Formal Techniques Summer School in San Francisco (CA).  
 
    > For full disclosure, I am not a big fan of attending conferences. I think they are useful but I am just not into traveling. I rather stay at home and play with my kids and work on my research.  But this is just me and I wholeheartedly support my students to attend conferences, and I introduce them to other researchers through emails and collaboration.
    
@@ -203,7 +204,7 @@
    > Department outings/events: there are fun events throughout the semester in both the SWE group and the department. I highly encourage my students to attend these.
 
 1. Is the professor in an 80/20 with a company? Are student’s research projects tied to industry funding?
-   > No, but I collaborate with researchers from the industry (e.g., Facebook) and have industrial grants/awards (e.g., Amazon).  Some students’ projects are to solve industrial problems (and they get opportunities to do internships at cool companies)
+   > No, but I collaborated with researchers from the industry (e.g., Facebook) and have industrial grants/awards (e.g., Amazon).  Some students’ projects are to solve industrial problems (and they get opportunities to do internships at cool companies)
    
 1. Will it be acceptable/encouraged to intern at a company during the summer? [Does this change with seniority?]
    > Definitely, in fact I encourage you to do that.  E.g., KimHao works at Facebook (twice) during the summer.
