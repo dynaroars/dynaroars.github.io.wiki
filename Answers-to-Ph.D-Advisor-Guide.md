@@ -14,7 +14,7 @@
 
 # Advisor Style & Expectations
 1. Does the professor have tenure yet? [engagement level, PhD might get interrupted]
-   >  Yes, in 2024. If you are wondering if I will be around for a while, the answer is yes.  I am not going anywhere. Northern Virginia is a great place to live and work. And Mason is on a great trajectory. See more about [GMU CS](https://github.com/dynaroars/dynaroars.github.io/wiki/About-GMU).
+   >  Yes, I got tenure in 2024. If you are wondering if I will be around for a while, the answer is yes. Northern Virginia is a great place to live and work. And Mason is on a great trajectory. See more about [GMU CS](https://github.com/dynaroars/dynaroars.github.io/wiki/About-GMU).
    
     > Anyway, having tenure allows me to try more risky research and more open to new ideas. It also means that I am not under pressure to publish papers and care more about the quality of the research. 
 
