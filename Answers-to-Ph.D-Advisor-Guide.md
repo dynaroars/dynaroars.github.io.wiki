@@ -37,7 +37,7 @@
     > However, I can be a "hands-on" advisor when needed, especially for new and junior students (e.g., with writing). As students become more senior/mature, I would gradually transition to a hands-off advisor. However, if newly joined members are highly capable and independent, then I become a hands-off advisor.
 
 1. How does the advisor give feedback on papers/what is their feedback style?
-   > For the students' first papers, I would ask for drafts and revise the draft iteratively with the students (e.g., through Overleaf). In many cases I would rewrite most of the students' drafts, especially the Intro and Evaluation, for their first papers.  This helps the students see how papers are written.  Same thing with paper rebuttals, I will work with the students and revise the writing directly.
+   > For the students' first papers, I would ask for drafts and revise the draft iteratively with the students (e.g., through Overleaf). In some cases I would rewrite most of the students' drafts, especially the Intro and Evaluation, for their first papers.  This helps the students see how papers are written.  Same thing with paper rebuttals, I will work with the students and revise the writing directly.
 
    > As the students have more experiences, I will let go more and more. By the time the students can write the paper completely by themselves without much revision and editing from me (e.g., the 3rd or 4th paper), then I know they are ready to graduate.
    
