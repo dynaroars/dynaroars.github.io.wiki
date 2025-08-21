@@ -9,7 +9,7 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
 
    - Lenovo ThinkStation P620
      - CPU: 64 cores, 128 threads, 4.3GHz (AMD Ryzen Threadripper PRO 3995WX)
-     - Graphic: Nvidia RTX 4090 RTX 24GB RAM
+     - Graphic: Nvidia RTX 5090 RTX 24GB RAM
      - Memory: 128GB RAM
    > This system is ideal for projects that can leverage many cores and specialized GPU.   
    
@@ -17,7 +17,7 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**.
 
    - Custom built
      - CPU: 32 cores, 64 threads, 3.6GHz (AMD Ryzen Threadripper PRO 5975WX)
-     - Graphic: Nvidia RTX 4090 RTX 24GB RAM
+     - Graphic: 2x Nvidia RTX 4090 24GB RAM
      - Memory: 128GB RAM
    > This system is ideal for projects that can leverage many cores and specialized GPU.   
 
