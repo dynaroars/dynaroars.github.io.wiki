@@ -1,2 +1,2 @@
-Moved to https://github.com/dynaroars/phd-cs-us/blob/main/viet-cs-profs-us.md
+Moved to https://roars.dev/phd-cs-us/viet-cs-profs-us
 
