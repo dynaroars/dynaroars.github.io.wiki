@@ -2,7 +2,7 @@
 
 ## Server Specs
 
-Our [lab](https://dynaroars.github.io) has **three** servers ([pictures](#pictures)). They run the latest version 
+Our ROARS [lab](https://roars.dev) has **three** servers ([pictures](#pictures)). They run the latest version 
 GNU/Linux [Debian](https://www.debian.org) **Stable**.
 
 1. :sushi: **Sushi**
