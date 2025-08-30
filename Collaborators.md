@@ -18,7 +18,7 @@ Dr. Guolong Zheng (PhD)                |   A1Network           |   7        |   
 
 Collaborators                           |Affiliations                              |#Papers  | Last Paper Together In
 ----------------------------------------|------------------------------------------|---------|------------------------
-Prof. Matt Dwyer                        |   UVA                                    |4        |2024
+Prof. Matt Dwyer                        |   UVA                                    |5        |2025
 Dr. Quoc-Sang Phan                      |   Meta                                   |4        |2023
 Dr. Chanh Le                            |   Algorand                               |2        |2022
 Dr. German Regis                        |   Univrersity of Río Cuarto              |6        |2022
