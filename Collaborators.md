@@ -28,10 +28,10 @@ Prof. Marcelo Frias                     |   UTexas-El Paso                      
 Prof. Nazareno Aguirre                  |   University of Río Cuarto               |6        |2022
 Dr. Timos Antonopoulos                  |   Yale                                   |3        |2020
 Prof. Jeff Foster (Postdoc mentor)      |   Tuft                                   |2        |2019
-Prof. Claire Le Goues                   |   CMU                                    |6        |2017
+Prof. Claire Le Goues                   |   CMU                                    |7        |2025
 Prof. Deepak Kapur (PhD advisor)        |   University of New Mexico               |5        |2017
-Prof. West Weimer                       |   University of Michigan                 |10        |2017
-Prof. Stephanie Forrest (PhD advisor)   |   Arizona State                          |10        |2017
+Prof. West Weimer                       |   University of Michigan                 |11       |2025
+Prof. Stephanie Forrest (PhD advisor)   |   Arizona State                          |11       |2025
 Prof. Thang Bui (MS advisor)            |   PSU                                    |3        |2009
 Dr. James F. Smith III                  |   Naval Research Laboratory              |12       |2007
               
