@@ -9,7 +9,7 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**).
    - [NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)
    - CPU: NVidia GB10 Chip, 20 core Arm (10 Cortex-X925 + 10 Cortex-A725 Arm)
    - Unified Memory/Graphic: 128GB RAM
-  > This system is ideal for AI-based projects, e.g., generative LLMs
+   > This system is ideal for AI-based projects, e.g., generative LLMs
 
 1. :sushi: **Sushi**
 
