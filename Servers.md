@@ -5,6 +5,12 @@
 Our ROARS [lab](https://roars.dev) has **four** servers ([pictures](#pictures)). They run Linux (typically 
 GNU/Linux [Debian](https://www.debian.org) **Stable**).
 
+1. **Spark**
+   - [NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)
+   - CPU: NVidia GB10 Chip
+   - Unified Memory/Graphic: 128GB RAM
+  > This system is ideal for AI-based projects, e.g., generative LLMs
+
 1. :sushi: **Sushi**
 
    - Lenovo ThinkStation P620
