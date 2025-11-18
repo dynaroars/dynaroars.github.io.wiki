@@ -5,7 +5,7 @@
 Our ROARS [lab](https://roars.dev) has **four** servers ([pictures](#pictures)). They run Linux (typically 
 GNU/Linux [Debian](https://www.debian.org) **Stable**).
 
-1. **Spark**
+1. :bubble_tea: **Boba**
    - [NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)
    - CPU: NVidia GB10 Chip, 20 core Arm (10 Cortex-X925 + 10 Cortex-A725 Arm)
    - Unified Memory/Graphic: 128GB RAM
