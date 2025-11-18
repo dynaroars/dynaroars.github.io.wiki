@@ -2,8 +2,8 @@
 
 ## Server Specs
 
-Our ROARS [lab](https://roars.dev) has **three** servers ([pictures](#pictures)). They run the latest version 
-GNU/Linux [Debian](https://www.debian.org) **Stable**.
+Our ROARS [lab](https://roars.dev) has **four** servers ([pictures](#pictures)). They run Linux (typically 
+GNU/Linux [Debian](https://www.debian.org) **Stable**).
 
 1. :sushi: **Sushi**
 
