@@ -2,7 +2,7 @@ Just finished writing several LoRs and sending them, and thought I could provide
 
 # Asking
 
-* If a student wants a letter, they should ask at least 2 weeks in advance (ideally a month).
+* If a student wants a letter, they should ask at least 2 weeks in advance (ideally a month). DO NOT put down my name as your LoR writer unless you explicitly ask me.
 * If I don't know you well enough, I will let you know and advise you to find someone else. But if you insist, I will still write you a letter.
 * The student needs to waive their right to view the letter. It is a confidential evaluation, and I will not write one if they insist on seeing what I write.
 * The student should provide me their CV and, if they'd like, their SOP, so I can determine whether I could complement some of the things they've said.
