@@ -3,13 +3,22 @@
 ## Server Specs
 
 Our ROARS [lab](https://roars.dev) has **four** servers ([pictures](#pictures)). They run Linux (typically 
-GNU/Linux [Debian](https://www.debian.org) **Stable**).
+[Debian](https://www.debian.org) **Stable**).
 
 1. :bubble_tea: **Boba**
    - [NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)
    - CPU: NVidia GB10 Chip, 20 core Arm (10 Cortex-X925 + 10 Cortex-A725 Arm)
    - Unified Memory/Graphic: 128GB RAM
    > This system is ideal for AI-based projects, e.g., generative LLMs
+
+
+1. :pizza: **Pizza**
+
+   - Custom built
+     - CPU: 32 cores, 64 threads, 3.6GHz (AMD Ryzen Threadripper PRO 5975WX)
+     - Graphic: 2x Nvidia RTX 4090 24GB RAM
+     - Memory: 128GB RAM
+   > This system is ideal for projects that can leverage many cores and specialized GPU.   
 
 1. :sushi: **Sushi**
 
@@ -19,14 +28,6 @@ GNU/Linux [Debian](https://www.debian.org) **Stable**).
      - Memory: 128GB RAM
    > This system is ideal for projects that can leverage many cores and specialized GPU.   
    
-1. :pizza: **Pizza**
-
-   - Custom built
-     - CPU: 32 cores, 64 threads, 3.6GHz (AMD Ryzen Threadripper PRO 5975WX)
-     - Graphic: 2x Nvidia RTX 4090 24GB RAM
-     - Memory: 128GB RAM
-   > This system is ideal for projects that can leverage many cores and specialized GPU.   
-
 1. :taco: **Taco**
 
    - Alienware Aurora
