@@ -7,18 +7,19 @@
 My Students                            | Affiliations          | #Papers    | Last Paper Together In
 -------------------------------------- | ----------------------| -----------|-----------------------
 Long Doan (PhD)                        |   GMU                 |   1        |    2025
-Hai Duong (PhD)                        |   GMU                 |   3        |    2025
-Didier Ishimwe (PhD)                   |   GMU                 |   2        |    2022
-Linhan Li (PhD)                        |   GMU                 |   1        |    2025 
+Hai Duong (PhD)                        |   GMU                 |   6        |    2025
+Didier Ishimwe (PhD)                   |   GMU                 |   3        |    2022
+Linhan Li (PhD)                        |   GMU                 |   2        |    2025 
 KimHao Nguyen (undergrad)              |   Jump Trading        |   8        |    2023
+Stefania Piciorea (undergrad)          |   GMU                 |   2        |    2025
 Dr. Guolong Zheng (PhD)                |   A1Network           |   7        |    2022
 
 
-# Collaborators
+# Collaborators (at least >= 2 co-authored papers)
 
 Collaborators                           |Affiliations                              |#Papers  | Last Paper Together In
 ----------------------------------------|------------------------------------------|---------|------------------------
-Prof. Matt Dwyer                        |   UVA                                    |5        |2025
+Prof. Matt Dwyer                        |   UVA                                    |6        |2025
 Dr. Quoc-Sang Phan                      |   Meta                                   |4        |2023
 Dr. Chanh Le                            |   Algorand                               |2        |2022
 Dr. German Regis                        |   Univrersity of Río Cuarto              |6        |2022
