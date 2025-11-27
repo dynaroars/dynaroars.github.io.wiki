@@ -11,19 +11,22 @@
 - [Co-Advising](#co-advising)
 - [Lab Culture](#lab-culture)
 
+> Disclaimer: These are my **personal** answers to these questions based on my experience and advising style. Other advisors will likely have different answers and styles. So take these answers with a grain of salt and use them as a reference point to compare with other potential advisors.
 
 # Advisor Style & Expectations
 1. Does the professor have tenure yet? [engagement level, PhD might get interrupted]
    >  Yes, I got tenure in 2024. If you are wondering if I will be around for a while, the answer is yes. Northern Virginia is a great place to live and work. And Mason is an excellent place that has significant growth and improvements in recent years. See more about [GMU CS](https://github.com/dynaroars/dynaroars.github.io/wiki/About-GMU).
    
-    > Anyway, having tenure allows me to try more risky research and more open to new ideas. It also means that I am not under pressure to publish papers and care more about the quality of the research. 
+    > Anyway, having tenure allows me to try more risky research and more open to new ideas. It also means that I am not under pressure to publish papers and care more about the quality of the research. That also means my students have to be very independent and take initiative in their work because I won't be pushing them to do things.
 
 
 1. What is the professor’s formal training / background / PhD? [helps contextualize problems/approaches]
    > I did my Ph.D. in CS in the University of New Mexico-Albuquerque and then a postdoc at the University of Maryland (in [PLUM lab](https://plum-umd.github.io)).  I started wanting to work on evolutionary computing, and then gradually changed to software engineering, programming languages, and formal methods.  You can see my bio and CV on my [homepage](https://tvn.roars.dev).
    
 1. What have previous lab members done after getting their PhD? [Gone to industry?/Post-doc?/Professor?]
-   > So far I have only graduated one Ph.D. student: Guolong Zheng (2022, joined A10Networks).  Didier plans to graduate in Dec'25.  I also graduated an MS student, who now works at Oracle, and an undergrad, who works at Jump Trading.
+   > So far I have only graduated one Ph.D. student: Guolong Zheng (2022), who is now a faculty at Minjiang University in China Didier plans to graduate in May'26 and is applying for faculty positions.
+   
+   I also graduated an MS student, who now works at Oracle, and an undergrad, who works at Jump Trading.
    
 1. What is the lab structure? [how collaborative/disjointed are lab members' projects?]
    > Each Ph.D. student has projects that they lead. Lab members are encouraged to collaborate on similar topics. In weekly lab meetings, you will hear about the progress of other projects and can contribute ideas or help with problems.  We also have a lab server on Discord where we chat about research and other random things.
@@ -31,9 +34,10 @@
    > As examples, Didier works on Complexity analysis. KimHao on analyzing build systems.  Hai works on DNN verification.  Linhan works on DNN testing.  Hai and Linhan collaborate as their projects involve neural networks. 
 
 1. Does the advisor consider themselves a "hands-on" or "hands-off" advisor?
-    > I am a "hands-off" advisor. I want my students to be independent and take initiative in their work. While I can help suggest ideas and directions, I want my students to be able to work independently and take ownership of their projects. I do not provide a lot of guidance on what to do or how to do it.
+    > I am a very "hands-off" advisor. While I will help suggest ideas and directions, I want my students to be able to work independently and take ownership of their projects. I expect my students, including undergrads, to be self-motivated and take initiative in their work.
     
-    > However, I can be a "hands-on" advisor when needed, especially for new and junior students (e.g., with writing). As students become more senior/mature, I would gradually transition to a hands-off advisor. However, if newly joined members are highly capable and independent, then I become a hands-off advisor.
+    > For new and junior students I can provide some help (e.g., with writing). As students become more senior/mature, I would gradually transition to a hands-off advisor. However, if newly joined members are highly capable and independent, then I become a hands-off advisor.  
+
 
 1. How does the advisor give feedback on papers/what is their feedback style?
    > For the students' first papers, I would ask for drafts and revise the draft iteratively with the students (e.g., through Overleaf). In some cases I would rewrite most of the students' drafts, especially the Intro and Evaluation, for their first papers.  This helps the students see how papers are written.  Same thing with paper rebuttals, I will work with the students and revise the writing directly.
@@ -41,9 +45,9 @@
    > As the students have more experiences, I will let go more and more. By the time the students can write the paper completely by themselves without much revision and editing from me (e.g., the 3rd or 4th paper), then I know they are ready to graduate.
    
 1. Are there lab meetings? What are other meetings you will see your advisor in a group with other people?
-   > *[Roars](https://roars.dev) Group meetings*: Yes, weekly, in person in the CS dept.  Everyone talks about what they have been doing in the past week and what they will do next week. Often after status updates a student will present their work in depth.  
+   > *[Roars](https://roars.dev) Group meetings*: Yes, we meet weekly in the conference room on Thursday afternoon in the CS conference room.   Everyone talks about what they have been doing in the past week and what they will do next week. Often after status updates a student will present their work in depth.  The meeting usually lasts about 1-2 hours depending on how much we have to discuss. 
 
-   > *GMU Software Engineering Group meetings/seminars*: The SWE@GMU meetings is a place for presenting/discussing exciting papers in the field. We often invite faculty and speakers from various fields to talk about their work. This is an excellent opportunity to meet people outside Roars and your field.
+   <!-- > *GMU Software Engineering Group meetings/seminars*: The SWE@GMU meetings is a place for presenting/discussing exciting papers in the field. We often invite faculty and speakers from various fields to talk about their work. This is an excellent opportunity to meet people outside Roars and your field. -->
 
 1. What does a group/lab meeting look like? [Or other relevant meetings]
 
@@ -173,7 +177,7 @@
 # Co-advising
 
 1. Would the advisor be interested in co-advising?
-   > I was co-advised during my PhD and it worked out, but I prefer to be your main or sole advisor. I think it is better for the student to have one main advisor, and then have other faculty members as collaborators (not co-advisor). This way, you can get more attention from me while still being mentored by other experts. For example, Hai is advised by me but also collaborates (and therefore mentored) by Matt Dwyer at UVA through our NeuralSAT project.  It's also easier for me as I don't have to deal with the faculty member, e.g., if they want you to do something that I don't want you to do (and vice versa).  
+   > I was co-advised during my PhD and it worked out, but I **prefer to be your main or sole advisor**. I think it is better for the student to have one main advisor, and then have other faculty members as collaborators (not co-advisor). This way, you can get more attention from me while still being mentored by other experts. For example, Hai is advised by me but also collaborates (and therefore mentored) by Matt Dwyer at UVA through our NeuralSAT project.  It's also easier for me because I do not want to deal with conflicts between co-advisors, e.g., if they want you to do something that I don't want you to do (and vice versa).  
 
    > If you are interested in something that I am not too interested then I would not want to be your main advisor.  I would rather you find another faculty member who is more interested in your work and can help you with it.  I think this is a better fit for both of us.
 

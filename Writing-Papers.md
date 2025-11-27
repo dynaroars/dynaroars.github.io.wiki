@@ -1,9 +1,20 @@
+
+
+# Writing Papers
 ## LaTeX Writing 
 - Use `~\cite{..}` and `~\ref{...}`: this ensures that the reference and figure numbers are not separated by a line break.
 - Use `\autoref` for figures, tables, sections, equations, etc.  This will automatically add the correct prefix (e.g., "Fig.", "Table", "Section", "Eq.") to the reference. E.g., `In~\autoref{fig:ex}, ...` gives `In Fig. 1, ...`
 
 
-## Data Availability
+# Rebuttal
+- Start with a **thank you note** to the reviewers for their time and feedback. I insist on this because reviewing is a thankless job and reviewers often put in lots of time and effort to provide feedback.  Even if the reviews are harsh and you disagree, do it anyway.
+
+
+
+
+
+
+# Data Availability
 - We will *always* make the data available. So make sure prototypes, tools, results, etc are avail on Github.
 - Github repo:
     - README.md: include a description of the project, how to install and use the tool.
@@ -13,7 +24,7 @@
 
 
 
-## Managing Git repo and File structures
+# Managing Git repo and File structures
 
 ### Seperate Github Repo for Each Project 
   
