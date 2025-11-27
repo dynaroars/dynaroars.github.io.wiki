@@ -41,7 +41,7 @@ Our ROARS [lab](https://roars.dev) has **four** servers ([pictures](#pictures)).
 
 ## ⚠️ IMPORTANT
 
->  🛑 **DO NOT** install any thing other than Debian stable packages to these computers (e.g., **do not mix unstable or new repositories** to `apt`
+>  🛑 For Debian machines, **DO NOT** install any thing other than Debian stable packages to these computers (e.g., **do not mix unstable or new repositories** to `apt`
 sources list). You can download and install anything in your home (local) directory. If in doubt, contact us.
 
 ## Getting an account
