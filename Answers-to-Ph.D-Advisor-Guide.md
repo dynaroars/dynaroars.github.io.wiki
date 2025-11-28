@@ -45,9 +45,9 @@
 # Group Composition & Structure
 
 1. **Do you work with undergraduate students?** [if you are an undergrad applicant]  
-   > Yes, I work with many undergraduates over the years. Typically at any time I have 2--3 undergraduates working in the lab. started as an undergrad in our lab and is now a Ph.D. student. 
+   > Yes, I work with many undergraduates over the years. Typically at any time I have 2--3 undergraduates working in the lab. 
    
-   Undergrads are supported either through research grants (e.g., NSF REU), hourly pay, or as volunteers.  I give undergrads real research problem to work on and completely freedom to explore their ideas. I treat undergrads as my PhD students and push them beyond their comfort zone to realize their potential, e.g., KimHao published 9 papers at top conferences as an undergrad!
+   Undergrads are supported either through research grants (e.g., NSF REU, university funding), hourly pay, or as volunteers.  I give undergrads real research problem to work on and complete freedom to explore their ideas. I treat undergrads as my PhD students and push them beyond their comfort zone to realize their potential, e.g., KimHao published 9 papers at top conferences as an undergrad, and Linhan started as an undergrad and is now a Ph.D. student. 
    
    See the [Roars People section](https://roars.dev#people) for current undergrad members. Linhan 
 
@@ -67,10 +67,13 @@
 # Advising Style & Meetings
 
 1. **Does the advisor consider themselves a "hands-on" or "hands-off" advisor?**  
-   > I am a very `hands-off` advisor. I will help suggest ideas and directions, but I expect my students to be able to work independently and take ownership of their projects. My students, including undergrads, to be self-motivated and take initiative in their work.  I fully trust my students, and expect them to be responsible for their own progress.
+   > I am a very `hands-off` advisor.  I think students who need a lot of guidance and support may not enjoy working with me. 
    >
+   > I will help suggest ideas and directions, but I expect my students to be able to work independently and take ownership of their projects. My students, including undergrads, to be self-motivated and take initiative in their work.  I fully trust my students, and expect them to be responsible for their own progress.
+   >
+   > 
    > For new and junior students I can provide some help (e.g., with writing). As students become more senior/mature, I would gradually transition to a hands-off advisor. However, if I see new members capable of working independently from day one, I will let them do so from day one -- I don't get in the way of capable students.
-
+   > I highly encourage my students to talk to other lab members for help and guidance, e.g., more experienced students can help new students with ideas and research guidance. My lab members are very close and collaborative---which I am very proud of.
 
 2. **How does the advisor give feedback on papers / what is their feedback style?**  
    > For the students' first papers, I would ask for drafts and revise the draft iteratively with the students (e.g., through Overleaf). In some cases I would rewrite most of the students' drafts, especially the Intro and Evaluation, for their first papers. This helps the students see how papers are written. Same thing with paper rebuttals, I will work with the students and revise the writing directly.  
@@ -78,7 +81,7 @@
    > As the students have more experiences, I will let go more and more. By the time the students can write the paper completely by themselves without much revision and editing from me, then I know they are ready to graduate.
 
 3. **Are there lab meetings? What are other meetings you will see your advisor in a group with other people?**  
-   > *[Roars](https://roars.dev) Group meetings*: Yes, we meet weekly in the conference room on Thursday afternoon in the CS conference room. Everyone speaks, everyon contributes.  Typically the students talks about what they have been doing in the past week and what they will do next week. They also talk about issues they are facing and others contribute ideas to help solve the problems.  
+   > *[Roars](https://roars.dev) Group meetings*: Yes, we meet weekly in the conference room on Thursday afternoon in the CS conference room. Everyone speaks, everyone contributes.  Typically the students talks about what they have been doing in the past week and what they will do next week. They also talk about issues they are facing and others contribute ideas to help solve the problems.  
    >
    > Sometimes after status updates a student will present their work in depth. The meeting usually lasts about 1–2 hours depending on how much we have to discuss.
 
@@ -99,8 +102,8 @@
    > That said, I highly value independence, and so if you prefer to work during the day, that's totally fine too! As long as it works for you and you're productive, it doesn't matter to me.
 
 6. **How often are students expected to be contactable by their advisor.**  
-   > First, I do not contact my students very frequently.  Thus, if I really need  to contact you, I expect you to be responsive Unless I know you're completely off (e.g., vacation) or you're busy with finals or other obligations, I expect that you will be contactable in a day via Discord or email. 
-
+   > Most of my communications with students happen over Discord. I rarely contact them through email unless it is something important, (e.g., the university asks me to get in touch with you about something).  For such occasions, I expect you to respond to my emails quickly. However, in general, communications through Discord are more casual and you can respond when you see them --- though I find that all my students are quite responsive on Discord.
+   
 ---
 
 # Research Areas & Projects
@@ -108,7 +111,7 @@
 1. **How directly applicable will your future technical skills be to the roles you want after graduating.** (If set on industry)  
    > Skills you learn in my group - formal reasoning, verification, program analysis, being independent, writing well, etc--are real skills that are applicable to both academia, industry, and everywhere else.  
    >
-   > Actually this question is kind of dumb (but it was on the [original list](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf)).
+   > Actually this question is kind of strange (but it was on the [original list](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf)).
 
 2. **What research methods does the lab use?** (What `types` of papers / contributions / conferences targeted)  
    > Our work is often on developing new techniques/algorithms and building tools. We target top-tier conferences in the field (e.g., ICSE, FSE, ASE, ISSTA, OOPSLA, PLDI, CAV). For work we wish to extend, we also publish in journals such as IEEE TSE.  
@@ -124,7 +127,7 @@
    > I prefer students to develop and pursue their ideas *that are related to my research*. However, this could be challenging for junior students. For junior students, I give them smaller projects or have them work with with a more experienced student to learn research skills.
 
 5. **Do you have particular projects that you see me working on?**  
-   > It depends on your background and interests, but I do have many ideas to try. However, in recent years, I hae been focusing more on DNN reasoning and verification, so something related to that.
+   > It depends on your background and interests, but I do have many ideas to try. However, in recent years, I have been focusing more on DNN reasoning and verification, so something related to that.
 
 6. **How much freedom do you think I'd have in selecting my own projects?**  
    > We need to find projects or research directions that we are both interested in. Once we have agreed on a research direction you will have a lot of freedom to explore and develop your own projects.  
@@ -191,16 +194,16 @@
 # Recruitment & Fit / Placement
 
 1. **Are you taking a student? Do you have funding to take students in this year (or, for which projects)**  
-   > While I am not actively recruiting, I am always looking out for standout students.  Standing out is difficult to define, but generally the student does something that impresses me. 
+   > While I am not actively recruiting (my lab already has quite a few students), I am always looking out for standout students.  Standing out is difficult to define, but generally the student does something unique that shows initiative, creativity, and technical skill (e.g., see the Reddit example below). 
 
 2. **What factors will affect whether or not you take a student?**  
-   > I am interested in students who are unique and stand out in some way --- as mentioned, it's hard to describe, but I will recognize it when I see it. Furthermore, I will move quickly to recruit such students, so if you think you are such a student, reach out to me early!
+   > I am interested in students who are unique and stand out in some way. Of course this is hard to describe and subjective, but I will recognize it when I see it. 
    >
-   > Here's an example that shows exactly how I operate.  One day the CS faculty were talking about a Reddit post from a student who built a web app analyzing publicly available FOIA data to identify ``easy A'' classes (because they didn't like RateMyProfessors).  
+   > Here's a concrete example:  One day the CS faculty were talking about a Reddit post from a GMU student who built a web app to  identify "easy A" classes at GMU (because they find RateMyProfessors not useful). Many profs. were upset about this app because it would encourage students to take easy classes and avoid challenging ones.  But I was intrigued. 
    >
-   >I didn’t care much about the app itself, but the initiative and technical skill caught my attention instantly: the student finds a problem, designs a solution using an unconventional way (from FOIA data that no one uses), and implement a usable app that attracts many students (and professors hate it).  I was impressed.
+   >I didn’t care much about the app itself, but the initiative and technical skill caught my attention instantly: the student finds a problem, designs a solution using an unconventional way (from publicly available FOIA data that no one uses), and implement a usable app that attracts many students (and professors hate it). 
    >
-   >That same evening, I dropped a message in our lab Discord and told my students to find out who this person was (yes, my students are excellent at digging information). Within a short time, we had a name. I emailed him immediately, talked the next day, and hired him on the spot as an RA.
+   >That same evening, I dropped a message in our lab Discord and told my students to find out who this person was (yes, my students are excellent at digging information). Within a short time, we had a name. I emailed him immediately, talked the next day, and hired him on the spot as an RA. 
 
 3. **How do you anticipate your funding to change during my time as a student?**  
    > Your study will be *fully funded* either by a research (RA) or a teaching assistantship (TA). I have been quite successful in securing funding for my students, so I do not anticipate any changes in funding during your time as a student.
@@ -211,8 +214,7 @@
 5. **I'm interested in working with you. Do you think I'd have a good chance of working with you if I come to your university?**  
    > If you come to GMU and want to work with me, let's chat. The best way to impress me is taking my classes and doing well in them. I recruit several of my students from my classes (e.g., Guolong and Didier).
 
-6. **What kind of student would not enjoy working with you, and why?**  
-   > My advising style is very [hands-off](#advising-style--meetings), I think students who need a lot of guidance and support may not enjoy working with me. I expect my student to be quite independent, self-motivated, and receive very little guidance from me.
+
 
 ---
 
@@ -241,10 +243,10 @@
    > Sort of. Due to office space limitations, my students are sharing space with other SWE PhD students. There are advantages of that as you get to interact with more people outside our lab.
 
 3. **Do students often work late?** [Often / only before conference deadlines.]  
-   > We work late mostly before the conference deadline. But in general many students like to work late. I also stay up quite late to chat with students if they need.
+   > We work late mostly before the conference deadline. I also stay up quite late to chat with students if they need. Though it really does not matter to me when you work as long as you are productive.
 
 4. **Are there snacks in the lab?**  
-   > Not sure, sometimes I see some snacks. When I was a grad student, I often steal pizza and food from other labs. I often email my students when I see free food announcements.  
+   > Not sure, sometimes I see some snacks. When I was a grad student, I often steal pizza and food from other labs (I many plenty of stories). I often email my students when I see free food announcements.  
    >
    > More generally, we work hard but also have [lots of fun](https://photos.google.com/share/AF1QipNMHIvnSmq5bjer6I6r1Ddb4yiBt3jgq4yrA7q5lSmo4ePHfmiXhXqhk8IhKf47lA?key=SkJhMjZtYmoyT1Q2aW1ERGpRa2VTclZrbzJVLUpR), many of which involve eating and gathering.
 
@@ -258,7 +260,7 @@
    > For full disclosure, I am not a big fan of attending conferences. I think they are useful but I am just not into traveling. I rather stay at home and play with my kids and work on my research. But this is just me and I wholeheartedly support my students to attend conferences, and I introduce them to other researchers through emails and collaboration.
 
 2. **How many conferences are students expected to target a year?** [remember pubs $\neq$ submissions]  
-   > One first author paper *submission* for a *major* [conference](https://roars.dev/csconfs) each year (e.g., ICSE, FSE, ASE, ISSTA, PLDI, OOPSLA, CAV). Essentially I expect you get some results to present after a full year of research.
+   > From second year onward, I expect my students to *submit* at least *one* first-author paper to a *major* [conference](https://roars.dev/csconfs) each year (e.g., ICSE, FSE, ASE, ISSTA, PLDI, OOPSLA, CAV). Essentially I expect you get some results to present after a full year of research, and continue that pace throughout your PhD.
 
 3. **Is the professor in an 80/20 with a company? Are students’ research projects tied to industry funding?**  
    > No, but I collaborated with researchers from the industry (e.g., Facebook) and have industrial grants/awards (e.g., Amazon). Some students’ projects are to solve industrial problems (and they get opportunities to do internships at cool companies).
@@ -281,11 +283,17 @@
 
 # Support, Conflicts & Student Well-Being
 
-1. **What do you do when students are struggling?**  
-   > First, identify the problems, e.g., motivation, external obligations, implementation/technical skills, and communication issues. Then, talk with the student to develop strategies to address the problems.
+1. **If one of your students is being treated unfairly — by a collaborator, committee member, or even within the department — how do you handle it?**  
+   > I am very protective of my students. I can be hard on them in research, but outside of the lab, I will stand up for them. Not only obvious cases like unfairness treatment but also when I feel they need support, e.g., I would shield them from being overworked or being taken advantage of by others.  My priority is the well-being of my students, *period*.
 
-2. **If one of your students is being treated unfairly — by a collaborator, committee member, or even within the department — how do you handle it?**  
-   > I tend to be very protective of my students. I can be hard on them—especially in research, but outside of the lab, I will protect them and stand up for them. Not only obvious cases like unfairness treatment but also when I feel they need support, e.g., I would shield them from being overworked or being taken advantage of by others.
+
+1. **How do you deal with students who are struggling? Do you "let go" of students who are not making progress?**
+    > I have never let go of a PhD student yet, and I hope I never have to.  Once I take in a PhD student, I see it as my responsibility to get them through the program and into a good career (job that they like).
+    >
+    > **Every** PhD students will struggle at some point, but I believe my students capable of pushing through challenges, and I will work with my students to make sure that happens.  So no, I don't give up on students easily. It’s usually easier for them to give up than it is for me to give up on them — and sometimes that difference is what gets them through.
+
+
+
 
 
    
