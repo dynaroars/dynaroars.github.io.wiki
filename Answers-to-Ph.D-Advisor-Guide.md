@@ -129,7 +129,7 @@
 6. **How much freedom do you think I'd have in selecting my own projects?**  
    > We need to find projects or research directions that we are both interested in. Once we have agreed on a research direction you will have a lot of freedom to explore and develop your own projects.  
    >
-   > However, if you want to do something that I am not interested in, then I would rather you find another faculty because I can't pretend to be interested in something I don't care about.
+   > However, if you want to do something that I am not interested in, then I would rather you find another faculty because I can't guide a topic I don't know or care about.
 
 7. **Are there other students you are interested in working with? If so, what would they be working on project-wise?**  
    > Not sure what ``other students'' means. 
@@ -194,7 +194,13 @@
    > While I am not actively recruiting, I am always looking out for standout students.  Standing out is difficult to define, but generally the student does something that impresses me. 
 
 2. **What factors will affect whether or not you take a student?**  
-   > I am interested in students who are unique and stand out in some way --- as mentioned, it's hard to describe, but I will know it when I see it. 
+   > I am interested in students who are unique and stand out in some way --- as mentioned, it's hard to describe, but I will recognize it when I see it. Furthermore, I will move quickly to recruit such students, so if you think you are such a student, reach out to me early!
+   >
+   > Here's an example that shows exactly how I operate.  One day the CS faculty were talking about a Reddit post from a student who built a web app analyzing publicly available FOIA data to identify ``easy A'' classes (because they didn't like RateMyProfessors).  
+   >
+   >I didn’t care much about the app itself, but the initiative and technical skill caught my attention instantly: the student finds a problem, designs a solution using an unconventional way (from FOIA data that no one uses), and implement a usable app that attracts many students (and professors hate it).  I was impressed.
+   >
+   >That same evening, I dropped a message in our lab Discord and told my students to find out who this person was (yes, my students are excellent at digging information). Within a short time, we had a name. I emailed him immediately, talked the next day, and hired him on the spot as an RA.
 
 3. **How do you anticipate your funding to change during my time as a student?**  
    > Your study will be *fully funded* either by a research (RA) or a teaching assistantship (TA). I have been quite successful in securing funding for my students, so I do not anticipate any changes in funding during your time as a student.
