@@ -278,7 +278,7 @@
 1. **How often do students take time off? Are there lab / department outings / events?**  
    > Time off: Academic is flexible and I want my students to take time off when they need it (seriously!). I expect my students to be in the lab at least 3 days a week but if they need to take time off (e.g., health appointments, personal/family events), they can always tell me and take sometime off.  
    >
-   > Lab dinner/gathering: Usually twice a semester (e.g., [group gathering](https://photos.google.com/share/AF1QipNMHIvnSmq5bjer6I6r1Ddb4yiBt3jgq4yrA7q5lSmo4ePHfmiXhXqhk8IhKf47lA?key=SkJhMjZtYmoyT1Q2aW1ERGpRa2VTclZrbzJVLUpR) at the beginning and the end of a semester and during Thanksgiving). We also go out to lunch (typically after paper submission deadlines). Once a year we also hang out with other labs in the depts at Round One (bowling and arcade).  
+   > Lab dinner/gathering: Usually twice a semester (e.g., [group gathering](https://photos.google.com/share/AF1QipNMHIvnSmq5bjer6I6r1Ddb4yiBt3jgq4yrA7q5lSmo4ePHfmiXhXqhk8IhKf47lA?key=SkJhMjZtYmoyT1Q2aW1ERGpRa2VTclZrbzJVLUpR) at the beginning and the end of a semester and during Thanksgiving). Once a year we also hang out with other labs at Round One (bowling and arcade).  
    >
    > Department outings/events: there are fun events throughout the semester in both the SWE group and the department. I highly encourage my students to attend these.
 
