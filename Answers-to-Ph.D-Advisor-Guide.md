@@ -99,7 +99,8 @@
    >
    > Many of my students work late and night and so do I (after kids gone to bed!). So I've been making myself available to work with my students at night whenever they need (often 9:30 PM – 11:30). We are all becoming night owls!  
    >
-   > That said, I highly value independence, and so if you prefer to work during the day, that's totally fine too! As long as it works for you and you're productive, it doesn't matter to me.
+   > That said, I highly value independence, and so if you prefer to work during the day, that's totally fine too! Some of my students have families and kids and so they do what works for them.  In short, as long as it works for you and you're productive, it *doesn't matter* to me.
+
 
 6. **How often are students expected to be contactable by their advisor.**  
    > Most of my communications with students happen over Discord. I rarely contact them through email unless it is something important, (e.g., the university asks me to get in touch with you about something).  For such occasions, I expect you to respond to my emails quickly. However, in general, communications through Discord are more casual and you can respond when you see them --- though I find that all my students are quite responsive on Discord.
@@ -145,7 +146,7 @@
 # Expectations & Progress
 
 1. **What progress does the advisor generally expect from a student in the course of a semester?** [Submission/Publication pace]  
-   > I expect the student complete and **submit** a paper to one of the top conferences each year. It does not have to be accepted because the reviewing could be noisy, but it is crucial to complete a paper and submit it.
+   > I expect the student complete and **submit** a paper to one of the top conferences each year. It does not have to be accepted because the reviewing could be noisy, but it is crucial to complete a paper and submit it. You can see how my students publish in the [Roars Publications section](https://roars.dev#publications) and also [this collaborator page](https://github.com/dynaroars/dynaroars.github.io/wiki/Collaborators).
 
 2. **What other expectations does the advisor have for their students: time/vacation/paper/project/experiment wise etc.**  
    > I want you to *be independent* and *take initiative* in your work. Don't just wait for me to tell you what to do. If you have an idea, try it out yourself and show me the results. 
