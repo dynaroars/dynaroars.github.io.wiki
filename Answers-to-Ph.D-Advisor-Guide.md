@@ -67,7 +67,7 @@
 # Advising Style & Meetings
 
 1. **Does the advisor consider themselves a "hands-on" or "hands-off" advisor?**  
-   > I am a very `hands-off` advisor. I will help suggest ideas and directions, but I expect my students to be able to work independently and take ownership of their projects. My students, ncluding undergrads, to be self-motivated and take initiative in their work.  
+   > I am a very `hands-off` advisor. I will help suggest ideas and directions, but I expect my students to be able to work independently and take ownership of their projects. My students, including undergrads, to be self-motivated and take initiative in their work.  I fully trust my students, and expect them to be responsible for their own progress.
    >
    > For new and junior students I can provide some help (e.g., with writing). As students become more senior/mature, I would gradually transition to a hands-off advisor. However, if I see new members capable of working independently from day one, I will let them do so from day one -- I don't get in the way of capable students.
 
@@ -94,7 +94,9 @@
 5. **How often does the advisor meet with their students?** [1:1 or all together? Daily guidance by PI or post-doc?]  
    > In addition to weekly lab meeting described above, students talk to me about their projects for longer sessions whenever they need (and during paper deadlines, we sometimes meet several times a day on Zoom).  
    >
-   > Many of my students work late and night and so do I (after kids gone to bed!). So I've been making myself available to work with my students at night whenever they need (often 9:30 PM – 11:30). We are all becoming night owls!
+   > Many of my students work late and night and so do I (after kids gone to bed!). So I've been making myself available to work with my students at night whenever they need (often 9:30 PM – 11:30). We are all becoming night owls!  
+   >
+   > That said, I highly value independence, and so if you prefer to work during the day, that's totally fine too! As long as it works for you and you're productive, it doesn't matter to me.
 
 6. **How often are students expected to be contactable by their advisor.**  
    > First, I do not contact my students very frequently.  Thus, if I really need  to contact you, I expect you to be responsive Unless I know you're completely off (e.g., vacation) or you're busy with finals or other obligations, I expect that you will be contactable in a day via Discord or email. 
