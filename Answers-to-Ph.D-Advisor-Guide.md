@@ -25,9 +25,9 @@
 # About the Advisor
 
 1. **Does the professor have tenure yet?** [engagement level, PhD might get interrupted]  
-   > Yes, I got tenure in 2024. If you are wondering if I will be around for a while, the answer is yes. Northern Virginia is a great place to live and work, and Mason is growing fast and getting better every year. See more about [GMU CS](https://github.com/dynaroars/dynaroars.github.io/wiki/About-GMU).  
+   > Yes, I am tenured. If you are wondering if I will be around for a while, the answer is yes. Northern Virginia is a great place to live and work, and Mason is growing fast and getting better every year. See more about [GMU CS](https://github.com/dynaroars/dynaroars.github.io/wiki/About-GMU).  
    >
-   > Anyway, having tenure allows me to take risks, pick problems I care about, and ignore the ``publish or perish'' pressure that many faculty face. That also means my students have to be very independent and take initiative in their work because I won't be pushing them to do things. If you need a frequent guidance and hand-holding, then I am not the right advisor.
+   > More importantly, having tenure allows me to take risks, pick problems I care about, and ignore the `publish-or-perish` pressure that many non-tenured faculty face. That also means my students have to be very independent and take initiative in their work because I won't be pushing them to do things.
 
 
 1. **What is the professor's formal training / background / PhD?** [helps contextualize problems/approaches]  
@@ -47,7 +47,7 @@
 1. **Do you work with undergraduate students?** [if you are an undergrad applicant]  
    > Yes, I work with many undergraduates over the years. Typically at any time I have 2--3 undergraduates working in the lab. 
    
-   Undergrads are supported either through research grants (e.g., NSF REU, university funding), hourly pay, or as volunteers.  I give undergrads real research problem to work on and complete freedom to explore their ideas. I treat undergrads as my PhD students and push them beyond their comfort zone to realize their potential, e.g., KimHao published 9 papers at top conferences as an undergrad, and Linhan started as an undergrad and is now a Ph.D. student. 
+   Undergrads are supported either through research grants (e.g., NSF REU, university funding), hourly pay, or as volunteers.  I treat undergrads as my PhD students, give them flexibility to find solutions (to projects that I give them), and push them beyond their comfort zone to realize their potential, e.g., KimHao published 9 papers at top conferences as an undergrad, and Linhan started as an undergrad and continued as a PhD student.
    
    See the [Roars People section](https://roars.dev#people) for current undergrad members. Linhan 
 
@@ -67,13 +67,12 @@
 # Advising Style & Meetings
 
 1. **Does the advisor consider themselves a "hands-on" or "hands-off" advisor?**  
-   > I am a very `hands-off` advisor.  I think students who need a lot of guidance and support may not enjoy working with me. 
+   > I am a very *hands-off* advisor.  Students who need a lot of guidance and and hand-holding will not enjoy working with me.
    >
-   > I will help suggest ideas and directions, but I expect my students to be able to work independently and take ownership of their projects. My students, including undergrads, to be self-motivated and take initiative in their work.  I fully trust my students, and expect them to be responsible for their own progress.
-   >
+   > I will help suggest ideas and directions, but I expect my students to be able to work independently and take ownership of their projects. My students, including undergrads, need to be self-motivated and take initiative in their work.  I fully trust my students, and expect them to be responsible for their own progress.
    > 
    > For new and junior students I can provide some help (e.g., with writing). As students become more senior/mature, I would gradually transition to a hands-off advisor. However, if I see new members capable of working independently from day one, I will let them do so from day one -- I don't get in the way of capable students.
-   > I highly encourage my students to talk to other lab members for help and guidance, e.g., more experienced students can help new students with ideas and research guidance. My lab members are very close and collaborative---which I am very proud of.
+   > I highly encourage my students to talk to other lab members for help and guidance, e.g., more experienced students can help new students with ideas and research guidance. Our lab members are very close and collaborative, and they often help each other.
 
 2. **How does the advisor give feedback on papers / what is their feedback style?**  
    > For the students' first papers, I would ask for drafts and revise the draft iteratively with the students (e.g., through Overleaf). In some cases I would rewrite most of the students' drafts, especially the Intro and Evaluation, for their first papers. This helps the students see how papers are written. Same thing with paper rebuttals, I will work with the students and revise the writing directly.  
@@ -97,13 +96,13 @@
 5. **How often does the advisor meet with their students?** [1:1 or all together? Daily guidance by PI or post-doc?]  
    > In addition to weekly lab meeting described above, students talk to me about their projects for longer sessions whenever they need (and during paper deadlines, we sometimes meet several times a day on Zoom).  
    >
-   > Many of my students work late and night and so do I (after kids gone to bed!). So I've been making myself available to work with my students at night whenever they need (often 9:30 PM – 11:30). We are all becoming night owls!  
+   > Many of my students work late and night and so do I (after kids gone to bed!). So I've been making myself available to work with my students at night whenever they need (often 9:30 PM – 11:30).
    >
    > That said, I highly value independence, and so if you prefer to work during the day, that's totally fine too! Some of my students have families and kids and so they do what works for them.  In short, as long as it works for you and you're productive, it *doesn't matter* to me.
 
 
 6. **How often are students expected to be contactable by their advisor.**  
-   > Most of my communications with students happen over Discord. I rarely contact them through email unless it is something important, (e.g., the university asks me to get in touch with you about something).  For such occasions, I expect you to respond to my emails quickly. However, in general, communications through Discord are more casual and you can respond when you see them --- though I find that all my students are quite responsive on Discord.
+   > Most of my communications with students happen over Discord. I sometimes contact students through email when it is something important, (e.g., the university asks me to get in touch with you about something).  For such occasions, I expect you to respond to my emails quickly. However, in general, communications through Discord are more casual and you can respond when you see them --- though I find that all my students are quite responsive on Discord.
    
 ---
 
@@ -179,6 +178,9 @@
 
 4. **If you run out of your primary funding for a student how do you expect the student to handle that?** [advisor’s responsibility / you’ll have to write a grant with me / dept will cover the student / you have to find their own funding]  
    > One of my responsibilities is finding funding to support my students, and I have been quite lucky to have sufficient funding to support my students (including summer). However, as a fallback, the department can also cover the student with TA-ship. CS@GMU is *very good* at providing Ph.D. students TA-ships.
+   >
+   > I also encourage my students to apply for fellowships. I will help them with the applications (e.g., give feedback on your statements and provide LORs).  These fellowships are not necessary for funding, but they are prestigious and can help your career.  I take pride in my students' achievements---sometimes more than in my own. When a student wins a fellowship or an award, it's also a win for me and the entire lab!
+
 
 ---
 
@@ -202,20 +204,18 @@
    >
    > Here's a concrete example:  One day the CS faculty were talking about a Reddit post from a GMU student who built a web app to  identify "easy A" classes at GMU (because they find RateMyProfessors not useful). Many profs. were upset about this app because it would encourage students to take easy classes and avoid challenging ones.  But I was intrigued. 
    >
-   >I didn’t care much about the app itself, but the initiative and technical skill caught my attention instantly: the student finds a problem, designs a solution using an unconventional way (from publicly available FOIA data that no one uses), and implement a usable app that attracts many students (and professors hate it). 
+   >I didn’t care much about the app itself, but the initiative and technical skill caught my attention instantly: the student finds a problem, designs a solution using an unconventional way (from publicly available FOIA data that no one uses), and implements an app that attracts many students (and professors hate it)---in other words, it works!
    >
-   >That same evening, I dropped a message in our lab Discord and told my students to find out who this person was (yes, my students are excellent at digging information). Within a short time, we had a name. I emailed him immediately, talked the next day, and hired him on the spot as an RA. 
+   >That same evening, I dropped a message in our lab Discord and asked my students to find out who this person was (yes, my students are excellent at digging information). Within a short time, we had a name. I emailed him immediately, talked the next day, and hired him on the spot as an RA. 
 
 3. **How do you anticipate your funding to change during my time as a student?**  
-   > Your study will be *fully funded* either by a research (RA) or a teaching assistantship (TA). I have been quite successful in securing funding for my students, so I do not anticipate any changes in funding during your time as a student.
+   > Your study will be *fully funded* either by a research (RA) or a teaching assistantship (TA). I have been quite successful in securing funding for my students, so I do not anticipate any changes in funding during your time as a student.  Search for `fellowship` to see more discussion about funding.
 
 4. **Do you think our research interests are a good match?**  
    > You tell me! Take a look at my [research lab](https://roars.dev).
 
 5. **I'm interested in working with you. Do you think I'd have a good chance of working with you if I come to your university?**  
-   > If you come to GMU and want to work with me, let's chat. The best way to impress me is taking my classes and doing well in them. I recruit several of my students from my classes (e.g., Guolong and Didier).
-
-
+   > If you come to GMU and want to work with me, let's chat. The best way to for me to know you (and vice versa) is taking my classes and doing well in them. I recruit several of my students from my classes (e.g., Guolong and Didier).
 
 ---
 
@@ -224,10 +224,12 @@
 1. **Would the advisor be interested in co-advising?**  
    > I was co-advised during my PhD and it worked out, but I **prefer to be your main or sole advisor**. I think it is better for the student to have one main advisor, and then have other faculty members as collaborators (not co-advisor). This way, you can get more attention from me while still being mentored by other experts. For example, Hai is advised by me but also collaborates (and therefore mentored) by Matt Dwyer at UVA through our NeuralSAT project. It's also easier for me because I do not want to deal with conflicts between co-advisors, e.g., if they want you to do something that I don't want you to do (and vice versa).  
    >
+   > In addition, I am **not** into *interdisciplinary* research, which would be beneficial for co-advising. I prefer to work on problems in my fields of SE/PL/FM. So if you want to do interdisciplinary research (e.g., CS + Bio, etc), then I may not be the best fit for you.
+   > 
    > If you are interested in something that I am not too interested then I would not want to be your main advisor. I would rather you find another faculty member who is more interested in your work and can help you with it. I think this is a better fit for both of us.
 
 2. **How do you handle it when a student outgrows your expertise — they know more than you?**  
-   > I *expect* this to happen. At some point you will know more than me in your area of research. Depending on your projects, I may introduce students to researchers or faculty who are experts in that area and collaborate with them so they can help you in your project. For example, KimHao works with Quoc Sang at Facebook on build systems, and Hai works with Matt Dwyer at UVA on DNN verification. In short, if you become better than me in your area, then I've done my job!  
+   > I *expect* this to happen. At some point you will know more than me in your topic of interest. Depending on your projects, I may introduce students to researchers or faculty who are experts in that area and collaborate with them so they can help you in your project. For example, KimHao works with Quoc Sang at Facebook on build systems, and Hai works with Matt Dwyer at UVA on DNN verification. In short, if you become better than me in your area, then I've done my job!  
    >
    > Note that if you want to change or try research direction that I don't have much expertise or interest in, then I can't help you much there. I can try to find another faculty member who can help you, but if you want to work on something completely different, then we may need to discuss switching advisors. This is common in academia (almost happened to me during my PhD) and I have no issue with you doing that.
 
@@ -247,7 +249,7 @@
    > We work late mostly before the conference deadline. I also stay up quite late to chat with students if they need. Though it really does not matter to me when you work as long as you are productive.
 
 4. **Are there snacks in the lab?**  
-   > Not sure, sometimes I see some snacks. When I was a grad student, I often steal pizza and food from other labs (I many plenty of stories). I often email my students when I see free food announcements.  
+   > Not sure, sometimes I see some snacks. When I was a grad student, I often steal pizza and food from other labs (I have plenty of stories to tell). I often take my groups out to eat (e.g., when working on papers, or end of semester gatherings, in fact I am writing this while preparing for traditional lab Thanksgiving dinner).
    >
    > More generally, we work hard but also have [lots of fun](https://photos.google.com/share/AF1QipNMHIvnSmq5bjer6I6r1Ddb4yiBt3jgq4yrA7q5lSmo4ePHfmiXhXqhk8IhKf47lA?key=SkJhMjZtYmoyT1Q2aW1ERGpRa2VTclZrbzJVLUpR), many of which involve eating and gathering.
 
@@ -291,10 +293,14 @@
 1. **How do you deal with students who are struggling? Do you "let go" of students who are not making progress?**
     > I have never let go of a PhD student yet, and I hope I never have to.  Once I take in a PhD student, I see it as my responsibility to get them through the program and into a good career (job that they like).
     >
-    > **Every** PhD students will struggle at some point, but I believe my students capable of pushing through challenges, and I will work with my students to make sure that happens.  So no, I don't give up on students easily. It’s usually easier for them to give up than it is for me to give up on them — and sometimes that difference is what gets them through.
+    > **Every** PhD students will struggle at some point, but I believe my students are capable of pushing through challenges, and I will work with them to make sure that happens.  So no, I don't give up on students easily. It’s usually easier for them to give up than it is for me to give up on them---and sometimes that difference is what gets them through.
 
 
 
+1. **How do you support students who struggle with imposter syndrome or self-doubt?**
+    > Imposter syndrome is normal. Every PhD student struggles---even when you only see their successes.  If your PhD feels "too easy," then you’re probably not being challenged enough.  If you're my students and you feel so then let me know so I can fix that. A PhD without any struggle is not a PhD.
+    >
+    > When my students doubt themselves, I point to their accomplishments: the ideas they had, the results they got (even failed ones count), the papers they wrote.  When they defend their dissertation, I also tell them: you are the world expert in your topic. No one knows it better than you---not me, not the reviewers, not your committee. So trust yourself, own it, and go tell the world about it!
+    
 
 
-   
