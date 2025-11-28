@@ -116,7 +116,7 @@
 2. **What research methods does the lab use?** (What `types` of papers / contributions / conferences targeted)  
    > Our work is often on developing new techniques/algorithms and building tools. We target top-tier conferences in the field (e.g., ICSE, FSE, ASE, ISSTA, OOPSLA, PLDI, CAV). For work we wish to extend, we also publish in journals such as IEEE TSE.  
    >
-   > Ok, that was a boring answer. More interesting one is that we develop tools that actually work and we don't just publish papers or incremental results, we also win competitions and awards. Our competitors are the best in the world and we enjoy beating them. For example, [NeuralSAT](https://git.roars.dev/neuralsat) is often considered one of the best at DNN verification competition and outperforms many other state-of-the-art tools.
+   > Ok, that was a boring answer. More interesting one is that we develop tools that actually work and we don't just publish papers or incremental results, we also win competitions and awards. Our competitors are the best in the world and we enjoy beating them. For example, [NeuralSAT](https://code.roars.dev/neuralsat) is often considered one of the best at DNN verification competition and outperforms many other state-of-the-art tools.
 
 3. **What are some of the projects that you and your students are currently working on?**  
    > We are working on various software analysis projects, including formalizing and proving mathematical theorems, neural network verification and inference, analysis on highly-configurable software, and program testing, analysis, and repair.  
