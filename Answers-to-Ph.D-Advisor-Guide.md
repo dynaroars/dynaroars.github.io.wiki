@@ -25,24 +25,31 @@
 # About the Advisor
 
 1. **Does the professor have tenure yet?** [engagement level, PhD might get interrupted]  
-   > Yes, I got tenure in 2024. If you are wondering if I will be around for a while, the answer is yes. Northern Virginia is a great place to live and work. And Mason is an excellent place that has significant growth and improvements in recent years. See more about [GMU CS](https://github.com/dynaroars/dynaroars.github.io/wiki/About-GMU).  
+   > Yes, I got tenure in 2024. If you are wondering if I will be around for a while, the answer is yes. Northern Virginia is a great place to live and work, and Mason is growing fast and getting better every year. See more about [GMU CS](https://github.com/dynaroars/dynaroars.github.io/wiki/About-GMU).  
    >
-   > Anyway, having tenure allows me to try more risky research and more open to new ideas. It also means that I am not under pressure to publish papers and care more about the quality of the research. That also means my students have to be very independent and take initiative in their work because I won't be pushing them to do things.
+   > Anyway, having tenure allows me to take risks, pick problems I care about, and ignore the ``publish or perish'' pressure that many faculty face. That also means my students have to be very independent and take initiative in their work because I won't be pushing them to do things. If you need a frequent guidance and hand-holding, then I am not the right advisor.
 
-2. **What is the professor’s formal training / background / PhD?** [helps contextualize problems/approaches]  
+
+1. **What is the professor's formal training / background / PhD?** [helps contextualize problems/approaches]  
    > I did my Ph.D. in CS in the University of New Mexico-Albuquerque and then a postdoc at the University of Maryland (in [PLUM lab](https://plum-umd.github.io)). I started wanting to work on evolutionary computing, and then gradually changed to software engineering, programming languages, and formal methods. You can see my bio and CV on my [homepage](https://tvn.roars.dev).
 
-3. **What have previous lab members done after getting their PhD?** [Gone to industry?/Post-doc?/Professor?]  
+
+1. **What have previous lab members done after getting their PhD?** [Gone to industry?/Post-doc?/Professor?]  
    > So far I have only graduated one Ph.D. student: Guolong Zheng (2022), who is now a faculty at Minjiang University in China. Didier plans to graduate in May'26 and is applying for faculty positions.  
    >
    > I also graduated an MS student, who now works at Oracle, and an undergrad, who works at Jump Trading.
+
 
 ---
 
 # Group Composition & Structure
 
 1. **Do you work with undergraduate students?** [if you are an undergrad applicant]  
-   > Yes, I work with many undergraduates over the years. Typically at any time I have 2--3 undergraduates working in the lab. Undergrads are supported either through research grants (e.g., NSF REU), hourly pay, or as volunteers. See the [Roars People section](https://roars.dev#people) for current undergrad members. Linhan started as an undergrad in our lab and is now a Ph.D. student.
+   > Yes, I work with many undergraduates over the years. Typically at any time I have 2--3 undergraduates working in the lab. started as an undergrad in our lab and is now a Ph.D. student. 
+   
+   Undergrads are supported either through research grants (e.g., NSF REU), hourly pay, or as volunteers.  I give undergrads real research problem to work on and completely freedom to explore their ideas. I treat undergrads as my PhD students and push them beyond their comfort zone to realize their potential, e.g., KimHao published 9 papers at top conferences as an undergrad!
+   
+   See the [Roars People section](https://roars.dev#people) for current undergrad members. Linhan 
 
 2. **How many students are in the group?** [Number of undergrad/masters/phd/post doc]  
    > Check out the [Roars People section](https://roars.dev#people). Currently we have 6 PhD students and also undergrads! We have yet to have a postdoc, but I would be interested in hosting one if there is a good match.
@@ -60,17 +67,20 @@
 # Advising Style & Meetings
 
 1. **Does the advisor consider themselves a "hands-on" or "hands-off" advisor?**  
-   > I am a very "hands-off" advisor. While I will help suggest ideas and directions, I want my students to be able to work independently and take ownership of their projects. I expect my students, including undergrads, to be self-motivated and take initiative in their work.  
+   > I am a very `hands-off` advisor. I will help suggest ideas and directions, but I expect my students to be able to work independently and take ownership of their projects. My students, ncluding undergrads, to be self-motivated and take initiative in their work.  
    >
-   > For new and junior students I can provide some help (e.g., with writing). As students become more senior/mature, I would gradually transition to a hands-off advisor. However, if newly joined members are highly capable and independent, then I become a hands-off advisor.
+   > For new and junior students I can provide some help (e.g., with writing). As students become more senior/mature, I would gradually transition to a hands-off advisor. However, if I see new members capable of working independently from day one, I will let them do so from day one -- I don't get in the way of capable students.
+
 
 2. **How does the advisor give feedback on papers / what is their feedback style?**  
    > For the students' first papers, I would ask for drafts and revise the draft iteratively with the students (e.g., through Overleaf). In some cases I would rewrite most of the students' drafts, especially the Intro and Evaluation, for their first papers. This helps the students see how papers are written. Same thing with paper rebuttals, I will work with the students and revise the writing directly.  
    >
-   > As the students have more experiences, I will let go more and more. By the time the students can write the paper completely by themselves without much revision and editing from me (e.g., the 3rd or 4th paper), then I know they are ready to graduate.
+   > As the students have more experiences, I will let go more and more. By the time the students can write the paper completely by themselves without much revision and editing from me, then I know they are ready to graduate.
 
 3. **Are there lab meetings? What are other meetings you will see your advisor in a group with other people?**  
-   > *[Roars](https://roars.dev) Group meetings*: Yes, we meet weekly in the conference room on Thursday afternoon in the CS conference room. Everyone talks about what they have been doing in the past week and what they will do next week. Often after status updates a student will present their work in depth. The meeting usually lasts about 1–2 hours depending on how much we have to discuss.
+   > *[Roars](https://roars.dev) Group meetings*: Yes, we meet weekly in the conference room on Thursday afternoon in the CS conference room. Everyone speaks, everyon contributes.  Typically the students talks about what they have been doing in the past week and what they will do next week. They also talk about issues they are facing and others contribute ideas to help solve the problems.  
+   >
+   > Sometimes after status updates a student will present their work in depth. The meeting usually lasts about 1–2 hours depending on how much we have to discuss.
 
 4. **What does a group/lab meeting look like?** [Or other relevant meetings]  
    > We start talking about our status, e.g., each person talks about their work for about 2–4 mins. This is inspired by the [SCRUM](https://mwhicks1.github.io/papers/score.pdf) method used in the PLUM Lab at UMD.  
@@ -87,26 +97,26 @@
    > Many of my students work late and night and so do I (after kids gone to bed!). So I've been making myself available to work with my students at night whenever they need (often 9:30 PM – 11:30). We are all becoming night owls!
 
 6. **How often are students expected to be contactable by their advisor.**  
-   > Unless I know you're completely off (e.g., vacation) or you're busy with finals or other obligations, I expect that you will be contactable in a day via Discord or email.
+   > First, I do not contact my students very frequently.  Thus, if I really need  to contact you, I expect you to be responsive Unless I know you're completely off (e.g., vacation) or you're busy with finals or other obligations, I expect that you will be contactable in a day via Discord or email. 
 
 ---
 
 # Research Areas & Projects
 
 1. **How directly applicable will your future technical skills be to the roles you want after graduating.** (If set on industry)  
-   > Most of the future technical skills in software engineering and programming languages will apply to many roles—either research or engineering—in the industry.  
+   > Skills you learn in my group - formal reasoning, verification, program analysis, being independent, writing well, etc--are real skills that are applicable to both academia, industry, and everywhere else.  
    >
    > Actually this question is kind of dumb (but it was on the [original list](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf)).
 
 2. **What research methods does the lab use?** (What `types` of papers / contributions / conferences targeted)  
    > Our work is often on developing new techniques/algorithms and building tools. We target top-tier conferences in the field (e.g., ICSE, FSE, ASE, ISSTA, OOPSLA, PLDI, CAV). For work we wish to extend, we also publish in journals such as IEEE TSE.  
    >
-   > Ok, that was a boring answer. More interesting one is that we develop tools that actually work and we don't just publish papers, we also win competitions and awards. Our competitors are the best in the world and we enjoy beating them. For example, [NeuralSAT](https://git.roars.dev/neuralsat) is often considered one of the best at DNN verification competition and outperforms many other state-of-the-art tools.
+   > Ok, that was a boring answer. More interesting one is that we develop tools that actually work and we don't just publish papers or incremental results, we also win competitions and awards. Our competitors are the best in the world and we enjoy beating them. For example, [NeuralSAT](https://git.roars.dev/neuralsat) is often considered one of the best at DNN verification competition and outperforms many other state-of-the-art tools.
 
 3. **What are some of the projects that you and your students are currently working on?**  
    > We are working on various software analysis projects, including formalizing and proving mathematical theorems, neural network verification and inference, analysis on highly-configurable software, and program testing, analysis, and repair.  
    >
-   > Ok, cross out ~~program repair~~ — I no longer work on it. I am more interested in DNN verification and reasoning and also using LLM-based proof assistant to formalize and prove mathematics.
+   > Ok, cross out ~~program repair~~ — I moved on from that. Nowdays I am more interested in DNN verification and reasoning and also using LLM-based proof assistant to formalize and prove mathematics.
 
 4. **In general, do you tend to give your students projects or have them select their own?**  
    > I prefer students to develop and pursue their ideas *that are related to my research*. However, this could be challenging for junior students. For junior students, I give them smaller projects or have them work with with a more experienced student to learn research skills.
@@ -117,13 +127,13 @@
 6. **How much freedom do you think I'd have in selecting my own projects?**  
    > We need to find projects or research directions that we are both interested in. Once we have agreed on a research direction you will have a lot of freedom to explore and develop your own projects.  
    >
-   > However, if you want to do something that I am not interested in, then I would rather you find another faculty—I think this is better for both of us.
+   > However, if you want to do something that I am not interested in, then I would rather you find another faculty because I can't pretend to be interested in something I don't care about.
 
 7. **Are there other students you are interested in working with? If so, what would they be working on project-wise?**  
-   > May be, I will have to look at their profiles.
+   > Not sure what ``other students'' means. 
 
 8. **Would they have their own line of work or contribute to a bigger project/someone else's project?**  
-   > All of my students have their own line of work. Sometimes they collaborate with other students and in the beginning they may work on smaller projects with other students. But eventually they will "own" their projects.
+   > All of my students have their own line of work. Sometimes they collaborate with other students and in the beginning they may work on smaller projects with other students. But eventually they will *own* their projects.
 
 ---
 
@@ -133,9 +143,9 @@
    > I expect the student complete and **submit** a paper to one of the top conferences each year. It does not have to be accepted because the reviewing could be noisy, but it is crucial to complete a paper and submit it.
 
 2. **What other expectations does the advisor have for their students: time/vacation/paper/project/experiment wise etc.**  
-   > I want you to *work hard* but also *have FUN* with your research.  
-   >
    > I want you to *be independent* and *take initiative* in your work. Don't just wait for me to tell you what to do. If you have an idea, try it out yourself and show me the results. 
+   >
+   > I want you to *work hard* but also *have FUN* with your research.  
    >
    > You will have *freedom to choose what you want*. It needs to be related to my interest, but I am open to your ideas (but of course if you can't find anything, I have many ideas to try).  
    >
@@ -146,7 +156,7 @@
 3. **When have you given a letter of concern? Why?**  
    > I haven't given a letter of concern yet, and I hope I never have to.  
    >
-   > However, I would give such a letter when a student does not meet the expectation (not completing and submitting work in a year) and needs to be on track. Here is the expected progress for a CS Ph.D. student. By the end of the second year, you should publish at least a second-author paper. You are doing well if you publish a first-author paper at that time. By the end of the third year, you are considered behind if you do not publish a first-author paper and are seriously behind if no good submissions were made. A typical student in SE/PL will have 4–5 publications.
+   > when a student does not meet the expectation (not completing and submitting work in a year) and needs to be on track. Here is the expected progress for a CS Ph.D. student. By the end of the second year, you should publish at least a second-author paper. You are doing well if you publish a first-author paper at that time. By the end of the third year, you are considered behind if you do not publish a first-author paper and are seriously behind if no good submissions were made. A typical student in SE/PL will have 4–5 publications, my students often have more than that.
 
 ---
 
