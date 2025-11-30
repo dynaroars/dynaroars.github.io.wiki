@@ -1,6 +1,15 @@
-# 🖥️ Servers for Dynaroars Lab
+# Lab Manual
 
-## Server Specs
+## Publications
+
+
+## Asking for LoRs
+
+
+
+## 🖥️ Servers for Dynaroars Lab
+
+### Server Specs
 
 Our ROARS [lab](https://roars.dev) has **four** servers ([pictures](#pictures)).
 
@@ -43,12 +52,12 @@ Our ROARS [lab](https://roars.dev) has **four** servers ([pictures](#pictures)).
 >  ⚠️ For Debian machines, **DO NOT** install any thing other than Debian stable packages to these computers (e.g., **do not mix unstable or new repositories** to `apt`
 sources list). You can download and install anything in your home (local) directory. If in doubt, contact us.
 
-## Getting an account
+### Getting an account
 
 - To get an account on the server, send a request and your **SSH public key** (for _password-less_ log in)
 
 
-## Miscs
+### Miscs
 
 
 1. You can use an IDE such as `VSCode` to do remote development on these servers (just connect to the server via the builtin remote login method in VSCode). You can also use other editors that support remote development (e.g., `Emac` + `TRAMP`).
@@ -57,7 +66,7 @@ sources list). You can download and install anything in your home (local) direct
 1. Periodically check `/var/tmp` or `/tmp/` to make sure **you** are not taking too much space there.
 
 
-## Pictures
+### Pictures
 
 ![SUSHIBOX](files/sushi.jpg)
 :sushi: **Sushi**
