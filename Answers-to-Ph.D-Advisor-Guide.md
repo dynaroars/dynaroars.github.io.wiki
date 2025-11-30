@@ -38,8 +38,6 @@
    > So far I have only graduated one Ph.D. student: Guolong Zheng (2022), who is now a faculty at Minjiang University in China. Didier plans to graduate in May'26 and is applying for faculty positions.  
    >
    > I also graduated an MS student, who now works at Oracle, and an undergrad, who works at Jump Trading.
-
-
 ---
 
 # Group Composition & Structure
@@ -47,7 +45,7 @@
 1. **Do you work with undergraduate students?** [if you are an undergrad applicant]  
    > Yes, I work with many undergraduates over the years. Typically at any time I have 2--3 undergraduates working in the lab. 
    
-   Undergrads are supported either through research grants (e.g., NSF REU, university funding), hourly pay, or as volunteers.  I treat undergrads as my PhD students, give them flexibility to find solutions (to projects that I give them), and push them beyond their comfort zone to realize their potential, e.g., KimHao published 9 papers at top conferences as an undergrad, and Linhan started as an undergrad and continued as a PhD student.
+   Undergrads are supported either through research grants (e.g., NSF REU, university funding), hourly pay, or as volunteers.  I treat undergrads as my PhD students, give them flexibility to find solutions (to projects that I give them), and push them beyond their comfort zone to realize their potential, e.g., Linhan started as an undergrad and continued as a PhD student, KimHao published 9 papers at top conferences as an undergrad, and Stefania won the Outstanding Undergraduate Research Award at GMU.
    
    See the [Roars People section](https://roars.dev#people) for current undergrad members. Linhan 
 
@@ -55,9 +53,9 @@
    > Check out the [Roars People section](https://roars.dev#people). Currently we have 6 PhD students and also undergrads! We have yet to have a postdoc, but I would be interested in hosting one if there is a good match.
 
 3. **What is the lab structure?** [how collaborative/disjointed are lab members' projects?]  
-   > Each Ph.D. student has projects that they lead. Lab members are encouraged to collaborate on similar topics. In weekly lab meetings, you will hear about the progress of other projects and can contribute ideas or help with problems. We also have a lab server on Discord where we chat about research and other random things.  
+   > Each Ph.D. student has projects that they lead. Lab members are encouraged to collaborate and help each other. In weekly lab meetings, you will hear about the progress of other projects and can contribute ideas and helps with problems. We also have a lab server on Discord where we chat about research and other random things.  
    >
-   > As examples, Didier works on Complexity analysis. KimHao on analyzing build systems. Hai works on DNN verification. Linhan works on DNN testing. Hai and Linhan collaborate as their projects involve neural networks.
+   > As examples, Didier works on Complexity analysis. KimHao on analyzing build systems. Hai works on DNN verification. Linhan works on DNN testing. Hai, Linhan, and Nguyen often talk to each other as their projects involve neural networks. Long does not work with verification but contributes ideas and expertise as he knows ML systems very well.
 
 4. **Do students mostly work with senior students or directly with professor?**  
    > They work directly with me, but I also encouraged new lab members to work with senior students with similar interests.
@@ -67,11 +65,11 @@
 # Advising Style & Meetings
 
 1. **Does the advisor consider themselves a "hands-on" or "hands-off" advisor?**  
-   > I am a very *hands-off* advisor.  Students who need a lot of guidance and and hand-holding will not enjoy working with me.
+   > I am a *hands-off* advisor.  Students who need a lot of guidance and and hand-holding will not enjoy working with me.
    >
    > I will help suggest ideas and directions, but I expect my students to be able to work independently and take ownership of their projects. My students, including undergrads, need to be self-motivated and take initiative in their work.  I fully trust my students, and expect them to be responsible for their own progress.
    > 
-   > For new and junior students I can provide some help (e.g., with writing). As students become more senior/mature, I would gradually transition to a hands-off advisor. However, if I see new members capable of working independently from day one, I will let them do so from day one -- I don't get in the way of capable students.
+   > For new and junior students I can provide some help (e.g., directions and writing). As students become more senior/mature, I would gradually transition to a hands-off advisor. However, if I see new members capable of working independently from day one, I will let them do so from day one -- I don't get in the way of capable students.
    > I highly encourage my students to talk to other lab members for help and guidance, e.g., more experienced students can help new students with ideas and research guidance. Our lab members are very close and collaborative, and they often help each other.
 
 2. **How does the advisor give feedback on papers / what is their feedback style?**  
@@ -89,16 +87,20 @@
    >
    > Then we go in depth in some topic, e.g., a student might talk about some problem they are working on, show their computation on the board or present results. Sometimes we read papers or look at some existing tools/techniques. We plan to use about an hour for this but usually it goes beyond that. I usually have to go pick up my kids at that time, but the students want to continue and they keep going.  
    >
-   > Sometimes we just relax and watch a movie (e.g., the PhD Movie).  
+   > My lab is highly collaborative and social among lab members. They often help each other with problems, which I highly encourage.
    >
-   > Most of our communications happen on Discord server outside the meetings where we chat about research and other random things (e.g., plan for Thanksgiving party).
+   > Sometimes we just relax and watch a movie (e.g., the PhD Movie).
+   >
+   > Also, Most of our communications happen on Discord server outside the meetings where we chat about research and other random things (e.g., plan for Thanksgiving party).
 
 5. **How often does the advisor meet with their students?** [1:1 or all together? Daily guidance by PI or post-doc?]  
-   > In addition to weekly lab meeting described above, students talk to me about their projects for longer sessions whenever they need (and during paper deadlines, we sometimes meet several times a day on Zoom).  
+   > In addition to weekly lab meeting described above, students can talk to me 
+   individually about any issues they have. 
+   And during paper deadlines, we sometimes meet several times a day on Zoom.  
    >
    > Many of my students work late and night and so do I (after kids gone to bed!). So I've been making myself available to work with my students at night whenever they need (often 9:30 PM – 11:30).
    >
-   > That said, I highly value independence, and so if you prefer to work during the day, that's totally fine too! Some of my students have families and kids and so they do what works for them.  In short, as long as it works for you and you're productive, it *doesn't matter* to me.
+   > That said, I highly value independence, and so as long as it works for you and you're productive, it *doesn't matter* to me.
 
 
 6. **How often are students expected to be contactable by their advisor.**  
@@ -111,12 +113,12 @@
 1. **How directly applicable will your future technical skills be to the roles you want after graduating.** (If set on industry)  
    > Skills you learn in my group - formal reasoning, verification, program analysis, being independent, writing well, etc--are real skills that are applicable to both academia, industry, and everywhere else.  
    >
-   > Actually this question is kind of strange (but it was on the [original list](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf)).
+   > Actually this question is kind of weird (but it was on the [original list](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf)).  We go for hard problems and they often coincide with real problems in the industry. We didn't set out to solve "industry problems" per se, but we often end up solving them anyway. For example, KimHao's work on build systems is directly applicable to large-scale software development at Facebook. Hai's work on scaling DNN verification is applicable many systems that use DNNs, which we believe will soon be everywhere (e.g., self-driving cars).
 
 2. **What research methods does the lab use?** (What `types` of papers / contributions / conferences targeted)  
    > Our work is often on developing new techniques/algorithms and building tools. We target top-tier conferences in the field (e.g., ICSE, FSE, ASE, ISSTA, OOPSLA, PLDI, CAV). For work we wish to extend, we also publish in journals such as IEEE TSE.  
    >
-   > Ok, that was a boring answer. More interesting one is that we develop tools that actually work and we don't just publish papers or incremental results, we also win competitions and awards. Our competitors are the best in the world and we enjoy beating them. For example, [NeuralSAT](https://code.roars.dev/neuralsat) is often considered one of the best at DNN verification competition and outperforms many other state-of-the-art tools.
+   > Ok, that was a boring "academic" answer. The fact is that we don't just publish papers or produce boring incremental results, we also develop tools that actually work, win competitions, and receive significant awards. Our competitors are the best in the world and we enjoy beating them. For example, [NeuralSAT](https://code.roars.dev/neuralsat) is often considered one of the best at DNN verification competition and outperforms many other state-of-the-art tools.
 
 3. **What are some of the projects that you and your students are currently working on?**  
    > We are working on various software analysis projects, including formalizing and proving mathematical theorems, neural network verification and inference, analysis on highly-configurable software, and program testing, analysis, and repair.  
@@ -124,7 +126,7 @@
    > Ok, cross out ~~program repair~~ — I moved on from that. Nowdays I am more interested in DNN verification and reasoning and also using LLM-based proof assistant to formalize and prove mathematics.
 
 4. **In general, do you tend to give your students projects or have them select their own?**  
-   > I prefer students to develop and pursue their ideas *that are related to my research*. However, this could be challenging for junior students. For junior students, I give them smaller projects or have them work with with a more experienced student to learn research skills.
+   > I give them research topics or directions to explore. For new students usually I give them more specific projects to start with so they can get familiar with the research area and techniques. As they are more familiar they will be able to come up with their own projects.  For example, Linhan bounces around several ideas before settling on his work on DNN benchmarking.
 
 5. **Do you have particular projects that you see me working on?**  
    > It depends on your background and interests, but I do have many ideas to try. However, in recent years, I have been focusing more on DNN reasoning and verification, so something related to that.
@@ -138,7 +140,7 @@
    > Not sure what ``other students'' means. 
 
 8. **Would they have their own line of work or contribute to a bigger project/someone else's project?**  
-   > All of my students have their own line of work. Sometimes they collaborate with other students and in the beginning they may work on smaller projects with other students. But eventually they will *own* their projects.
+   > All of my students have their own line of work. Sometimes they collaborate with other lab members and in the beginning they likely work on projects with other students. But eventually they will *own* their projects.
 
 ---
 
@@ -150,13 +152,11 @@
 2. **What other expectations does the advisor have for their students: time/vacation/paper/project/experiment wise etc.**  
    > I want you to *be independent* and *take initiative* in your work. Don't just wait for me to tell you what to do. If you have an idea, try it out yourself and show me the results. 
    >
-   > I want you to *work hard* but also *have FUN* with your research.  
-   >
-   > You will have *freedom to choose what you want*. It needs to be related to my interest, but I am open to your ideas (but of course if you can't find anything, I have many ideas to try).  
+   > You will have *freedom to come up with solutions and explore ideas in your own way*. Your projects need to be related to my interest, but beyond that, you can do things your way.
    >
    > I want you to *ask questions* and *open to learn new things from others* (e.g., your lab mates, whom are probably better resources to learn from than me).  
    >
-   > I want you to listen to me, but also *be independent* and *challenge me*. I am not always right and I want you to tell me when I am wrong. I want you to be able to defend your ideas and work when being challenged by me or others. I want you to be able to convince me that your idea is better than mine. As an example, if I tell you to try `X`, but you think `Y` is better, then you should do both `X` and `Y` and show me both results. It doesn't matter if `X` or `Y` is better, but that you believe in your idea and can get results to support it.
+   > I want you to listen to me, but also *be independent* and *challenge me*. I am not always right and I want you to tell me when I am wrong. I want you to be able to defend your ideas and work when being challenged by me or others. But you must be able to convince me that your idea is better than mine. As an example, if I tell you to try `X`, but you think `Y` is better, then you should do both `X` and `Y` and show me both results. It doesn't matter if `X` or `Y` is better, but that you believe in your idea and can get results to support it.
 
 3. **When have you given a letter of concern? Why?**  
    > I haven't given a letter of concern yet, and I hope I never have to.  
@@ -202,12 +202,13 @@
 2. **What factors will affect whether or not you take a student?**  
    > I am interested in students who are unique and stand out in some way. Of course this is hard to describe and subjective, but I will recognize it when I see it. 
    >
-   > Here's a concrete example:  One day the CS faculty were talking about a Reddit post from a GMU student who built a web app to  identify "easy A" classes at GMU (because they find RateMyProfessors not useful). Many profs. were upset about this app because it would encourage students to take easy classes and avoid challenging ones.  But I was intrigued. 
+   > Here's a concrete example:  One day the CS faculty were talking about a GMU Reddit post from a student who built a web app to  identify "easy A" classes at GMU (because they find RateMyProfessors not useful). Many profs. were upset that this app would encourage students to take easy classes and avoid challenging ones (they also complain that their classes should not be rated that way).  But I was intrigued (I was also amused by the reaction from other profs).  
    >
-   >I didn’t care much about the app itself, but the initiative and technical skill caught my attention instantly: the student finds a problem, designs a solution using an unconventional way (from publicly available FOIA data that no one uses), and implements an app that attracts many students (and professors hate it)---in other words, it works!
+   >I didn’t care much about the app itself, but the initiative and technical skill caught my attention: the student finds a problem, designs a solution using an unconventional way (from publicly available FOIA data that no one uses), and implements an app that attracts many students (and professors hate it)---in other words, it works!
    >
-   >That same evening, I dropped a message in our lab Discord and asked my students to find out who this person was (yes, my students are excellent at digging information). Within a short time, we had a name. I emailed him immediately, talked the next day, and hired him on the spot as an RA. 
-
+   >That same evening, I dropped a message in our lab Discord and asked my students to find out who this person was (yes, my students are good at these things). Within a short time, we had a name. I emailed him immediately, talked the next day, and hired him on the spot as an RA (without even asked for a CV or transcript). 
+   
+   
 3. **How do you anticipate your funding to change during my time as a student?**  
    > Your study will be *fully funded* either by a research (RA) or a teaching assistantship (TA). I have been quite successful in securing funding for my students, so I do not anticipate any changes in funding during your time as a student.  Search for `fellowship` to see more discussion about funding.
 
@@ -222,9 +223,9 @@
 # Co-Advising & External Collaborations
 
 1. **Would the advisor be interested in co-advising?**  
-   > I was co-advised during my PhD and it worked out, but I **prefer to be your main or sole advisor**. I think it is better for the student to have one main advisor, and then have other faculty members as collaborators (not co-advisor). This way, you can get more attention from me while still being mentored by other experts. For example, Hai is advised by me but also collaborates (and therefore mentored) by Matt Dwyer at UVA through our NeuralSAT project. It's also easier for me because I do not want to deal with conflicts between co-advisors, e.g., if they want you to do something that I don't want you to do (and vice versa).  
+   > I was co-advised during my PhD and it worked out, but I **prefer to be your main or sole advisor**. I think it is better for my student to have just me as their main advisor, and then have other faculty members as collaborators (not co-advisor). This way, you can get more attention from me while still being mentored by other experts. For example, Hai is advised by me but also collaborates (and therefore mentored) by Matt Dwyer at UVA through our NeuralSAT project. It's also easier for me because I do not want to deal with conflicts between co-advisors, e.g., if they want you to do something that I don't want you to do (and vice versa).
    >
-   > In addition, I am **not** into *interdisciplinary* research, which would be beneficial for co-advising. I prefer to work on problems in my fields of SE/PL/FM. So if you want to do interdisciplinary research (e.g., CS + Bio, etc), then I may not be the best fit for you.
+   > In addition, I am **not** into **interdisciplinary research**, which would be beneficial for co-advising. I prefer to work on problems in my fields of SE/PL/FM. So if you want to do interdisciplinary research (e.g., CS + Bio), then I may not be the best fit for you. Note that I find many values in interdisciplinary research and even admire people who do it well, but it is not for  me and I don't like it when I don't have enough expertise to guide the student and have to depend on other experts. 
    > 
    > If you are interested in something that I am not too interested then I would not want to be your main advisor. I would rather you find another faculty member who is more interested in your work and can help you with it. I think this is a better fit for both of us.
 
@@ -293,14 +294,10 @@
 1. **How do you deal with students who are struggling? Do you "let go" of students who are not making progress?**
     > I have never let go of a PhD student yet, and I hope I never have to.  Once I take in a PhD student, I see it as my responsibility to get them through the program and into a good career (job that they like).
     >
-    > **Every** PhD students will struggle at some point, but I believe my students are capable of pushing through challenges, and I will work with them to make sure that happens.  So no, I don't give up on students easily. It’s usually easier for them to give up than it is for me to give up on them---and sometimes that difference is what gets them through.
+    > Every PhD students will struggle at some point, but I believe my students are capable of pushing through challenges, and I will work with them to make sure that happens.  So no, I don't give up on students easily. It’s usually easier for them to give up than it is for me to give up on them---and sometimes that difference is what gets them through.
 
 
 
-1. **How do you support students who struggle with imposter syndrome or self-doubt?**
-    > Imposter syndrome is normal. Every PhD student struggles---even when you only see their successes.  If your PhD feels "too easy," then you’re probably not being challenged enough.  If you're my students and you feel so then let me know so I can fix that. A PhD without any struggle is not a PhD.
-    >
-    > When my students doubt themselves, I point to their accomplishments: the ideas they had, the results they got (even failed ones count), the papers they wrote.  When they defend their dissertation, I also tell them: you are the world expert in your topic. No one knows it better than you---not me, not the reviewers, not your committee. So trust yourself, own it, and go tell the world about it!
-    
+
 
 
