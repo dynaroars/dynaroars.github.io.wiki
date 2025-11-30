@@ -1,4 +1,4 @@
-> Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted from [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf), inspired by [Jia-Bin Huang's answers](https://jbhuang0604.github.io/advisor_guide.html)
+c> Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted from [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf), inspired by [Jia-Bin Huang's answers](https://jbhuang0604.github.io/advisor_guide.html)
 
 > More general PhD admission advice can be found in [this book](https://code.roars.dev/phd-cs-us/).
 
@@ -45,7 +45,7 @@
 1. **Do you work with undergraduate students?** [if you are an undergrad applicant]  
    > Yes, I work with many undergraduates over the years. Typically at any time I have 2--3 undergraduates working in the lab. 
    
-   Undergrads are supported either through research grants (e.g., NSF REU, university funding), hourly pay, or as volunteers.  I treat undergrads as my PhD students, give them flexibility to find solutions (to projects that I give them), and push them beyond their comfort zone to realize their potential, e.g., Linhan started as an undergrad and continued as a PhD student, KimHao published 9 papers at top conferences as an undergrad, and Stefania won the Outstanding Undergraduate Research Award at GMU.
+   Undergrads are supported either through research grants (e.g., NSF REU, university funding), hourly pay, or as volunteers.  I treat undergrads as my PhD students, give them flexibility to find solutions (to projects that I give them), and push them beyond their comfort zone to realize their potential, e.g., Linhan started as an undergrad at UNL and continued as a PhD student GMU, KimHao published 9 papers at top conferences as an undergrad at UNL, and Stefania won the Outstanding Undergraduate Research Award at GMU.
    
    See the [Roars People section](https://roars.dev#people) for current undergrad members. Linhan 
 
@@ -202,11 +202,11 @@
 2. **What factors will affect whether or not you take a student?**  
    > I am interested in students who are unique and stand out in some way. Of course this is hard to describe and subjective, but I will recognize it when I see it. 
    >
-   > Here's a concrete example:  One day the CS faculty were talking about a GMU Reddit post from a student who built a web app to  identify "easy A" classes at GMU (because they find RateMyProfessors not useful). Many profs. were upset that this app would encourage students to take easy classes and avoid challenging ones (they also complain that their classes should not be rated that way).  But I was intrigued (I was also amused by the reaction from other profs).  
+   > Here's a concrete example:  One day the CS faculty were talking about a GMU Reddit post from a student who built a web app to  identify "easy A" classes at GMU (because they find RateMyProfessors not useful). Many profs. were upset that this app would encourage students to take easy classes and avoid challenging ones (they also complain that their classes should not be rated that way).  But I was intrigued.
    >
    >I didn’t care much about the app itself, but the initiative and technical skill caught my attention: the student finds a problem, designs a solution using an unconventional way (from publicly available FOIA data that no one uses), and implements an app that attracts many students (and professors hate it)---in other words, it works!
    >
-   >That same evening, I dropped a message in our lab Discord and asked my students to find out who this person was (yes, my students are good at these things). Within a short time, we had a name. I emailed him immediately, talked the next day, and hired him on the spot as an RA (without even asked for a CV or transcript). 
+   >That same evening, I dropped a message in our lab Discord and asked my students to find out who this person was (yes, my students are good at these things). Within a short time, we had a name. I emailed him immediately, talked the next day, and hired him on the spot as an RA. He was a first-semester freshman at GMU. 
    
    
 3. **How do you anticipate your funding to change during my time as a student?**  
@@ -223,9 +223,9 @@
 # Co-Advising & External Collaborations
 
 1. **Would the advisor be interested in co-advising?**  
-   > I was co-advised during my PhD and it worked out, but I **prefer to be your main or sole advisor**. I think it is better for my student to have just me as their main advisor, and then have other faculty members as collaborators (not co-advisor). This way, you can get more attention from me while still being mentored by other experts. For example, Hai is advised by me but also collaborates (and therefore mentored) by Matt Dwyer at UVA through our NeuralSAT project. It's also easier for me because I do not want to deal with conflicts between co-advisors, e.g., if they want you to do something that I don't want you to do (and vice versa).
+   > I was co-advised during my PhD and it worked out, but I **prefer to be your main or sole advisor**. I prefer that my student have just me as their main advisor, and then have other faculty members as collaborators (not co-advisor). This way, you can get more attention from me while still being mentored by other experts. For example, Hai is advised by me but also collaborates (and therefore mentored) by Matt Dwyer at UVA through our NeuralSAT project. It's also easier for me because I do not want to deal with conflicts between co-advisors, e.g., if they want you to do something that I don't want you to do (and vice versa).
    >
-   > In addition, I am **not** into **interdisciplinary research**, which would be beneficial for co-advising. I prefer to work on problems in my fields of SE/PL/FM. So if you want to do interdisciplinary research (e.g., CS + Bio), then I may not be the best fit for you. Note that I find many values in interdisciplinary research and even admire people who do it well, but it is not for  me and I don't like it when I don't have enough expertise to guide the student and have to depend on other experts. 
+   > In addition, I am **not into interdisciplinary research**, which would be beneficial for co-advising. I prefer to work on problems in my fields of SE/PL/FM. So if you want to do interdisciplinary research (e.g., CS + Bio), then I may not be the best fit for you. I do find many values in interdisciplinary work and admire people who do it well, but it is not for  me because I cannot directly help my students in those areas.
    > 
    > If you are interested in something that I am not too interested then I would not want to be your main advisor. I would rather you find another faculty member who is more interested in your work and can help you with it. I think this is a better fit for both of us.
 
