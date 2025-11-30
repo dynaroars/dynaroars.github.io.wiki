@@ -206,7 +206,7 @@ c> Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted 
    >
    >I didn’t care much about the app itself, but the initiative and technical skill caught my attention: the student finds a problem, designs a solution using an unconventional way (from publicly available FOIA data that no one uses), and implements an app that attracts many students (and professors hate it)---in other words, it works!
    >
-   >That same evening, I dropped a message in our lab Discord and asked my students to find out who this person was (yes, my students are good at these things). Within a short time, we had a name. I emailed him immediately, talked the next day, and hired him on the spot as an RA. He was a first-semester freshman at GMU. 
+   >That same evening, I dropped a message in our lab Discord and asked my students to find out who this person was (yes, my students are good at these things). Within a short time, we had a name. I emailed him immediately, talked the next day, and hired him on the spot as an RA. 
    
    
 3. **How do you anticipate your funding to change during my time as a student?**  
