@@ -2,9 +2,20 @@
 
 ## Publications
 
+## Rebuttal
+- Start with a **thank you note** to the reviewers for their time and feedback. I insist on this because reviewing is a thankless job and reviewers often put in lots of time and effort to provide feedback.  Even if the reviews are harsh and you disagree, do it anyway.
 
-## Asking for LoRs
+## Data Availability
+- We will *always* make the data available. So make sure prototypes, tools, results, etc are avail on Github.
+- Github repo:
+    - README.md: include a description of the project, how to install and use the tool.
+    - For tools submitted to conferences, include scripts to generate the data and run the experiments.
 
+
+
+
+
+## Letters of Recommendation (LoRs)
 
 
 ## 🖥️ Servers for Dynaroars Lab
