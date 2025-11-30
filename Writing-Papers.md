@@ -9,13 +9,6 @@
 
 
 
-# Data Availability
-- We will *always* make the data available. So make sure prototypes, tools, results, etc are avail on Github.
-- Github repo:
-    - README.md: include a description of the project, how to install and use the tool.
-    - For tools submitted to conferences, include scripts to generate the data and run the experiments.
-
-
 
 
 

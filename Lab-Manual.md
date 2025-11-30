@@ -1,6 +1,13 @@
 # Lab Manual
 
+
+
+
+
 ## Publications
+
+### Authorship
+ 
 
 ## Rebuttal
 - Start with a **thank you note** to the reviewers for their time and feedback. I insist on this because reviewing is a thankless job and reviewers often put in lots of time and effort to provide feedback.  Even if the reviews are harsh and you disagree, do it anyway.
@@ -30,11 +37,11 @@
 
 ### Writing
 
-* I will not ask you to draft a letter for me. My reputation is on the line, and I do not want a student (or AI) writing a letter on my behalf.
-* I do not write negative letters, i.e., I don't say bad things about you (even if you're bad). However, if I don't know you well then a neutral, short, or generic letter will not help your case given the competitiveness.
+* I **will not ask you to draft a letter** for me. My reputation is on the line, and I do not want a student (or AI) writing a letter on my behalf.
+* I **do not write negative letters**, i.e., I don't say bad things about you (even if you're bad). However, if I don't know you well then a neutral, short, or generic letter will not help your case given the competitiveness.
 * It takes me about **an hour** for a strong letter for someone I know well, and about 10 minutes for a letter for someone I don't know well.
-* In all letters, at the end I will include a short paragraph about an area you need to improve, regardless of whether you're super strong or weak. But I will phrase it in such a way that the graduate study environment or a good advisor can help you overcome it. It makes the letter more complete and not just full of praise.
-* I do not customize the letter for specific schools. 
+* In all letters, at the end I will include a short paragraph about **an area you need to improve**, regardless of whether you're super strong or weak. But I will phrase it in such a way that the graduate study environment or a good advisor can help you overcome it. It makes the letter more complete and not just full of praise.
+* I **do not customize** the letter for specific schools. 
    * You customize your SOP to explain why you want to apply to school `X` and work with professor `Y`. I do not need to explain why you want to go to school `X` or why you would be a good fit for professor Y. Note that if I know you and `Y` very well, then I might send a letter directly to `Y` to mention you.
 * My letter will have the university logo and my (digital) signature. 
    * However, I should note that when I read a LoR, I do not pay attention to whether it has a logo or signature.
@@ -43,7 +50,7 @@
 
 * After you put my email into the application system, it will send me a request email with a unique url to go to. It will also give me some deadline that is *likely* not the same as yours---usually later. 
    * In some cases the systems don't even give me a deadline (various LoR request examples are shown in my `Demystify` book, e.g., Section 3.2.3: [https://github.com/dynaroars/phd-cs-us/](https://github.com/dynaroars/phd-cs-us/)).
-* I do not mind if the student is anxious and sends me multiple reminders. I will likely not respond to them. But I am not bothered by reminders. Over-communication is better than under.
+* I **do not mind if the student is anxious and sends me multiple reminders. I will likely not respond to them. But I am not bothered by reminders. Over-communication is better than under.
 * Most systems simply ask me to upload the letter---though a few have short questions like comparing the applicant to undergrads or grad students. As an adcom reviewer, I don't really pay attention to these comparisons---only the letter matters.
 * I usually send my letter (in PDF) in **batch mode**, e.g., I just sent out 10+ letters all at once and cleared my inbox of these requests. 
    * For each request, it took me less than 30 seconds to upload the PDF and hit `submit`. So do not worry that it is time-consuming or a burden; it's not.
