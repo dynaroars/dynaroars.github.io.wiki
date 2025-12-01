@@ -18,7 +18,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 - [Culture, Time Off & Social Life](#culture-time-off--social-life)
 - [Support, Conflicts & Student Well-Being](#support-conflicts--student-well-being)
 
-> Disclaimer: These are my **personal** answers to these questions based on my experience and advising style. Other advisors will likely have different answers and styles. So take these answers with a grain of salt and use them as a reference point to compare with other potential advisors.
+> Disclaimer: These are my **personal** answers to these questions based on my experience and advising style. Other advisors will likely have different answers and styles. You can compare my answers with other advisors to see which advisor is the best fit for you.
 
 ---
 
@@ -31,7 +31,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 
 
 1. **What is the professor's formal training / background / PhD?** [helps contextualize problems/approaches]  
-   > I did my Ph.D. in CS in the University of New Mexico-Albuquerque and then a postdoc at the University of Maryland (in [PLUM lab](https://plum-umd.github.io)). I started wanting to work on evolutionary computing, and then gradually changed to software engineering, programming languages, and formal methods. You can see my bio and CV on my [homepage](https://tvn.roars.dev).
+   > I did my Ph.D. in CS in the University of New Mexico-Albuquerque and then a postdoc at the University of Maryland (in [PLUM lab](https://plum-umd.github.io)). I started wanting to work on evolutionary computing, and then gradually changed to software engineering, programming languages, and formal methods. You can my [CV](https://raw.githubusercontent.com/dynaroars/latex-cv/main/cv.pdf) and other details from my [lab](https://roars.dev) page and [homepage](https://tvn.roars.dev).
 
 
 1. **What have previous lab members done after getting their PhD?** [Gone to industry?/Post-doc?/Professor?]  
