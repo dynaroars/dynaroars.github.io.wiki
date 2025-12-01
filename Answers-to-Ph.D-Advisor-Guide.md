@@ -208,7 +208,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
    >
    >I didn’t care much about the app itself, but the initiative and technical skill caught my attention: the student finds a problem, designs a solution using an unconventional way (from publicly available FOIA data that no one uses), and implements an app that attracts many students (and professors hate it)---in other words, it works!
    >
-   >That same evening, I dropped a message in our lab Discord and asked my students to find out who this person was (yes, my students are good at these things). Within a short time, we had a name. I emailed him immediately, talked the next day, and hired him on the spot as an RA. 
+   > That same evening, I mentioned the on our lab Discord server, and we determined the developer's identity by analyzing the code and deployment info. I emailed the individual immediately, we talked the next day, he was very interested in our research, and so I hired him as an RA on the spot.
    
    
 3. **How do you anticipate your funding to change during my time as a student?**  
@@ -227,7 +227,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 1. **Would the advisor be interested in co-advising?**  
    > I was co-advised during my PhD and it worked out, but I **prefer to be your main or sole advisor**. I prefer that my student have just me as their main advisor, and then have other faculty members as collaborators (not co-advisor). This way, you can get more attention from me while still being mentored by other experts. For example, Hai is advised by me but also collaborates (and therefore mentored) by Matt Dwyer at UVA through our NeuralSAT project. It's also easier for me because I do not want to deal with conflicts between co-advisors, e.g., if they want you to do something that I don't want you to do (and vice versa).
    >
-   > In addition, I am **not into interdisciplinary research**, which would be beneficial for co-advising. I prefer to work on problems in my fields of SE/PL/FM. So if you want to do interdisciplinary research (e.g., CS + Bio), then I may not be the best fit for you. I do find many values in interdisciplinary work and admire people who do it well, but it is not for  me because I cannot directly help my students in those areas.
+   > In addition, I am **not into interdisciplinary research**, which would be beneficial for co-advising. I prefer to work on problems in my fields of SE/PL/FM. So if you want to do interdisciplinary research (e.g., CS + Bio), then I may not be the best fit for you. While interdisciplinary work has many values (and I admire people who do it well), I have determined that it is not my strength and I prefer to focus on my core areas.
    > 
    > If you are interested in something that I am not too interested then I would not want to be your main advisor. I would rather you find another faculty member who is more interested in your work and can help you with it. I think this is a better fit for both of us.
 
