@@ -1,4 +1,4 @@
-c> Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted from [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf), inspired by [Jia-Bin Huang's answers](https://jbhuang0604.github.io/advisor_guide.html)
+Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted from [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf), inspired by [Jia-Bin Huang's answers](https://jbhuang0604.github.io/advisor_guide.html)
 
 > More general PhD admission advice can be found in [this book](https://code.roars.dev/phd-cs-us/).
 
@@ -128,7 +128,7 @@ c> Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted 
 4. **In general, do you tend to give your students projects or have them select their own?**  
    > I give them research topics or directions to explore. For new students usually I give them more specific projects to start with so they can get familiar with the research area and techniques. As they are more familiar they will be able to come up with their own projects.  For example, Linhan bounces around several ideas before settling on his work on DNN benchmarking.
    >
-   > My goal is also to find out what a student is interested in and good at, and then help them find projects that fit their interests and strengths. Note that this is not just for research, but also for other things. E.g., in our every year Thanksgiving party (I host it at my house every year for my lab and their families), I delegate tasks to students based on their strengths and interests: Linhan is the Turkey Czar responsible for a 20+ lb turkey every year because he's so good at it.
+   > My goal is also to find out what a student is interested in and good at, and then help them find projects that fit their interests and strengths. Note that this is not just for research, but also for other things. E.g., in our every year Thanksgiving party (I host it at my house every year for my lab and their families), I delegate tasks to students based on their strengths and interests: I found out that Linhan is very good at cooking, so I appointed him as our turkey "czar" responsible for a 20+ lb turkey roasting for 30 people!
 
 5. **Do you have particular projects that you see me working on?**  
    > It depends on your background and interests, but I do have many ideas to try. However, in recent years, I have been focusing more on DNN reasoning and verification, so something related to that.
