@@ -204,7 +204,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 2. **What factors will affect whether or not you take a student?**  
    > I am interested in students who are unique and stand out in some way. Of course this is hard to describe and subjective, but I will recognize it when I see it. 
    >
-   > Here's a concrete example:  One day the CS faculty were talking about a GMU Reddit post from a student who built a web app to  identify "easy A" classes at GMU (because they find RateMyProfessors not useful). Many profs. were upset that this app would encourage students to take easy classes and avoid challenging ones (they also complain that their classes should not be rated that way).  But I was intrigued.
+   > Here's a concrete example:  One day the CS faculty were talking about a GMU Reddit post from a student who built a web app to  identify "easy A" classes at GMU (because they find RateMyProfessors not useful). Some profs. were upset that this app would encourage students to take easy classes (they also complain that their classes should not be rated that way).  But I was intrigued.
    >
    >I didn’t care much about the app itself, but the initiative and technical skill caught my attention: the student finds a problem, designs a solution using an unconventional way (from publicly available FOIA data that no one uses), and implements an app that attracts many students (and professors hate it)---in other words, it works!
    >
