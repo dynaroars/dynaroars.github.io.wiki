@@ -1,9 +1,14 @@
-Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted from [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf), inspired by [Jia-Bin Huang's answers](https://jbhuang0604.github.io/advisor_guide.html)
-
-> More general PhD admission advice can be found in [this book](https://code.roars.dev/phd-cs-us/).
+# Advisor Guide: Answers to Common Questions
 
 
-## Table of Contents
+Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted from [https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf).
+
+
+
+> More general PhD admission advice can be found in my [PhD Admission Demystify](https://code.roars.dev/phd-cs-us/) book.
+
+
+### Table of Contents
 - [About the Advisor](#about-the-advisor)
 - [Group Composition & Structure](#group-composition--structure)
 - [Advising Style & Meetings](#advising-style--meetings)
@@ -22,10 +27,10 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 
 ---
 
-# About the Advisor
+## About the Advisor
 
 1. **Does the professor have tenure yet?** [engagement level, PhD might get interrupted]  
-   > Yes, I am tenured. If you are wondering if I will be around for a while, the answer is yes. Northern Virginia is a great place to live and work, and Mason is growing fast and getting better every year. See more about [GMU CS](https://github.com/dynaroars/dynaroars.github.io/wiki/About-GMU).  
+   > Yes, I am tenured. If you are wondering if I will be around for a while, the answer is yes. Northern Virginia is a great place to live and work, and Mason is growing fast and getting better every year. See more about [CS@GMU](https://github.com/dynaroars/dynaroars.github.io/wiki/About-GMU).  
    >
    > More importantly, having tenure allows me to take risks, pick problems I care about, and ignore the `publish-or-perish` pressure that many non-tenured faculty face. That also means my students have to be very independent and take initiative in their work because I won't be pushing them to do things.
 
@@ -40,7 +45,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
    > I also graduated an MS student, who now works at Oracle, and an undergrad, who works at Jump Trading.
 ---
 
-# Group Composition & Structure
+## Group Composition & Structure
 
 1. **Do you work with undergraduate students?** [if you are an undergrad applicant]  
    > Yes, I work with many undergraduates over the years. Typically at any time I have 2--3 undergraduates working in the lab. 
@@ -62,7 +67,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 
 ---
 
-# Advising Style & Meetings
+## Advising Style & Meetings
 
 1. **Does the advisor consider themselves a "hands-on" or "hands-off" advisor?**  
    > I am a *hands-off* advisor.  Students who need a lot of guidance and and hand-holding will not enjoy working with me.
@@ -108,7 +113,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
    
 ---
 
-# Research Areas & Projects
+## Research Areas & Projects
 
 1. **How directly applicable will your future technical skills be to the roles you want after graduating.** (If set on industry)  
    > Skills you learn in my group - formal reasoning, verification, program analysis, being independent, writing well, etc--are real skills that are applicable to both academia, industry, and everywhere else.  
@@ -146,7 +151,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 
 ---
 
-# Expectations & Progress
+## Expectations & Progress
 
 1. **What progress does the advisor generally expect from a student in the course of a semester?** [Submission/Publication pace]  
    > I expect the student complete and **submit** a paper to one of the top conferences each year. It does not have to be accepted because the reviewing could be noisy, but it is crucial to complete a paper and submit it. You can see how my students publish in the [Roars Publications section](https://roars.dev#publications) and also [this collaborator page](https://github.com/dynaroars/dynaroars.github.io/wiki/Collaborators).
@@ -167,7 +172,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 
 ---
 
-# Funding & Financial Support
+## Funding & Financial Support
 
 1. **Where does their funding primarily come from?** [If military / industry-focused funding bothers you, figure this out]  
    > Most of my funding sources are from NSF and some are from the industry (e.g., gifts from Amazon and Facebook). All of my funded projects are on basic/fundamental scientific research.
@@ -179,14 +184,14 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
    > It is extremely unlikely that you have to work on something you're not interested in.
 
 4. **If you run out of your primary funding for a student how do you expect the student to handle that?** [advisor’s responsibility / you’ll have to write a grant with me / dept will cover the student / you have to find their own funding]  
-   > One of my responsibilities is finding funding to support my students, and I have been quite lucky to have sufficient funding to support my students (including summer). However, as a fallback, the department can also cover the student with TA-ship. CS@GMU is *very good* at providing Ph.D. students TA-ships.
+   > One of my responsibilities is finding funding to support my students, and I have been quite lucky to have sufficient funding to support my students (including summer). However, as a fallback, the department can also cover the student with TA-ship. [CS@GMU](https://github.com/dynaroars/dynaroars.github.io/wiki/About-GMU) is *very good* at providing Ph.D. students TA-ships.
    >
    > I also encourage my students to apply for fellowships. I will help them with the applications (e.g., give feedback on your statements and provide LORs).  These fellowships are not necessary for funding, but they are prestigious and can help your career.  I take pride in my students' achievements---sometimes more than in my own. When a student wins a fellowship or an award, it's also a win for me and the entire lab!
 
 
 ---
 
-# Program Requirements
+## Program Requirements
 
 1. **What does the quals process look like?**  
    > The department has a [very specific guideline](https://cs.gmu.edu/current-students/doctoral-students/comprehensive-exam-new/) that students need to follow for the comprehensive exam. In short, it's quite straightforward and the student needs to write a paper describing the research area and problem they want to work on and present that paper.
@@ -196,7 +201,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 
 ---
 
-# Recruitment & Fit / Placement
+## Recruitment & Fit / Placement
 
 1. **Are you taking a student? Do you have funding to take students in this year (or, for which projects)**  
    > While I am not actively recruiting (my lab already has quite a few students), I am always looking out for standout students.  Standing out is difficult to define, but generally the student does something unique that shows initiative, creativity, and technical skill (e.g., see the Reddit example below). 
@@ -222,7 +227,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 
 ---
 
-# Co-Advising & External Collaborations
+## Co-Advising & External Collaborations
 
 1. **Would the advisor be interested in co-advising?**  
    > I was co-advised during my PhD and it worked out, but I **prefer to be your main or sole advisor**. I prefer that my student have just me as their main advisor, and then have other faculty members as collaborators (not co-advisor). This way, you can get more attention from me while still being mentored by other experts. For example, Hai is advised by me but also collaborates (and therefore mentored) by Matt Dwyer at UVA through our NeuralSAT project. It's also easier for me because I do not want to deal with conflicts between co-advisors, e.g., if they want you to do something that I don't want you to do (and vice versa).
@@ -238,12 +243,12 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 
 ---
 
-# Lab Resources & Working Environment
+## Lab Resources & Working Environment
 
 1. **What equipment are provided to students?**  
-   > I purchase computers and electronics for my students (e.g., computers, laptops, monitors, hard drive, memory, headsets, keyboards, etc). Our lab has several [powerful servers](https://github.com/dynaroars/dynaroars.github.io/wiki/Servers) that are shared among the students.  
+   > I purchase computers and electronics for my students (e.g., computers, laptops, monitors, hard drive, memory, headsets, keyboards, etc). Our lab has several [powerful servers](https://github.com/dynaroars/dynaroars.github.io/wiki/Servers) such as Nvidia Spark DGX, that are shared among the students.  
    >
-   > Let me put it this way: our lab machines are much better than most other labs and our experiments get done much faster than other groups.
+   > Let me put it this way: our lab machines are much better than most other labs and our experiments get done much faster than others.
 
 2. **Do students work together in common space? Do students often get meals together?**  
    > Sort of. Due to office space limitations, my students are sharing space with other SWE PhD students. There are advantages of that as you get to interact with more people outside our lab.
@@ -258,7 +263,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 
 ---
 
-# Conferences, Travel & Internships
+## Conferences, Travel & Internships
 
 1. **How often do grad students get to attend conferences?** [Pace + What constraints]  
    > If you have a **full** paper at a conference, even not as first author, I will support your travel to the conference to present it. I also encourage you and other lab members to go to local conferences or workshops (e.g., PL meetings at school in the Northeast region such as Stevens, Princeton, UPenn). I often send my students to the annual, week-long Formal Techniques Summer School in San Francisco (CA).  
@@ -276,7 +281,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 
 ---
 
-# Culture, Time Off & Social Life
+## Culture, Time Off & Social Life
 
 1. **How often do students take time off? Are there lab / department outings / events?**  
    > Time off: Academic is flexible and I want my students to take time off when they need it (seriously!). I expect my students to be in the lab at least 3 days a week but if they need to take time off (e.g., health appointments, personal/family events), they can always tell me and take sometime off.  
@@ -287,7 +292,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 
 ---
 
-# Support, Conflicts & Student Well-Being
+## Support, Conflicts & Student Well-Being
 
 1. **If one of your students is being treated unfairly — by a collaborator, committee member, or even within the department — how do you handle it?**  
    > I am very protective of my students. I can be hard on them in research, but outside of the lab, I will stand up for them. Not only obvious cases like unfairness treatment but also when I feel they need support, e.g., I would shield them from being overworked or being taken advantage of by others.  My priority is the well-being of my students, *period*.
@@ -300,6 +305,6 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 
 
 
-
-
-
+## Similar Resources
+- [Jia-Bin Huang's answers](https://jbhuang0604.github.io/advisor_guide.html)
+- [IDEAL Lab's answers](https://ideal.umd.edu/blog/Prospective-Students-FAQ)
