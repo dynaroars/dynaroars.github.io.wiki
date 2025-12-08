@@ -72,10 +72,12 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 1. **Does the advisor consider themselves a "hands-on" or "hands-off" advisor?**  
    > I am a *hands-off* advisor.  Students who need a lot of guidance and and hand-holding will not enjoy working with me.
    >
-   > I will help suggest ideas and directions, but I expect my students to be able to work independently and take ownership of their projects. My students, including undergrads, need to be self-motivated and take initiative in their work.  I fully trust my students, and expect them to be responsible for their own progress.
+   > I will help suggest ideas and directions, but I expect my students to be able to work independently and take ownership of their projects. My students, including undergrads, need to be self-motivated and take initiative in their work.  I fully trust my students, and expect them to be responsible for their own progress.  
    > 
-   > For new and junior students I can provide some help (e.g., directions and writing). As students become more senior/mature, I would gradually transition to a hands-off advisor. However, if I see new members capable of working independently from day one, I will let them do so from day one -- I don't get in the way of capable students.
-   > I highly encourage my students to talk to other lab members for help and guidance, e.g., more experienced students can help new students with ideas and research guidance. Our lab members are very close and collaborative, and they often help each other.
+   > For new and junior students I can provide some help (e.g., directions and writing). As students become more senior/mature, I would gradually transition to a hands-off advisor. However, if I see new members capable of working independently from day one, I will let them do so from day one -- I don't get in the way of capable students, e.g., below is a direct quote of what I reply on Discord to a _new undergrad_ student I found highly capable when they have doubts about a technical detail:
+   >> _``I am not sure what would be best. Do what you think is best and that would be best.''_
+   
+   > Finally, I highly encourage my students to talk to other lab members for help and guidance, e.g., more experienced students can help new students with ideas and research guidance. Our lab members are very close and collaborative, and they often help each other.
 
 2. **How does the advisor give feedback on papers / what is their feedback style?**  
    > For the students' first papers, I would ask for drafts and revise the draft iteratively with the students (e.g., through Overleaf). In some cases I would rewrite most of the students' drafts, especially the Intro and Evaluation, for their first papers. This helps the students see how papers are written. Same thing with paper rebuttals, I will work with the students and revise the writing directly.  
