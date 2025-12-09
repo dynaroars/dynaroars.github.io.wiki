@@ -74,10 +74,10 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
    >
    > I will help suggest ideas and directions, but I expect my students to be able to work independently and take ownership of their projects. My students, including undergrads, need to be self-motivated and take initiative in their work.  I fully trust my students, and expect them to be responsible for their own progress.  
    > 
-   > For new and junior students I can provide some help (e.g., directions and writing). As students become more senior/mature, I would gradually transition to a hands-off advisor. However, if I see new members capable of working independently from day one, I will let them do so from day one -- I don't get in the way of capable students, e.g., below is a direct quote of what I reply on Discord to a _new undergrad_ student I found highly capable when they have doubts about a technical detail:
+   > For new and junior students I can provide some help (e.g., directions and writing). As students become more senior/mature, I would gradually transition to a hands-off advisor. However, if I see new members capable of working independently from day one, I will let them do so from day one -- I don't get in the way of capable students. For example, below is a direct quote of what I reply on Discord to a _new undergrad_ student (that I found highly capable just after a couple of weeks of working together and they already built a serious working prototype) when they have doubts about a technical detail:
    >> _``I am not sure what would be best. Do what you think is best and that would be best.''_
    
-   > Finally, I highly encourage my students to talk to other lab members for help and guidance, e.g., more experienced students can help new students with ideas and research guidance. Our lab members are very close and collaborative, and they often help each other.
+   > Finally, I highly encourage my students to talk to other lab members for help and guidance, e.g., more experienced students can help new students with ideas and research guidance. Our lab members are very close and collaborative: they challenge each other's ideas and help each other with problems.
 
 2. **How does the advisor give feedback on papers / what is their feedback style?**  
    > For the students' first papers, I would ask for drafts and revise the draft iteratively with the students (e.g., through Overleaf). In some cases I would rewrite most of the students' drafts, especially the Intro and Evaluation, for their first papers. This helps the students see how papers are written. Same thing with paper rebuttals, I will work with the students and revise the writing directly.  
@@ -170,7 +170,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 3. **When have you given a letter of concern? Why?**  
    > I haven't given a letter of concern yet, and I hope I never have to.  
    >
-   > when a student does not meet the expectation (not completing and submitting work in a year) and needs to be on track. Here is the expected progress for a CS Ph.D. student. By the end of the second year, you should publish at least a second-author paper. You are doing well if you publish a first-author paper at that time. By the end of the third year, you are considered behind if you do not publish a first-author paper and are seriously behind if no good submissions were made. A typical student in SE/PL will have 4–5 publications, my students often have more than that.
+   > when a student does not meet the expectation (not completing and submitting work in a year) and needs to be on track. Here is the expected progress for a CS Ph.D. student. By the end of the second year, you should publish at least a second-author paper. You are doing well if you publish a first-author paper at that time. By the end of the third year, you are considered behind if you do not publish a first-author paper and are seriously behind if no good submissions were made. A typical student in SE/PL will have 4–5 publications, my students often have a lot more than that.
 
 ---
 
@@ -305,6 +305,105 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
     >
     > Every PhD students will struggle at some point, but I believe my students are capable of pushing through challenges, and I will work with them to make sure that happens.  So no, I don't give up on students easily. It’s usually easier for them to give up than it is for me to give up on them---and sometimes that difference is what gets them through.
 
+<!-- ## Additional Questions (that was not on the original list)
+
+### Research Autonomy & Ownership
+
+1. **What happens if I want to open-source everything, including half-baked prototypes?**
+> All of our projects are open-sourced on [code.roars.dev](https://code.roars.dev). I encourage my students to push their work to open source as early as possible, even if it is half-baked. Seeing progress (e.g. commits) motivates everyone, including me, to keep going and improve the work. It also allows others to build on our work and give feedback.
+>
+> I understand that there might be a reservation about ideas/code being _scooped_ if open-sourced too early, but the way I see it is that if our idea is good enough to be stolen, then that must be some awesome idea and motivates us to work harder to stay ahead. Furthermore, just repeating what my advisor Stephanie Forrest used to say: ``I have too many ideas to worry about someone stealing one of them.''
+
+1. **If I disappear for 3 weeks to build something unconventional but impressive, is that rewarded or punished?**
+> Huge respect. As an example, I really admire Andrew Wiles who worked in isolation for years to prove Fermat's Last Theorem.
+> 
+> But of course this works only if you can deliver something impressive. If you disappear for 3 weeks and got nothing, then that would be a problem because I can't tell if you actually tried something or just slacked off. 
+
+> **Who owns the code/data/models developed in the lab? Can I take them with me when I leave?**
+> You would be the **main** owner of what you developed. But I and your co-authors also share ownership (just like in publications while the first author usually has more ownership, all authors share ownership of the paper). 
+>
+> In practice it's quite simple: you can take your code/data/models with you when you leave and continue to build on them (and you don't need to involve me if you don't want to).  But given that the code is open-source I (and anyone else) can also continue to build on them (e.g., I can find someone else to continue the project if you don't want to).
+
+### Engineering Culture & Technical Standards
+
+**How much do you care about clean code, tests, and, documentation? If my tool works but is ugly, will you make me clean it up before publication? What about reproducibility?**
+> I do not care much about how you write/maintain your code as long as it works and you can reproduce your results. Though in my experience clean code often help and motivate students to work better on the project (I get frustrated quickly when my code becomes messy).
+For reproducibility, yes I expect results to be reproducible and well-tested.  I take experiment reproducibility seriously. 
+>
+> That said, I really don't like the reproducibility check process that some major SE/PL/FM conferences have has and don't care much about these badges. So while we would stand behind our results and help others reproduce them, I don't want to spend too much time on reproducibility checklists to please reviewers who have no expertise or interest in our area but were forced to review our paper.
+
+
+
+Failure, Risk & Nonlinear Progress
+
+What happens if I spend a year on something that totally fails?
+
+Is it acceptable to intentionally pursue high-risk ideas with a real chance of zero publications?
+
+Have any of your students ever bet on a crazy idea that paid off late?
+
+How do you differentiate between “productive flailing” and “being lost”?
+
+Credit, Authorship & Power Dynamics
+
+Can I publish without you as a co-author if you didn’t contribute technically?
+
+Have you ever removed yourself from a paper on principle?
+
+How do you decide author order in team projects?
+
+> **What happens if I strongly disagree with a senior collaborator? Who do you side with by default?**
+
+
+
+Work Ethic, Burnout & Sustainability
+
+Do you believe in “grind culture”?
+
+What does a healthy PhD trajectory look like to you?
+
+Have any of your students burned out? What actually happened then?
+
+If I want a slow but deep PhD instead of a high-volume one, is that viable here?
+
+Post-PhD Power & Independence
+
+Will you help me start my own lab/spinoff/open-source ecosystem?
+
+Do you support students who want to leave academia entirely—even midstream?
+
+If I want to take your tools and fork them into something commercial, are you supportive or territorial?
+
+Do you actively protect your students’ reputation in the community?
+
+Conflict Tolerance & Personality Fit
+
+Can I openly challenge your technical decisions in front of others?
+
+Have you had students you intellectually clashed with but still respected?
+
+What personality type will absolutely not survive in your lab?
+
+Do you prefer brilliant misfits or steady producers?
+
+Uncomfortable but Honest Questions (Hackers Care About These)
+
+What behavior from a student will make you lose respect for them permanently?
+
+What behavior instantly earns your long-term loyalty?
+
+If I leave your lab, will you still help me later in life?
+
+Have you ever been wrong about a student in a major way?
+
+Meta-Questions About You (Independent Students Always Ask This Internally)
+
+What kind of student excites you the most—but also scares you a little?
+
+What kind of student bores you instantly, even if they’re hardworking?
+
+Are you mentoring future professors, future founders, future hackers—or all three?
+ -->
 
 
 ## Similar Resources
