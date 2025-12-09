@@ -297,7 +297,7 @@ Specific answers to questions about [Roars Lab](https://roars.dev).  Adapted fro
 ## Support, Conflicts & Student Well-Being
 
 1. **If one of your students is being treated unfairly — by a collaborator, committee member, or even within the department — how do you handle it?**  
-   > I am very protective of my students. I can be hard on them in research, but outside of the lab, I will stand up for them. Not only obvious cases like unfairness treatment but also when I feel they need support, e.g., I would shield them from being overworked or being taken advantage of by others.  My priority is the well-being of my students, *period*.
+   > I am very protective of my students. I can be hard on them when they do research with me, but I will stand up for them. Not only obvious cases like unfairness treatment but also when I feel they need support, e.g., I would shield them from being overworked or being taken advantage of by others.  My priority is the well-being of my students, *period*.
 
 
 1. **How do you deal with students who are struggling? Do you "let go" of students who are not making progress?**
