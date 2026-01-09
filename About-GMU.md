@@ -218,7 +218,7 @@
 # Other stuff
 ## Useful Links
   - [GMU Stats and Figures](https://oiep.gmu.edu/resources/fast-facts/mason-facts-and-figures-2022-2023/)
-  - [GMU CS Fast Facts](https://cs.gmu.edu/about/fast-facts/)
+
 
 
 ## Standard Tests Waiver-Eligible Countries
