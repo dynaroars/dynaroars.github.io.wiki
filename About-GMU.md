@@ -2,7 +2,7 @@
 
 # GMU Computer Science Stats
     
-> Disclaimer: [ThanhVu Nguyen](https://nguyenthanhvuh.github.io) created this website https://go.gmu.edu/cs-stats with contributions from GMU CS faculty members. The author's views expressed on this website are personal and do not necessarily represent the official views or opinions of GMU or GMU CS."
+> Disclaimer: [ThanhVu Nguyen](https://roars.dev) created this website https://go.gmu.edu/cs-stats with contributions from GMU CS faculty members. The author's views expressed on this website are personal and do not necessarily represent the official views or opinions of GMU or GMU CS."
 
 ![Nguyen Engr building](https://dynaroars.github.io/files/nguyen-engr.jpg)
 
@@ -24,7 +24,7 @@
 
 # GMU Computer Science
 - *CS Rankings*: [33](https://www.csrankings.org) overall
-   - top [25](https://csrankings.org/#/fromyear/2020/toyear/2024/index?all&us) in the last 5 years
+   - top [25](https://csrankings.org/#/fromyear/2021/toyear/2026/index?all&us) in the last 5 years
      - top 20 in mobile computing, software engineering,  security, graphics and visualization.  See ([CSPicks](https://roars.dev/cspicks/?start=2016&end=2026&region=us&q=george+mason) to see faculty and research strengths of GMU).
 - *Faculty*: 84 total (36 tenured, 21 tenure-track, 27 term)
   - 38 *new* faculty (27 tenured/tenure-track, 11 term) during the *last 3 years* (i.e., during [the pandemic](https://cs.gmu.edu/blog/fall22-faculty-retreat/))
