@@ -1,2 +1,2 @@
-Moved to https://roars.dev/phd-cs-us/viet-cs-profs-us
+Moved to https://vietprofs.roars.dev/?field=Computer+%26+Information+Sciences
 
