@@ -8,3 +8,15 @@ Wiki for [https://roars.dev](https://roars.dev)
 
 
 
+## Lab Manual
+
+* [Lab History and Members](Lab-History-and-Members)
+* [Lab Resources](Lab-Resources): meetings, Discord, poster printing, independent study, contact info
+* [Servers](Servers)
+* [GMU Network Access](GMU-Network-Access): VPN and eduroam
+* [Research Practice](Research-Practice): authorship, venues, data and code
+* [Writing Papers](Writing-Papers): style, file organization, drafts, rebuttals, presentations
+* [Travel and Reimbursement](Travel-and-Reimbursement)
+* [PhD Defense](PhD-Defense)
+* [Recommendation Letters](Recommendation-Letters)
+* [New Faculty](New-Faculty)
