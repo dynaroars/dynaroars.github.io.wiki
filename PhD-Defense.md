@@ -1,6 +1,10 @@
-# 🎓 Comprehensive Exam and Defense
+# 🎓 PhD Exams
 
-## Defense
+## Comprehensive Exam
+
+## Proposal Defense
+
+## Dissertation Defense
 
 What the chair does:
 
