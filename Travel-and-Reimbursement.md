@@ -4,7 +4,8 @@
 
 ### General Process
 
-- **PI Pays**: I can pay for your **conference registration** and **airline** in advance using the lab's **P-card**. Usually we do this together for efficiency.
+- **PI Pays**: I pay for your **conference registration** and **airline** in advance using the lab's **P-card**. 
+   - Usually we do this together for efficiency.
 - **You Pay (and get reimbursed)**: Everything else (e.g., hotel, food, local transport) you pay yourself (e.g., using your own credit card) and then submit reimbursement requests to the university.
   - Keep receipts. GMU requires receipts for expenses except meals reimbursed by per diem and transportation costs below $75 per instance.
   - Submit the reimbursement request and supporting documents through the Mason Finance Gateway within 60 days after the trip or event ends. Later submissions are subject to taxation.
