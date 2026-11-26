@@ -14,6 +14,7 @@ Wiki for [https://roars.dev](https://roars.dev)
 * [Lab Resources](Lab-Resources): meetings, Discord, poster printing, independent study, contact info
 * [Servers](Servers)
 * [GMU Network Access](GMU-Network-Access): VPN and eduroam
+* [Project Ideas](Project-Ideas)
 * [Research Practice](Research-Practice): authorship, venues, data and code
 * [Writing Papers](Writing-Papers): style, file organization, drafts, rebuttals, presentations
 * [Travel and Reimbursement](Travel-and-Reimbursement)
