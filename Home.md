@@ -13,7 +13,6 @@ Wiki for [https://roars.dev](https://roars.dev)
 
 ## Lab Manual
 
-* [Lab History](Lab-History)
 * [Lab Resources](Lab-Resources): meetings, Discord, poster printing, independent study, contact info
 * [Servers](Servers)
 * [GMU Network Access](GMU-Network-Access): VPN and eduroam
