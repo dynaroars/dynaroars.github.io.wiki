@@ -5,7 +5,7 @@
 
 My Students & Lab Members              | Affiliations          | #Papers    | Last Paper Together In 
 -------------------------------------- | ----------------------| -----------|-----------------------
-Dr. Thanh Le (Affiliated Postdoc)      |   GMU                 |   3        |    2026
+Dr. Thanh Le (Honorary Lab Member/Postdoc)      |   GMU                 |   3        |    2026
 Hai Duong (PhD)                        |   GMU                 |   10       |    2026
 Dr. Didier Ishimwe (PhD)               |   GMU                 |   4        |    2025
 Linhan Li (PhD)                        |   GMU                 |   3        |    2026
