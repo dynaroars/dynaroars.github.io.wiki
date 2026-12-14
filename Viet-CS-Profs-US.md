@@ -1,2 +1,2 @@
-Moved to https://vietprofs.roars.dev/?field=Computer+%26+Information+Sciences
+Moved to https://vietprofs.roars.dev/fields/computer-and-information-sciences.html
 
